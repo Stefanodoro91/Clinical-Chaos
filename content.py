@@ -913,9 +913,13 @@ def _strong_for(base):
 def route_for(task):
     base = task.split(" [", 1)[0]                  # «verifica bandi [A]» del confronto A/B → «verifica bandi»
     chain = ROUTE_OVERRIDES.get(base)
-    if chain is None and base in WRITING:          # a pagamento prima del ripiego leggero: è un modello forte
+    if chain is None and base == "nuovi post da Drive":   # Latest Science e metodologia (design/reporting/appraisal):
+        chain = (paid_chain("writing")                    # Sonnet scrive per primo; Gemini forte fa da riserva se
+                 + [f"gemini:{m}" for m in _strong_for(base)]   # Sonnet non ha budget o OpenRouter non risponde
+                 + [f"gemini:{m}" for m in lite_models()])
+    elif chain is None and base in WRITING:        # altri post: a pagamento prima del ripiego leggero, è un forte
         chain = ([f"gemini:{m}" for m in _strong_for(base)]
-                 + ([f"openrouter:{OR_STRONG}"] if base != "nuovi post da Drive" else [])
+                 + [f"openrouter:{OR_STRONG}"]
                  + paid_chain("writing")
                  + [f"gemini:{m}" for m in lite_models()])
     elif chain is None and base in CONFIRM:        # secondo parere: solo forti, mai un ripiego leggero
