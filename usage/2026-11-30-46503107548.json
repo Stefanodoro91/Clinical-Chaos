@@ -1,0 +1,15 @@
+{
+ "workflow": "Post giornaliero ricerca clinica",
+ "quota_day": "2026-11-30",
+ "consumo": {
+  "scelta immagini|gemini-3.5-flash-lite": {
+   "richieste": 1,
+   "ingresso": 4668,
+   "uscita": 190,
+   "ragionamento": 0,
+   "respinte": 0,
+   "versione": "gemini-3.5-flash-lite"
+  }
+ },
+ "esauriti": []
+}
