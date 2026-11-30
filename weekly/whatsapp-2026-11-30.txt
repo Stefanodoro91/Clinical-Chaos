@@ -1,0 +1,26 @@
+*Clinical Research Chaos* – week of 30 Nov 2026
+
+💶 *New funding calls*
+• 2028–2030 Jacobs CIFAR Research Fellowship – deadline 13 Jan 2027
+• Advancing Artificial Intelligence in Healthcare Through Local Performance Assessment – deadline 24 Feb 2027 (EU Member States and associated countries)
+• Artificial Intelligence for smart European Health Data Space compliance support – deadline 24 Feb 2027 (EU Member States and associated countries)
+• Call for proposals to facilitate the use of emerging AI tools in primary care and the required health workforce skills – deadline 24 Feb 2027 (EU Member States and associated countries)
+• Design the ecosystem for multimodal AI-driven prevention and early detection of neurodegenerative diseases – deadline 24 Feb 2027 (EU Member States and associated countries)
+All calls: https://clinicalresearchchaos.com/calls
+
+🎓 *New academic positions*
+• Research Fellow in Mapping HABITS Qualitative – University of Southampton, United Kingdom (deadline 4 Dec 2026)
+• Instructor / Assistant Professor of the Department of Sports Medicine and Rehabilitation – MASARYK UNIVERSITY, Czech Republic (deadline 9 Dec 2026)
+• Lecturer in Occupational Therapy – Queen Margaret University, Edinburgh, United Kingdom (deadline 10 Dec 2026)
+• Lecturer/ Senior Lecturer - Occupational Therapy – UNIVERSITY OF SYDNEY, Australia (deadline 13 Dec 2026)
+• Postdoctoral Researcher in Technologies for Home Rehabilitation after Stroke – Singapore-ETH Centre, Singapore
+All positions: https://clinicalresearchchaos.com/positions
+
+📚 *This week's methodology*
+• Why even one outlier makes the mean arbitrary
+• Linear or logistic regression? Look at your outcome
+• Could a colleague rerun your literature search?
+• Can inexpensive technologies expand neurorehabilitation access?
+Library: https://clinicalresearchchaos.com/methodology
+
+Always check eligibility and dates in the official call or advertisement.
