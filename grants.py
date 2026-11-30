@@ -229,8 +229,7 @@ def candidates(grants, posted, verified, cfg, today=None):
         for g in grants:
             v = verified.get(g.get("id"), {})
             deadline = next_due(g, v, today)
-            loi = _date(v.get("loi_deadline"))
-            if loi and v.get("loi_required") == "yes" and loi < today + timedelta(days=14):
+            if loi_closed(v, today, margin=14):
                 continue                     # pre-domanda obbligatoria già chiusa o troppo vicina
             if (v.get("status") == "ok" and checked(v)
                     and v.get("is_open_call") != "no" and not v.get("coming_soon")
@@ -795,9 +794,23 @@ def later_dues(v, after):
     return [d for d in (_date(x) for x in (v or {}).get("due_dates") or []) if d and after and d > after]
 
 
-def closed_for_new(v, today=None):
-    """Bando ricontrollato con date trovate, ma tutte passate: chiuso per le nuove domande."""
+def loi_closed(v, today=None, margin=0):
+    """La pre-domanda obbligatoria (letter of intent / intent to apply) è già scaduta — oppure scade
+    entro «margin» giorni. Senza quella pre-domanda non si può più presentare il progetto, quindi il
+    bando è chiuso di fatto anche se la scadenza principale è ancora lontana.
+    Vale solo per le pre-domande obbligatorie («loi_required» = yes): quelle facoltative non bloccano
+    la candidatura e restano visibili."""
     today = today or date.today()
+    loi = _date((v or {}).get("loi_deadline"))
+    return bool(loi and (v or {}).get("loi_required") == "yes" and loi < today + timedelta(days=margin))
+
+
+def closed_for_new(v, today=None):
+    """Bando ricontrollato con date trovate, ma tutte passate: chiuso per le nuove domande.
+    Lo è anche quando è scaduta la pre-domanda obbligatoria (intent to apply)."""
+    today = today or date.today()
+    if loi_closed(v, today):
+        return True
     return (checked(v) and v.get("deadline_source") not in (None, "none")
             and v.get("deadline_type") != "rolling" and next_due({}, v, today) is None)
 
@@ -1023,6 +1036,8 @@ def build_post(g, v, cfg, recent_titles=()):
     if later:
         facts.append(("Later deadlines", ", ".join(_fmt_date(d) for d in later[:3])))
     loi = _date(v.get("loi_deadline"))
+    if loi and loi < date.today():
+        loi = None                           # pre-domanda già scaduta: non la si annuncia più
     if loi:
         facts.append(("Letter of intent" + (" (required)" if v.get("loi_required") == "yes" else ""), _fmt_date(loi)))
     per_project = _money(g.get("budget_progetto"), g.get("valuta"))
