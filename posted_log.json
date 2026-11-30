@@ -1119,5 +1119,24 @@
     "facebook_id": "1277022912171972_122123072733432698",
     "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n3f4amc2hd23",
     "threads_id": "18176368879456921"
+  },
+  {
+    "date": "2026-11-30",
+    "time": "2026-11-30T20:13:29+00:00",
+    "id": "positions-2026-11-30",
+    "title": "Academic positions for clinical researchers",
+    "source": "Academic positions",
+    "media_id": "18095114435216415",
+    "facebook_id": "1277022912171972_122123629677432698",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n3kk5ohwbs2c",
+    "threads_id": "18111083348458205",
+    "kind": "positions",
+    "position_ids": [
+      "POS-8aa597a30387",
+      "POS-6f6c7c13ca75",
+      "POS-02a2ab213085",
+      "POS-652a293e0ce6",
+      "POS-b0c0986fea7e"
+    ]
   }
 ]
