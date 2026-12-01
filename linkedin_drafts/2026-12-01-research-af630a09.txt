@@ -1,0 +1,19 @@
+Parametric vs nonparametric: the cost of power
+
+Choosing between parametric and nonparametric tests often sparks heated debates among researchers. While t-tests are the gold standard for normal distributions, real-world biomedical data rarely cooperate. Knowing the Asymptotic Relative Efficiency helps us weigh the small cost of nonparametrics against their massive protection against skewed data. Have you ever swapped a t-test for a Wilcoxon test mid-analysis?
+
+Key points:
+1. Asymptotic Relative Efficiency: Asymptotic Relative Efficiency defines how many more subjects are needed for a nonparametric test to have equivalent power as a parametric test for a fixed Type I error rate.
+2. The price of using nonparametric tests: The ARE of the Wilcoxon Rank Sum Test versus the t-test when underlying assumptions are satisfied is zero point nine five five. There is minimal power loss when data are normal.
+3. Massive gains when normality fails: Nonparametric tests are much more powerful than their parametric counterparts when underlying distributions are heavy tailed or have extreme skewness. In some cases ARE became infinite.
+
+Takeaway: Using nonparametric tests when data are normal results in minimal power loss, but brings massive power gains when normality fails.
+
+References:
+- Kitchen, C. M. (2009). Nonparametric vs Parametric Tests of Location in Biomedical Research. American Journal of Ophthalmology, 147(4), 571–572. https://doi.org/10.1016/j.ajo.2008.06.031
+- Hodges, J. L., & Lehmann, E. L. (1956). The Efficiency of Some Nonparametric Competitors of the $t$-Test. The Annals of Mathematical Statistics, 27(2), 324–335. https://doi.org/10.1214/aoms/1177728261
+- Chernoff, H., & Savage, I. R. (1958). Asymptotic Normality and Efficiency of Certain Nonparametric Test Statistics. The Annals of Mathematical Statistics, 29(4), 972–994. https://doi.org/10.1214/aoms/1177706436
+
+Full details: https://clinicalresearchchaos.com/methodology#m-af630a09
+
+#ClinicalResearch #ResearchMethodology #Biostatistics #ClinicalTrials #DataAnalysis
