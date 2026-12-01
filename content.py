@@ -665,6 +665,23 @@ def with_hook(hook, caption, limit):
     return f"{hook}\n\n{caption}"[:limit]
 
 
+def _pdf_as_text(parts):
+    """Parts con PDF in linea → solo testo (testo estratto con pypdf), per i modelli che non leggono file. None se
+    c'è un'immagine o un PDF senza testo estraibile (scansione): allora si passa a un modello che li legge."""
+    out = []
+    for p in parts:
+        if "text" in p:
+            out.append(p)
+            continue
+        if "pdf" not in ((p.get("inline_data") or {}).get("mime_type") or ""):
+            return None
+        t = material_text(p)
+        if len(t.strip()) < 500:
+            return None
+        out.append({"text": "SOURCE DOCUMENT (text extracted from the PDF):\n\n" + t[:MAX_TEXT_CHARS]})
+    return out
+
+
 def _parts_to_text(parts):
     """Estrae solo le parti testuali da una lista di parts Gemini (scarta inline_data/file_data)."""
     return "\n\n".join(p["text"] for p in parts if "text" in p)
@@ -1097,7 +1114,9 @@ def call_model(provider, model, parts, schema, temperature=0.3, task="altro", th
     if provider == "gemini":
         return _gemini_one(model, parts, schema, temperature, task, thinking)
     if not all("text" in p for p in parts):
-        raise ModelUnavailable(f"{provider} non legge PDF o immagini")
+        parts = _pdf_as_text(parts)                # Sonnet e gli altri via OpenRouter/Groq: il PDF come testo estratto
+        if parts is None:
+            raise ModelUnavailable(f"{provider} non legge immagini né PDF senza testo")
     text = _parts_to_text(parts)
     if provider == "groq":
         key = os.environ.get("GROQ_API_KEY")
