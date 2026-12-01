@@ -1,0 +1,298 @@
+{
+ "model": "anthropic/claude-sonnet-5.5",
+ "old_queue": 42,
+ "new_posts": 39,
+ "dropped": [
+  {
+   "index": 9,
+   "id": "08285143",
+   "title": "The Four Values Hidden in Psychometrics",
+   "source": "Psichometry.pdf",
+   "reason": "Broad value-laden-psychometrics message largely repeats the stronger, more concrete queued fairness-conflict topic (8)."
+  },
+  {
+   "index": 26,
+   "id": "3a4c072c",
+   "title": "Why Patient Co-Creation in Digital Health Fails",
+   "source": "Co-Creation in Health 4.0.pdf",
+   "reason": "Generic message that patients should be co-designers overlaps with the more specific queued co-creation topics (32–36)."
+  }
+ ],
+ "plan": [
+  {
+   "index": 0,
+   "keep": true,
+   "theme": "Teach readers to read a linear regression coefficient as the expected change in the outcome per one-unit change in a predictor, holding the other covariates constant.",
+   "reason": "Covers coefficient interpretation, which the published post on choosing linear vs logistic regression by outcome type does not."
+  },
+  {
+   "index": 1,
+   "keep": true,
+   "theme": "Teach readers to interpret an odds ratio, and its confidence interval, relative to the reference category, and to avoid reading it as a risk ratio.",
+   "reason": "Covers interpretation of logistic output, not model choice, so it differs from the published regression post."
+  },
+  {
+   "index": 2,
+   "keep": true,
+   "theme": "Show why hypothesis-test P-values in Table 1 of a randomized trial are misleading, and how to judge baseline imbalance by clinical relevance instead.",
+   "reason": "Covers baseline-table reporting, which no published post addresses."
+  },
+  {
+   "index": 3,
+   "keep": true,
+   "theme": "Explain the dual-role conflict of a clinician-investigator, where the duty to care for the patient can clash with the goals of the study, and how to manage it.",
+   "reason": "Covers role conflict specifically, distinct from the general principles and the committee process."
+  },
+  {
+   "index": 4,
+   "keep": true,
+   "theme": "Give a compact framework of the core ethical principles in clinical research and show how each one translates into a concrete study-design decision.",
+   "reason": "The foundational ethics framework is not covered by the published randomization-ethics post."
+  },
+  {
+   "index": 5,
+   "keep": true,
+   "theme": "Explain what ethics committees actually assess in a protocol and how to prepare a submission that shows scientific validity and subject protection.",
+   "reason": "Covers the review process, which differs from the principles and role-conflict posts."
+  },
+  {
+   "index": 6,
+   "keep": true,
+   "theme": "Show that Cronbach's alpha is a property of a specific sample and administration, so it must be re-estimated and reported for every instrument in each study rather than cited from the literature.",
+   "reason": "Reliability is not covered by any published post."
+  },
+  {
+   "index": 7,
+   "keep": true,
+   "theme": "Show why Pearson correlation is the wrong statistic for test-retest reliability because it ignores systematic shifts in score level, and why an agreement-based index such as the ICC is needed.",
+   "reason": "Distinct reliability-statistics point not covered by any published post."
+  },
+  {
+   "index": 8,
+   "keep": true,
+   "theme": "Show that when groups differ in score distributions, measurement invariance and predictive fairness cannot both be satisfied, so test users must make and justify an explicit value choice.",
+   "reason": "Specific fairness-conflict argument not covered elsewhere."
+  },
+  {
+   "index": 9,
+   "keep": false,
+   "theme": "The Four Values Hidden in Psychometrics",
+   "reason": "Broad value-laden-psychometrics message largely repeats the stronger, more concrete queued fairness-conflict topic (8)."
+  },
+  {
+   "index": 10,
+   "keep": true,
+   "theme": "Explain why case-control designs can show an association with a risk factor but cannot establish causality, naming the specific biases (recall and selection bias, unclear temporality).",
+   "reason": "Study-design limits are not covered by any published post."
+  },
+  {
+   "index": 11,
+   "keep": true,
+   "theme": "Explain who can be masked in a triple-blind trial (participants, clinicians, outcome assessors or analysts) and why maintaining that masking is hard in practice.",
+   "reason": "Design-level view of who is blinded, different from the published posts on measuring whether blinding worked."
+  },
+  {
+   "index": 12,
+   "keep": true,
+   "theme": "Walk through the purpose and typical sample size of each drug-trial phase from I to IV, and how the question changes from safety to efficacy to surveillance.",
+   "reason": "Phase structure is not covered by any published post."
+  },
+  {
+   "index": 13,
+   "keep": true,
+   "theme": "Teach how to decide whether clustering in your data is central to the question or incidental, because that choice determines how propensity scores are estimated and applied.",
+   "reason": "Propensity-score clustering is a unique topic."
+  },
+  {
+   "index": 14,
+   "keep": true,
+   "theme": "Explain the practical barriers (customisation, integration with hospital systems, cost) that limit AI tools for trial recruitment, and how to judge whether a tool is worth adopting.",
+   "reason": "AI in recruitment is a unique topic."
+  },
+  {
+   "index": 15,
+   "keep": true,
+   "theme": "Show that grounded theory interleaves data collection and analysis, with early codes shaping later interview questions until theoretical saturation.",
+   "reason": "Method-specific process, distinct from the broader method-matching and rigor topics."
+  },
+  {
+   "index": 16,
+   "keep": true,
+   "theme": "Show how credibility is built in qualitative analysis through multi-investigator coding, reflexive diaries and participant member checking, leaving audit-trail verification to a separate post.",
+   "reason": "Kept with credibility-focused techniques, avoiding the audit-trail and transferability angles of 23 and 24."
+  },
+  {
+   "index": 17,
+   "keep": true,
+   "theme": "Teach how to choose between ethnography, phenomenology and grounded theory by matching each to the type of research question (culture, lived meaning, theory).",
+   "reason": "Method selection is a distinct angle from the process-focused grounded theory post."
+  },
+  {
+   "index": 18,
+   "keep": true,
+   "theme": "Distinguish allocation concealment (protecting the sequence before assignment) from blinding (protecting against bias after assignment), and show that they guard against different biases.",
+   "reason": "Not covered by the published randomization or blinding-index posts."
+  },
+  {
+   "index": 19,
+   "keep": true,
+   "theme": "Show that confounders must be anticipated and handled at the design stage (restriction, matching, randomization, measurement) because adjustment alone may come too late.",
+   "reason": "Confounding is not covered by any published post."
+  },
+  {
+   "index": 20,
+   "keep": true,
+   "theme": "Warn that most guideline-development tools lack documented validity and usability, and show how to check the evidence for a tool before you choose it.",
+   "reason": "Guideline methodology is a unique topic."
+  },
+  {
+   "index": 21,
+   "keep": true,
+   "theme": "Distinguish adopting a guideline unchanged from adapting it, and explain how to document local modifications transparently.",
+   "reason": "Separate decision from the tool-validation topic."
+  },
+  {
+   "index": 22,
+   "keep": true,
+   "theme": "Explain that SHAP values describe how a specific model uses its features, not causal or true associative effects, so they should be treated as hypotheses.",
+   "reason": "Explainable AI interpretation is a unique topic."
+  },
+  {
+   "index": 23,
+   "keep": true,
+   "theme": "Explain that transferability in qualitative research is judged by the reader, and that authors support it with a thick description of context and participants.",
+   "reason": "Transferability is a distinct qualitative-rigor concept."
+  },
+  {
+   "index": 24,
+   "keep": true,
+   "theme": "Show how a decision log, field notes and an audit trail let an external auditor verify the dependability and confirmability of a qualitative study.",
+   "reason": "Audit-trail verification is distinct from credibility and transferability."
+  },
+  {
+   "index": 25,
+   "keep": true,
+   "theme": "Show how to pre-empt early rejection of a qualitative manuscript by justifying the qualitative design in the cover letter and attaching a COREQ or SRQR checklist.",
+   "reason": "Submission-stage advice, distinct from the published post on appraisal vs reporting guidelines."
+  },
+  {
+   "index": 26,
+   "keep": false,
+   "theme": "Why Patient Co-Creation in Digital Health Fails",
+   "reason": "Generic message that patients should be co-designers overlaps with the more specific queued co-creation topics (32–36)."
+  },
+  {
+   "index": 27,
+   "keep": true,
+   "theme": "Explain that an AB design has no replication of the effect, so it cannot support causal efficacy claims and should be used only descriptively.",
+   "reason": "Single-case design topic, unique."
+  },
+  {
+   "index": 28,
+   "keep": true,
+   "theme": "Show why at least three stable baseline points are needed before introducing the intervention in a single-case design, and what stability means.",
+   "reason": "Baseline requirement is distinct from the AB-design critique."
+  },
+  {
+   "index": 29,
+   "keep": true,
+   "theme": "Show how autocorrelation in repeated single-case measurements violates independence and inflates Type I error in standard parametric tests.",
+   "reason": "Single-case analysis problem, unique."
+  },
+  {
+   "index": 30,
+   "keep": true,
+   "theme": "Explain when a multiple-baseline design is the right choice, namely when behaviors are nonreversible or withdrawing an effective treatment is unethical.",
+   "reason": "Design-selection rule, distinct from the other single-case posts."
+  },
+  {
+   "index": 31,
+   "keep": true,
+   "theme": "Show that alternating-treatment designs risk carryover and interference between conditions, so a final phase of the best treatment alone is needed to confirm its effect.",
+   "reason": "Safeguard specific to alternating-treatment designs."
+  },
+  {
+   "index": 32,
+   "keep": true,
+   "theme": "Distinguish co-production (participation in service delivery) from co-creation (the value generated through that interaction) so terms are defined precisely in studies.",
+   "reason": "Definitional clarity, distinct from the other co-creation topics."
+  },
+  {
+   "index": 33,
+   "keep": true,
+   "theme": "Show that patient participation can also destroy value, and what harms (anxiety, staff burnout, resource misintegration) to measure alongside benefits.",
+   "reason": "Negative-outcome angle distinct from the definitional and structural posts."
+  },
+  {
+   "index": 34,
+   "keep": true,
+   "theme": "Argue for measuring co-creation outcomes beyond the patient-provider pair, including caregivers, staff and the community, with a systems-level perspective.",
+   "reason": "Scope-of-measurement angle, distinct from the other co-creation topics."
+  },
+  {
+   "index": 35,
+   "keep": true,
+   "theme": "Show that co-creation needs formal structures and clearly allocated responsibilities to be stable and evaluable.",
+   "reason": "Organizational-structure angle, distinct from readiness and scope."
+  },
+  {
+   "index": 36,
+   "keep": true,
+   "theme": "Show how to assess participant readiness (health literacy, digital skills) before co-creation so that vulnerable groups are not excluded.",
+   "reason": "Participant-readiness and equity angle, unique among the co-creation topics."
+  },
+  {
+   "index": 37,
+   "keep": true,
+   "theme": "Show how plain accuracy hides poor minority-class prediction in imbalanced cohorts and why balanced accuracy, F1 or precision-recall metrics should be reported.",
+   "reason": "Metric choice for imbalanced data, unique."
+  },
+  {
+   "index": 38,
+   "keep": true,
+   "theme": "Show why resampling must be applied only to the training set after the split, so the test set keeps real clinical prevalence and avoids leakage.",
+   "reason": "Data-leakage point, distinct from metric choice."
+  },
+  {
+   "index": 39,
+   "keep": true,
+   "theme": "Show how to document the missingness mechanism for questionnaire outcomes and justify the chosen imputation method so patient-reported variables are not distorted.",
+   "reason": "Missing-data handling is unique."
+  },
+  {
+   "index": 40,
+   "keep": true,
+   "theme": "Show that reproducibility of machine-learning prediction studies requires publishing final hyperparameters and search spaces.",
+   "reason": "ML reproducibility reporting, distinct from the published literature-search reproducibility post."
+  },
+  {
+   "index": 41,
+   "keep": true,
+   "theme": "Show why repeated patient assessments should be modeled as trajectories (recurrent models or trajectory features) rather than collapsed into static snapshots.",
+   "reason": "Longitudinal-data modeling point is unique."
+  }
+ ],
+ "errors": [],
+ "spent_usd": 2.114,
+ "non_sonnet_calls": [],
+ "usage": {
+  "piano riscrittura|paid-claude-sonnet-5.5": {
+   "richieste": 1,
+   "ingresso": 4463,
+   "uscita": 5761,
+   "costo_usd": 0.066536
+  },
+  "nuovi post da Drive|paid-claude-sonnet-5.5": {
+   "richieste": 16,
+   "ingresso": 420237,
+   "uscita": 74921,
+   "costo_usd": 1.589684
+  },
+  "rifinitura|paid-claude-sonnet-5.5": {
+   "richieste": 16,
+   "ingresso": 164242,
+   "uscita": 12913,
+   "costo_usd": 0.457614
+  }
+ }
+}

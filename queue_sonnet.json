@@ -1,0 +1,1577 @@
+[
+ {
+  "title": "What does a regression coefficient of 2 actually tell you?",
+  "title_highlight": "regression coefficient",
+  "category": "Statistics",
+  "slides": [
+   {
+    "heading": "Reading a linear regression coefficient",
+    "body": "This editorial in an eye journal guides clinicians in reading regression results. It covers linear models with several predictors and one continuous outcome.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "",
+    "source": ""
+   }
+  ],
+  "takeaway": "Read each coefficient as the average change in the outcome per one-unit increase in that predictor, with all other predictors held constant.",
+  "takeaway_highlight": "other predictors held constant",
+  "references": [
+   "Bzovsky, S., Phillips, M. R., Guymer, R. H., Wykoff, C. C., Thabane, L., Bhandari, M., Chaudhary, V., on behalf of the R.E.T.I.N.A. study group, Sivaprasad, S., Kaiser, P., Sarraf, D., Bakri, S. J., Garg, S. J., Singh, R. P., Holz, F. G., & Wong, T. Y. (2022). The clinician’s guide to interpreting a regression analysis. Eye, 36(9), 1715–1717. https://doi.org/10.1038/s41433-022-01949-z"
+  ],
+  "caption": "Linear regression: how to read a coefficient as change per one-unit increase in the predictor.\n\nA coefficient is reported for each predictor in a multivariable linear model.\nThe outcome must be continuous, such as intraocular pressure or visual acuity.\nFor a binary or categorical predictor, the coefficient compares the category with its reference category.\nThe confidence interval shows how precise the estimate is.\nHow do you explain coefficients to clinicians who do not use statistics daily?",
+  "hook": "Linear regression: how to read a coefficient as change per one-unit increase in the predictor.",
+  "hashtags": [
+   "#LinearRegression",
+   "#Biostatistics",
+   "#ClinicalResearch"
+  ],
+  "source_hint": "Linear regression analysis section, estimated regression coefficient",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [
+   "body: page 2 must say in plain words what the source is (e.g. 'This review of…', 'A trial in…')"
+  ],
+  "id": "23341bfc",
+  "source": "Regression.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "e36404e3",
+   "59993999"
+  ]
+ },
+ {
+  "title": "Are you reading odds ratios as risk ratios?",
+  "title_highlight": "odds ratios",
+  "category": "Statistics",
+  "slides": [
+   {
+    "heading": "Which effect size fits a yes-or-no outcome?",
+    "body": "This editorial for eye clinicians explains how to interpret linear and logistic regression results. Logistic models suit outcomes with only two values.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "",
+    "source": ""
+   }
+  ],
+  "takeaway": "Read an odds ratio against the reference group: 1 means no difference, above 1 means higher odds, below 1 lower odds.",
+  "takeaway_highlight": "against the reference group",
+  "references": [
+   "Bzovsky, S., Phillips, M. R., Guymer, R. H., Wykoff, C. C., Thabane, L., Bhandari, M., Chaudhary, V., on behalf of the R.E.T.I.N.A. study group, Sivaprasad, S., Kaiser, P., Sarraf, D., Bakri, S. J., Garg, S. J., Singh, R. P., Holz, F. G., & Wong, T. Y. (2022). The clinician’s guide to interpreting a regression analysis. Eye, 36(9), 1715–1717. https://doi.org/10.1038/s41433-022-01949-z"
+  ],
+  "caption": "Logistic regression suits yes-or-no outcomes, but its effect size needs careful reading.\n\nLogistic regression needs a binary outcome, such as yes versus no.\nThe odds ratio compares the odds of the event between groups, not the risk.\nAlways name the group being compared with the reference group.\nThe confidence interval shows how precise the estimate is.\nWhere have you seen an odds ratio described as if it were a risk?",
+  "hook": "Logistic regression suits yes-or-no outcomes, but its effect size needs careful reading.",
+  "hashtags": [
+   "#OddsRatio",
+   "#LogisticRegression",
+   "#ResearchMethods"
+  ],
+  "source_hint": "Logistic regression analysis section",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [
+   "body: page 2 must say in plain words what the source is (e.g. 'This review of…', 'A trial in…')"
+  ],
+  "id": "fdf3e785",
+  "source": "Regression.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "e36404e3",
+   "59993999"
+  ]
+ },
+ {
+  "title": "Should a randomized trial's Table 1 show P-values?",
+  "title_highlight": "P-values",
+  "category": "Reporting & publication",
+  "slides": [
+   {
+    "heading": "Testing baseline groups that chance formed",
+    "body": "This review of Table 1 P-values notes that in randomized trials they test whether treatments were randomly distributed, which is already known to be true.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "already known to be true",
+    "source": ""
+   }
+  ],
+  "takeaway": "Drop Table 1 P-values and judge each baseline difference by its size and its likely influence on the outcome, using clinical judgment.",
+  "takeaway_highlight": "judge each baseline difference",
+  "references": [
+   "Cole, J. B., Knack, S. K., & Driver, B. E. (2026). The value of P-values in “Table 1”. The American Journal of Emergency Medicine, 100, 182–186. https://doi.org/10.1016/j.ajem.2025.12.003"
+  ],
+  "caption": "Table 1 fallacy: a P-value cannot tell you whether a baseline imbalance matters.\n\nA small P-value says nothing about how large a baseline difference is or whether it matters clinically.\nIn large samples, trivial differences can look highly significant. In small samples, important differences can be hidden by a non-significant P-value.\nThe review suggests showing absolute differences with 95% confidence intervals, or standardized mean differences, and weighing each variable's known effect on the outcome.\nHow do you check baseline balance in your trials?",
+  "hook": "Table 1 fallacy: a P-value cannot tell you whether a baseline imbalance matters.",
+  "hashtags": [
+   "#Table1Fallacy",
+   "#RandomizedTrials",
+   "#CONSORT"
+  ],
+  "source_hint": "Sections 3, 6 and 7 of the review",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "18454200",
+  "source": "P-value.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "144c4de0"
+  ]
+ },
+ {
+  "title": "When research zeal clouds a doctor's duty to the patient",
+  "title_highlight": "research zeal",
+  "category": "Research ethics",
+  "slides": [
+   {
+    "heading": "Doctor and researcher: two duties in conflict",
+    "body": "This article on ethics in clinical research warns that a doctor-researcher serves two roles, and investigator zeal can cloud the physician's morality.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "investigator zeal can cloud",
+    "source": ""
+   }
+  ],
+  "takeaway": "Put the patient's health first, disclose risks and alternatives before enrolment, and never recruit a patient solely to complete the research.",
+  "takeaway_highlight": "",
+  "references": [
+   "Das, N., & Sil, A. (2017). Evolution of ethics in clinical research and ethics committee. Indian Journal of Dermatology, 62(4), 373. https://doi.org/10.4103/ijd.ijd_271_17"
+  ],
+  "caption": "Clinician-investigator conflict: how to protect patients when you also run the trial.\n\nA doctor who becomes a researcher serves two roles at once.\nThe source article says the zeal of an investigator can cloud the morality of the physician.\nIt cites the Declaration of Helsinki: the health of the patient is the first consideration.\nIt also asks for disclosure of side effects and alternatives before inclusion, and no exploitation of patients just to complete recruitment.\nHow do you separate your clinical role from your research role in practice?",
+  "hook": "Clinician-investigator conflict: how to protect patients when you also run the trial.",
+  "hashtags": [
+   "#ResearchEthics",
+   "#DualRole",
+   "#ClinicalTrials"
+  ],
+  "source_hint": "Introduction; Science versus Ethics; Principles of Ethics (justice, nonmaleficence)",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "cfe0411d",
+  "source": "Ethics.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "3a6990f9",
+   "5f7053b6",
+   "baba07fc"
+  ]
+ },
+ {
+  "title": "Six ethical principles, six protocol decisions",
+  "title_highlight": "Six ethical principles",
+  "category": "Research ethics",
+  "slides": [
+   {
+    "heading": "Values on paper do not protect participants",
+    "body": "This article on clinical research ethics names six principles, from autonomy to honesty, which stay abstract unless they shape the study design.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "six principles, from autonomy to honesty",
+    "source": ""
+   }
+  ],
+  "takeaway": "Turn each principle into a design element: consent form, risk-benefit check, equal risk sharing, harm disclosure, data security, honest reporting.",
+  "takeaway_highlight": "",
+  "references": [
+   "Das, N., & Sil, A. (2017). Evolution of ethics in clinical research and ethics committee. Indian Journal of Dermatology, 62(4), 373. https://doi.org/10.4103/ijd.ijd_271_17"
+  ],
+  "caption": "Ethical principles in clinical research: how to build them into your protocol.\n\nThe source article rests research ethics on autonomy, beneficence, justice, nonmaleficence, confidentiality and honesty.\nAutonomy means informed consent with risks and alternatives.\nBeneficence means weighing risks against benefits.\nJustice means risks and benefits shared fairly.\nNonmaleficence means discussing side effects first.\nConfidentiality covers data, samples and records.\nHonesty covers truthful reporting to participants, committees and regulators.\nWhich principle is hardest to document in your protocol?",
+  "hook": "Ethical principles in clinical research: how to build them into your protocol.",
+  "hashtags": [
+   "#ResearchEthics",
+   "#ProtocolDesign",
+   "#GoodClinicalPractice"
+  ],
+  "source_hint": "Principles of Ethics in Research Involving Human Subject",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "31e90fbe",
+  "source": "Ethics.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "3a6990f9",
+   "5f7053b6",
+   "baba07fc"
+  ]
+ },
+ {
+  "title": "What do ethics reviewers actually check in your protocol?",
+  "title_highlight": "ethics reviewers",
+  "category": "Research ethics",
+  "slides": [
+   {
+    "heading": "The review covers a full document set",
+    "body": "This article on ethics committees in India lists the documents they review: protocol, consent form, translation, brochure, advertisement and insurance.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "documents they review",
+    "source": ""
+   }
+  ],
+  "takeaway": "Submit a vernacular consent form, serious adverse event timelines and compensation cover, and avoid placebo when standard care exists.",
+  "takeaway_highlight": "vernacular consent form",
+  "references": [
+   "Das, N., & Sil, A. (2017). Evolution of ethics in clinical research and ethics committee. Indian Journal of Dermatology, 62(4), 373. https://doi.org/10.4103/ijd.ijd_271_17"
+  ],
+  "caption": "Ethics committee submission: what to include in your protocol before you apply.\n\nIn the source article, the protocol is reviewed for scientific rationale and the consent document for participant safety and welfare.\nIt adds that any amendment to approved documents needs a fresh approval.\nIts tips for investigators cover the consent form in the local language, reporting timelines for serious adverse events, compensation, trial registration and a progress report plan.\nThe context is the Indian regulatory system.\nWhat do your reviewers ask about most often?",
+  "hook": "Ethics committee submission: what to include in your protocol before you apply.",
+  "hashtags": [
+   "#EthicsCommittee",
+   "#ProtocolSubmission",
+   "#ResearchEthics"
+  ],
+  "source_hint": "Ethics Committee; Tips for Facing the Ethics Committee",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "8628f62b",
+  "source": "Ethics.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "3a6990f9",
+   "5f7053b6",
+   "baba07fc"
+  ]
+ },
+ {
+  "title": "Can you borrow a scale's published alpha for your own study?",
+  "title_highlight": "published alpha",
+  "category": "Research methods",
+  "slides": [
+   {
+    "heading": "Reliability values do not travel",
+    "body": "This primer on rating-scale reliability warns that internal consistency is specific to a study sample, so a borrowed value may not describe your data.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "specific to a study sample",
+    "source": ""
+   }
+  ],
+  "takeaway": "Calculate Cronbach's alpha in your own sample and report it for every tool used in the study, rather than quoting published values.",
+  "takeaway_highlight": "report it for every tool",
+  "references": [
+   "Menon, V., Grover, S., Gupta, S., Indu, P., Chacko, D., & Vidhukumar, K. (2025). A primer on reliability testing of a rating scale. Indian Journal of Psychiatry, 67(7), 725–729. https://doi.org/10.4103/indianjpsychiatry_584_25"
+  ],
+  "caption": "Cronbach's alpha describes your sample, not the scale in general. Did you report it for every tool?\n\nInternal consistency is estimated from the answers of one group of respondents.\nSo an alpha value describes that group and no other.\nThe primer advises reporting it for each tool you use, and for sub-domains when they are independent.\nIt also notes alpha is sensitive to the number of items, so read it with care.\nHave you ever seen a manuscript that reported no alpha from its own sample?",
+  "hook": "Cronbach's alpha describes your sample, not the scale in general. Did you report it for every tool?",
+  "hashtags": [
+   "#CronbachAlpha",
+   "#Psychometrics",
+   "#Reliability"
+  ],
+  "source_hint": "Internal consistency section and Box 1",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "3fd3843e",
+  "source": "Reliability.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "09267e83",
+   "8db520f3"
+  ]
+ },
+ {
+  "title": "A Pearson r of 1 can hide a 10-point score shift.",
+  "title_highlight": "Pearson r of 1",
+  "category": "Statistics",
+  "slides": [
+   {
+    "heading": "Correlation ignores level shifts",
+    "body": "This teaching article on rating-scale reliability describes retest scores that all rise 10 points. Pearson's r is 1, yet the scale is not reliable.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "",
+    "source": ""
+   }
+  ],
+  "takeaway": "For continuous test-retest scores, use the intraclass correlation coefficient, not Pearson's r, and report its model, type and definition.",
+  "takeaway_highlight": "intraclass correlation coefficient",
+  "references": [
+   "Menon, V., Grover, S., Gupta, S., Indu, P., Chacko, D., & Vidhukumar, K. (2025). A primer on reliability testing of a rating scale. Indian Journal of Psychiatry, 67(7), 725–729. https://doi.org/10.4103/indianjpsychiatry_584_25"
+  ],
+  "caption": "Test-retest reliability: why a perfect correlation can still mean an unreliable scale.\n\nPearson's r only asks whether scores move together, not whether they stay the same.\nThe primer's example used a stable personality trait, where a uniform rise at retest should count against reliability.\nIt also warns that a paired t-test can miss opposite individual changes that cancel out in the means.\nThe intraclass correlation coefficient is sensitive to agreement and to the ranking order of subjects.\nWhich statistic have you seen used for test-retest reliability in your field?",
+  "hook": "Test-retest reliability: why a perfect correlation can still mean an unreliable scale.",
+  "hashtags": [
+   "#TestRetest",
+   "#ICC",
+   "#Psychometrics"
+  ],
+  "source_hint": "Test-retest reliability section and Table 1",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "1ddd976f",
+  "source": "Reliability.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "09267e83",
+   "8db520f3"
+  ]
+ },
+ {
+  "title": "Can one test be fair in two ways at once?",
+  "title_highlight": "fair in two ways",
+  "category": "Critical appraisal",
+  "slides": [
+   {
+    "heading": "Two fairness definitions can conflict",
+    "body": "This paper on psychometric values notes that equal measurement and equal prediction across groups usually cannot both hold when group score levels differ.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "equal measurement and equal prediction",
+    "source": ""
+   }
+  ],
+  "takeaway": "Decide beforehand whether measurement invariance or equal prediction matters more, and justify it, since technical criteria cannot decide.",
+  "takeaway_highlight": "measurement invariance or equal prediction",
+  "references": [
+   "Wijsen, L. D., Borsboom, D., & Alexandrova, A. (2022). Values in psychometrics. Perspectives on Psychological Science, 17(3), 788–804."
+  ],
+  "caption": "Measurement invariance and fair prediction can clash when group score distributions differ.\n\nA test can relate to the latent trait in the same way in every group. That is measurement invariance.\nA test can also predict a criterion with the same regression in every group.\nThe article on values in psychometrics explains that these two definitions are inconsistent when latent trait distributions differ between groups.\nChoosing between them is a moral evaluation of how selection should work, not only a statistical one.\nHow do you document your fairness choices when you validate a scale?",
+  "hook": "Measurement invariance and fair prediction can clash when group score distributions differ.",
+  "hashtags": [
+   "#Psychometrics",
+   "#MeasurementInvariance",
+   "#TestFairness"
+  ],
+  "source_hint": "Section 'Fairness' (measurement invariance vs prediction invariance, Cleary definition, Millsap) and 'What Is to Be Done?'",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "3152fb4e",
+  "source": "Psichometry.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "faf07ef5"
+  ]
+ },
+ {
+  "title": "A case-control design can point toward a cause but cannot prove it",
+  "title_highlight": "",
+  "category": "Study design",
+  "slides": [
+   {
+    "heading": "Memory and control selection distort results",
+    "body": "This review of study designs notes that case-control studies depend on memory and on how cases and controls are chosen.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "depend on memory",
+    "source": ""
+   }
+  ],
+  "takeaway": "Match controls to cases on age and sex, expect recall bias, or nest the study in a cohort to record risk factors before disease.",
+  "takeaway_highlight": "",
+  "references": [
+   "Chidambaram, A. G., & Josephson, M. (2019). Clinical research study designs: The essentials. Pediatric Investigation, 3(4), 245–252. https://doi.org/10.1002/ped4.12166"
+  ],
+  "caption": "Case-control studies can flag a risk factor, but can they show cause?\n\nPeople with disease tend to remember past exposures better than people without disease, which is recall bias.\nThe review also stresses choosing cases and controls carefully, for example by matching.\nIn a case-control study nested in a cohort, risk factor data are collected before disease onset, which avoids recall bias.\nHow do you handle recall bias in your own case-control work?",
+  "hook": "Case-control studies can flag a risk factor, but can they show cause?",
+  "hashtags": [
+   "#CaseControl",
+   "#RecallBias",
+   "#StudyDesign"
+  ],
+  "source_hint": "Section: Case-control study, and case-control studies based within a defined cohort",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "52c6d504",
+  "source": "Study designs.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "62ac279d",
+   "393e0a94",
+   "5ae5644c"
+  ]
+ },
+ {
+  "title": "Who stays unaware in a triple-blind trial?",
+  "title_highlight": "triple-blind trial",
+  "category": "Randomization & blinding",
+  "slides": [
+   {
+    "heading": "Triple blinding is difficult and costly",
+    "body": "This review of study designs says triple-blinding hides allocation from three groups, and is harder and costlier to design.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "harder and costlier to design",
+    "source": ""
+   }
+  ],
+  "takeaway": "Mask participants, investigators and data analysts to allocation, but first check that your treatment can be blinded, as surgery cannot be.",
+  "takeaway_highlight": "investigators and data analysts",
+  "references": [
+   "Chidambaram, A. G., & Josephson, M. (2019). Clinical research study designs: The essentials. Pediatric Investigation, 3(4), 245–252. https://doi.org/10.1002/ped4.12166"
+  ],
+  "caption": "Triple-blind trials: who exactly is masked, and why is it hard?\n\nIn a triple-blinded study, participants, investigators and data analysts do not know group allocation.\nBlinding matters most when outcomes are subjective, because knowing the group can change responses or the attention given.\nSome treatments, such as surgery, cannot be blinded.\nHave you faced a trial where full masking was not feasible?",
+  "hook": "Triple-blind trials: who exactly is masked, and why is it hard?",
+  "hashtags": [
+   "#Blinding",
+   "#TripleBlind",
+   "#TrialDesign"
+  ],
+  "source_hint": "Section: Blinding",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "6f6dab1e",
+  "source": "Study designs.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "62ac279d",
+   "393e0a94",
+   "5ae5644c"
+  ]
+ },
+ {
+  "title": "Drug trial phases I to IV ask different questions",
+  "title_highlight": "Drug trial phases",
+  "category": "Study design",
+  "slides": [
+   {
+    "heading": "Sample size and question change at each phase",
+    "body": "This review of study designs describes four phases of US drug development, each with its own aim, subjects and sample size.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "aim, subjects and sample size",
+    "source": ""
+   }
+  ],
+  "takeaway": "Phase I seeks a safe dose (up to 30 people), II early efficacy (40–100), III definitive efficacy (300–3000), IV rare harms after approval.",
+  "takeaway_highlight": "III definitive efficacy (300–3000)",
+  "references": [
+   "Chidambaram, A. G., & Josephson, M. (2019). Clinical research study designs: The essentials. Pediatric Investigation, 3(4), 245–252."
+  ],
+  "caption": "Phase I, II, III, IV: what does each drug trial phase test?\n\nThe review links each phase to a primary endpoint: toxicity and adverse events in Phase I, response in Phase II.\nPhase III studies are randomized controlled trials, which can be placebo-controlled, equivalence, superiority or non-inferiority.\nPhase IV happens after approval and depends heavily on voluntary reporting of side effects.\nWhich phase do you find hardest to design well?",
+  "hook": "Phase I, II, III, IV: what does each drug trial phase test?",
+  "hashtags": [
+   "#ClinicalTrialPhases",
+   "#DrugDevelopment",
+   "#SampleSize"
+  ],
+  "source_hint": "Section: Overview of drug development in the United States of America",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "ea432489",
+  "source": "Study designs.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "62ac279d",
+   "393e0a94",
+   "5ae5644c"
+  ]
+ },
+ {
+  "title": "Is clustering central or incidental in your observational data?",
+  "title_highlight": "central or incidental",
+  "category": "Bias & confounding",
+  "slides": [
+   {
+    "heading": "Treating all clustered data alike",
+    "body": "This review of propensity score methods for clustered observational data says estimand and model choice depend on the type of clustering.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "type of clustering",
+    "source": ""
+   }
+  ],
+  "takeaway": "If treatment assignment varies by cluster, balance within clusters; if identical across clusters, balance the whole sample.",
+  "takeaway_highlight": "balance within clusters",
+  "references": [
+   "Chang, T., & Stuart, E. A. (2022). Propensity score methods for observational studies with clustered data: A review. Statistics in Medicine, 41(18), 3612–3626. https://doi.org/10.1002/sim.9437"
+  ],
+  "caption": "Propensity scores with clustered data: first decide what the clusters mean for your question.\n\nPatients nested in hospitals are common in observational research.\nWhen clustering is central, assignment may differ across clusters, so cluster-specific effects can matter.\nWhen it is incidental, assignment is presumed identical across clusters, and the overall effect is the aim.\nThis choice guides the estimand, the covariates and the propensity score model.\nHow do you decide what your clusters mean in your own analyses?",
+  "hook": "Propensity scores with clustered data: first decide what the clusters mean for your question.",
+  "hashtags": [
+   "#PropensityScore",
+   "#ClusteredData",
+   "#ObservationalStudies"
+  ],
+  "source_hint": "Section 1.1, Two perspectives on clustering",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "b7b03d5c",
+  "source": "Propensity score.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "9959bfe9"
+  ]
+ },
+ {
+  "title": "Is your recruitment AI tool affordable once it is integrated?",
+  "title_highlight": "recruitment AI tool",
+  "category": "Critical appraisal",
+  "slides": [
+   {
+    "heading": "Integration and customisation costs of recruitment AI",
+    "body": "This review of artificial intelligence in trials reports one patient-matching tool cost $250,000 to $500,000 per hospital record integration.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "$250,000 to $500,000",
+    "source": ""
+   }
+  ],
+  "takeaway": "Price per-site integration and customisation first, then pilot a recruitment AI tool on a low-risk task and A/B test it against usual methods.",
+  "takeaway_highlight": "",
+  "references": [
+   "Olawade, D. B., Fidelis, S. C., Marinze, S., Egbon, E., Osunmakinde, A., & Osborne, A. (2026). Artificial intelligence in clinical trials: A comprehensive review of opportunities, challenges, and future directions. International Journal of Medical Informatics, 206, 106141. https://doi.org/10.1016/j.ijmedinf.2025.106141"
+  ],
+  "caption": "Recruitment AI: integration and customisation costs decide whether a tool is worth adopting.\n\nA narrative review of artificial intelligence in clinical trials describes a matching tool that worked, yet was economically unsustainable.\nEach hospital record system needed extensive local customisation, including terminology, codes and units.\nThe review proposes a risk-stratified approach: start with low-risk uses, A/B test recruitment strategies, and keep physician and principal investigator review for eligibility decisions.\nHave you ever weighed the true cost of a recruitment tool before adopting it?",
+  "hook": "Recruitment AI: integration and customisation costs decide whether a tool is worth adopting.",
+  "hashtags": [
+   "#TrialRecruitment",
+   "#ArtificialIntelligence",
+   "#ClinicalTrials"
+  ],
+  "source_hint": "Section 4.1 (IBM Watson example) and Section 4.4 (risk-stratified framework)",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "54a9af01",
+  "source": "AI.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "4a7cd16f"
+  ]
+ },
+ {
+  "title": "Should you wait to analyse until all interviews are done?",
+  "title_highlight": "wait to analyse",
+  "category": "Research methods",
+  "slides": [
+   {
+    "heading": "Fixed interview guides can miss emerging ideas",
+    "body": "This overview of qualitative methods covers grounded theory, used when no hypothesis exists. A guide fixed in advance may miss topics participants raise.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "grounded theory",
+    "source": ""
+   }
+  ],
+  "takeaway": "Start coding around the third or fourth interview, revise the guide from what the codes reveal, and continue until no new information emerges.",
+  "takeaway_highlight": "revise the guide",
+  "references": [
+   "Grossoehme, D. H. (2014). Overview of Qualitative Research. Journal of Health Care Chaplaincy, 20(3), 109–122. https://doi.org/10.1080/08854726.2014.925660"
+  ],
+  "caption": "Grounded theory: how early codes can reshape later interview questions.\n\nGrounded theory works differently from most qualitative designs.\nData collection and analysis run side by side, and the emerging theory informs the next interviews.\nQuestions that do not elicit useful narratives are changed, and unexpected topics can be followed up.\nThe cycle continues until categories are saturated, which typically means no new information is being learned.\nHave you ever changed an interview guide midway through a project?",
+  "hook": "Grounded theory: how early codes can reshape later interview questions.",
+  "hashtags": [
+   "#GroundedTheory",
+   "#QualitativeResearch",
+   "#InterviewGuide"
+  ],
+  "source_hint": "Grounded theory research section: Design",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "15fe4547",
+  "source": "Qualitative Research.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "9cd8bee3",
+   "f38a90c7",
+   "278421ec"
+  ]
+ },
+ {
+  "title": "How do you show qualitative findings are trustworthy?",
+  "title_highlight": "trustworthy",
+  "category": "Critical appraisal",
+  "slides": [
+   {
+    "heading": "One coder's bias can shape every theme",
+    "body": "This overview of qualitative research says investigators shape and are shaped by their data. A single coder can carry personal bias into the findings.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "carry personal bias into the findings",
+    "source": ""
+   }
+  ],
+  "takeaway": "Use several coders with a preset rule for disagreements, keep a research diary of decisions, and member-check final findings with participants.",
+  "takeaway_highlight": "research diary of decisions",
+  "references": [
+   "Grossoehme, D. H. (2014). Overview of qualitative research. Journal of Health Care Chaplaincy, 20(3), 109–122."
+  ],
+  "caption": "Qualitative rigor: coding in a team, reflexive diaries and member checking.\n\nQualitative investigators are part of what they study, and the source says this does not devalue a study.\nThe key is to make it visible: articulate your biases and document your decisions.\nCoding is often done by a small group, and disagreements will happen, so settle the rule at the outset.\nMember checking asks participants whether they see themselves in the final model.\nWhich of these steps do you find hardest to apply?",
+  "hook": "Qualitative rigor: coding in a team, reflexive diaries and member checking.",
+  "hashtags": [
+   "#QualitativeRigor",
+   "#MemberChecking",
+   "#ReflexiveDiary"
+  ],
+  "source_hint": "Introduction and Ensuring Rigor, Validity, and Reliability sections",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "3e80a98b",
+  "source": "Qualitative Research.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "9cd8bee3",
+   "f38a90c7",
+   "278421ec"
+  ]
+ },
+ {
+  "title": "Ethnography, phenomenology or grounded theory: which fits your question?",
+  "title_highlight": "which fits your question",
+  "category": "Research methods",
+  "slides": [
+   {
+    "heading": "Three methodologies, three different questions",
+    "body": "This overview of qualitative research describes three common methodologies. Each is the method of choice for a different kind of question.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "three common methodologies",
+    "source": ""
+   }
+  ],
+  "takeaway": "Choose ethnography for a group's culture, phenomenology for lived meaning, and grounded theory to build theory when no hypothesis exists.",
+  "takeaway_highlight": "phenomenology for lived meaning",
+  "references": [
+   "Grossoehme, D. H. (2014). Overview of Qualitative Research. Journal of Health Care Chaplaincy, 20(3), 109–122. https://doi.org/10.1080/08854726.2014.925660"
+  ],
+  "caption": "Interviews can feed all three approaches, yet each approach pursues a different goal.\n\nQualitative research is not one method.\nEthnography aims to explain a culture, spoken and unspoken, to outsiders.\nPhenomenology explores what an experience means to a particular group, and is not the best choice if you need to generalize.\nGrounded theory builds a conceptual model where no hypothesis exists to test.\nWhich of the three do you use most often in your work?",
+  "hook": "Interviews can feed all three approaches, yet each approach pursues a different goal.",
+  "hashtags": [
+   "#Ethnography",
+   "#Phenomenology",
+   "#QualitativeMethods"
+  ],
+  "source_hint": "Ethnographic, Grounded theory and Phenomenology research sections",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "9c2bfc78",
+  "source": "Qualitative Research.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "9cd8bee3",
+   "f38a90c7",
+   "278421ec"
+  ]
+ },
+ {
+  "title": "Two safeguards, one confusion: which bias does each stop?",
+  "title_highlight": "",
+  "category": "Randomization & blinding",
+  "slides": [
+   {
+    "heading": "Allocation concealment versus blinding",
+    "body": "This narrative review of research methods says blinding differs from allocation concealment, so treating them as one can leave a bias unprotected.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "blinding differs from allocation concealment",
+    "source": ""
+   }
+  ],
+  "takeaway": "Conceal allocation before treatment to avoid selection bias; blind participants and evaluators after assignment to limit performance bias.",
+  "takeaway_highlight": "Conceal allocation before treatment",
+  "references": [
+   "Garg, R. (2016). Methodology for research I. Indian Journal of Anaesthesia, 60(9), 640. https://doi.org/10.4103/0019-5049.190619"
+  ],
+  "caption": "Allocation concealment vs blinding: they guard against different biases.\n\nBoth terms sound alike, but they act at different moments.\nConcealment protects the random assignment until the intervention starts. Blinding applies at and after the start of treatment.\nThe review lists central randomisation, pharmacy-coded drugs and opaque sealed envelopes as concealment methods.\nIt also says a manuscript should state who was blinded after assignment and how.\nDoes your trial report both safeguards separately?",
+  "hook": "Allocation concealment vs blinding: they guard against different biases.",
+  "hashtags": [
+   "#AllocationConcealment",
+   "#Blinding",
+   "#ClinicalTrials"
+  ],
+  "source_hint": "Sections on allocation concealment and blinding/masking, pp. 643-644",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "26fc91e9",
+  "source": "Methodology for research I.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "d6f905e9",
+   "5526e14d"
+  ]
+ },
+ {
+  "title": "Do you plan for confounders before the data arrive?",
+  "title_highlight": "before the data arrive",
+  "category": "Bias & confounding",
+  "slides": [
+   {
+    "heading": "Adjustment costs statistical power",
+    "body": "This narrative review of research methods notes that statistical adjustment for known confounders loses precision, that is, statistical power.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "statistical adjustment for known confounders",
+    "source": ""
+   }
+  ],
+  "takeaway": "List potential confounders at the design stage, then restrict, match or randomise rather than rely on statistical adjustment alone.",
+  "takeaway_highlight": "restrict, match or randomise",
+  "references": [
+   "Garg, R. (2016). Methodology for research I. Indian Journal of Anaesthesia, 60(9), 640–645."
+  ],
+  "caption": "Confounding: plan to prevent it at the design stage, not only to adjust for it.\n\nA confounder is a factor, not directly relevant to the research question, that also affects the outcome.\nThe review gives an example: diabetes in a study of a drug's haemodynamic effect in hypertensive patients.\nIt says confounding can be prevented or adjusted for in the analysis.\nRestriction, such as a limited age range, and matching are design options. Randomisation spreads known and unknown characteristics across groups.\nWhich confounders do you restrict in your protocols?",
+  "hook": "Confounding: plan to prevent it at the design stage, not only to adjust for it.",
+  "hashtags": [
+   "#Confounding",
+   "#StudyDesign",
+   "#ResearchMethods"
+  ],
+  "source_hint": "Section on bias and confounders, pp. 644-645",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "da5af761",
+  "source": "Methodology for research I.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "d6f905e9",
+   "5526e14d"
+  ]
+ },
+ {
+  "title": "Has the tool you use to build guidelines been tested for usability or validity?",
+  "title_highlight": "",
+  "category": "Critical appraisal",
+  "slides": [
+   {
+    "heading": "Most guideline development tools are untested",
+    "body": "This systematic survey of 46 guideline approaches found that 26 of 33 development tools gave no information on testing.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "26 of 33 development tools",
+    "source": ""
+   }
+  ],
+  "takeaway": "Before choosing a tool, check whether its developers searched the literature, explained how steps were set, and tested usability and validity.",
+  "takeaway_highlight": "tested usability and validity",
+  "references": [],
+  "caption": "Guideline development tools: do they report usability or validity testing?\n\nA systematic survey mapped tools for developing, reporting and assessing clinical practice guidelines.\nFor development tools, 26 of 33 gave no usability or validity information.\nNine of 13 reporting or assessment tools did give it.\nThe survey did not appraise the quality of the tool papers, so users must judge the methods themselves.\nHow do you check a tool before using it in a guideline project?",
+  "hook": "Guideline development tools: do they report usability or validity testing?",
+  "hashtags": [
+   "#ClinicalPracticeGuidelines",
+   "#CriticalAppraisal",
+   "#ResearchMethods"
+  ],
+  "source_hint": "Abstract, Results and Discussion (section 4)",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "a591e2c0",
+  "source": "evidence-based clinical practice guidelines.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "3819a6bc",
+   "7ec1fad2"
+  ]
+ },
+ {
+  "title": "Does a model's feature ranking reveal true drivers?",
+  "title_highlight": "feature ranking",
+  "category": "Critical appraisal",
+  "slides": [
+   {
+    "heading": "No ground truth for feature importance",
+    "body": "This opinion paper on machine learning in agriculture says SHAP (SHapley Additive Explanations) scores cannot be verified against any external truth.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "cannot be verified",
+    "source": ""
+   }
+  ],
+  "takeaway": "Treat SHAP values as hypotheses about how your model uses features, not as causal effects, and test them with sensitivity checks.",
+  "takeaway_highlight": "Treat SHAP values as hypotheses",
+  "references": [
+   "Takefuji, Y. (2026). Beyond the black box: Enhancing feature explainability in machine learning with SHAP and complementary approaches. Computers and Electronics in Agriculture, 240, 111226. https://doi.org/10.1016/j.compag.2025.111226"
+  ],
+  "caption": "SHAP values describe your model's logic, not causal truth in the data.\n\nPredictive accuracy can be checked against real outcomes. Feature importance cannot.\nThe paper notes that rankings can shift with data splits, hyperparameters or the random seed.\nCorrelated features may share or inflate credit, and an overfitted model can embed spurious patterns.\nIt proposes sensitivity analyses, stability tests and expert review alongside any SHAP-based interpretation.\nHow do you check whether a feature ranking in your own work is stable?",
+  "hook": "SHAP values describe your model's logic, not causal truth in the data.",
+  "hashtags": [
+   "#SHAP",
+   "#MachineLearning",
+   "#CriticalAppraisal"
+  ],
+  "source_hint": "Main text, paragraphs on the lack of ground truth and SHAP outputs as hypothesis generators",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "e3025208",
+  "source": "Beyond the black box.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "da69d2db"
+  ]
+ },
+ {
+  "title": "Who decides if qualitative findings apply elsewhere?",
+  "title_highlight": "qualitative findings",
+  "category": "Critical appraisal",
+  "slides": [
+   {
+    "heading": "Transferability is not the author's call",
+    "body": "This paper on trustworthiness in qualitative research notes that authors do not know each reader's setting.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "",
+    "source": ""
+   }
+  ],
+  "takeaway": "Describe context, setting, sample and inclusion criteria thickly, so readers can make their own transferability judgement.",
+  "takeaway_highlight": "transferability judgement",
+  "references": [
+   "Korstjens, I., & Moser, A. (2018). Series: Practical guidance to qualitative research. Part 4: Trustworthiness and publishing. European Journal of General Practice, 24(1), 120–124."
+  ],
+  "caption": "Transferability in qualitative research: the reader judges it, not you.\n\nQualitative studies cannot claim that findings apply everywhere.\nThe paper says the reader, not the researcher, makes the transferability judgement.\nIts diabetes self-management example reported setting, sample, sample strategy, clinical characteristics and interview procedure.\nWhat context details do you check before applying a qualitative study to your own setting?",
+  "hook": "Transferability in qualitative research: the reader judges it, not you.",
+  "hashtags": [
+   "#QualitativeResearch",
+   "#Transferability",
+   "#ThickDescription"
+  ],
+  "source_hint": "Trustworthiness section, transferability question and Box 2",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "ec156368",
+  "source": "Practical guidance to qualitative research.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "c980418d",
+   "556fe4ed",
+   "516af966"
+  ]
+ },
+ {
+  "title": "Can an outsider verify your qualitative analysis?",
+  "title_highlight": "qualitative analysis",
+  "category": "Research methods",
+  "slides": [
+   {
+    "heading": "Dependability and confirmability need proof",
+    "body": "This paper on qualitative trustworthiness says findings must be grounded in the data, not in the researcher's own preferences and viewpoints.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "grounded in the data",
+    "source": ""
+   }
+  ],
+  "takeaway": "Build an audit trail of notes on decisions, meetings, reflections and sampling so an external auditor can check your research path.",
+  "takeaway_highlight": "audit trail of notes",
+  "references": [
+   "Korstjens, I., & Moser, A. (2018). Series: Practical guidance to qualitative research. Part 4: Trustworthiness and publishing. European Journal of General Practice, 24(1), 120–124."
+  ],
+  "caption": "Audit trail in qualitative research: how an outsider can check your analysis.\n\nDependability concerns consistency. Confirmability concerns neutrality.\nThe paper names the audit trail as the strategy for both.\nIn its diabetes example, an auditor outside the team, an expert in grounded theory, examined records, meeting minutes and codes.\nThe audit report was shared with the whole team.\nHave you ever had your analysis audited by an outsider?",
+  "hook": "Audit trail in qualitative research: how an outsider can check your analysis.",
+  "hashtags": [
+   "#AuditTrail",
+   "#QualitativeResearch",
+   "#Trustworthiness"
+  ],
+  "source_hint": "Dependability and confirmability question; audit trail in Box 2",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "165c8574",
+  "source": "Practical guidance to qualitative research.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "c980418d",
+   "556fe4ed",
+   "516af966"
+  ]
+ },
+ {
+  "title": "Will editors understand why your study is qualitative?",
+  "title_highlight": "study is qualitative",
+  "category": "Reporting & publication",
+  "slides": [
+   {
+    "heading": "Editors may know quantitative work better",
+    "body": "This paper on publishing qualitative research notes that many medical editors know quantitative designs best and may rank qualitative work lower.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "may rank qualitative work lower",
+    "source": ""
+   }
+  ],
+  "takeaway": "Justify your qualitative design in the cover letter and attach a checklist: COREQ for interviews and focus groups, SRQR for any qualitative study.",
+  "takeaway_highlight": "attach a checklist",
+  "references": [
+   "Korstjens, I., & Moser, A. (2018). Series: Practical guidance to qualitative research. Part 4: Trustworthiness and publishing. European Journal of General Practice, 24(1), 120–124."
+  ],
+  "caption": "Qualitative manuscript rejected early? Your cover letter may be the fix.\n\nEditors ask whether a manuscript is new, true and relevant.\nThe paper advises explaining in the cover letter why the study needed a qualitative design, using more words than usual.\nCOREQ means Consolidated criteria for reporting qualitative research, with 32 items.\nSRQR means Standards for reporting qualitative research, with 21 items.\nWhat have you put in a cover letter for a qualitative paper?",
+  "hook": "Qualitative manuscript rejected early? Your cover letter may be the fix.",
+  "hashtags": [
+   "#COREQ",
+   "#SRQR",
+   "#QualitativePublishing"
+  ],
+  "source_hint": "Publishing section, editors' considerations; Box 3",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "16393015",
+  "source": "Practical guidance to qualitative research.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "c980418d",
+   "556fe4ed",
+   "516af966"
+  ]
+ },
+ {
+  "title": "Can an AB design show that a treatment works?",
+  "title_highlight": "AB design",
+  "category": "Study design",
+  "slides": [
+   {
+    "heading": "No replication of the effect",
+    "body": "This tutorial on single-subject designs explains that one baseline phase followed by one intervention phase cannot rule out outside causes of change.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "cannot rule out outside causes",
+    "source": ""
+   }
+  ],
+  "takeaway": "Treat AB results as descriptive only, and add a replication such as withdrawal or staggered baselines before claiming the intervention works.",
+  "takeaway_highlight": "descriptive only",
+  "references": [
+   "Byiers, B. J., Reichle, J., & Symons, F. J. (2012). Single-Subject Experimental Design for Evidence-Based Practice. American Journal of Speech-Language Pathology, 21(4), 397–414. https://doi.org/10.1044/1058-0360(2012/11-0036)"
+  ],
+  "caption": "AB design: why a baseline-plus-treatment sequence gives only descriptive evidence.\n\nA tutorial on single-subject experimental designs calls the AB design pre-experimental.\nIt can show a correlation between intervention and outcome, but not necessarily causation.\nIts value is as a building block for true experimental designs, and for preliminary data when time and resources are limited.\nHave you ever seen an AB result presented as proof of efficacy?",
+  "hook": "AB design: why a baseline-plus-treatment sequence gives only descriptive evidence.",
+  "hashtags": [
+   "#SingleCaseDesign",
+   "#ABDesign",
+   "#ResearchMethods"
+  ],
+  "source_hint": "Types of SSEDs: Pre-Experimental (AB) Design",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "ebb7b57b",
+  "source": "Single-Subject.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "bb9b1d85",
+   "ddbb2499",
+   "48685ada",
+   "e3c982e4",
+   "799e68bd"
+  ]
+ },
+ {
+  "title": "How many data points must precede treatment in a single-case study?",
+  "title_highlight": "data points",
+  "category": "Study design",
+  "slides": [
+   {
+    "heading": "Unstable baselines hide treatment effects",
+    "body": "This tutorial on single-subject designs warns that variable or already improving baseline data make any later change hard to attribute to treatment.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "variable or already improving baseline data",
+    "source": ""
+   }
+  ],
+  "takeaway": "Collect at least three baseline points, continuing until values vary little and show no improving trend, before introducing the intervention.",
+  "takeaway_highlight": "at least three baseline points",
+  "references": [
+   "Byiers, B. J., Reichle, J., & Symons, F. J. (2012). Single-Subject Experimental Design for Evidence-Based Practice. American Journal of Speech-Language Pathology, 21(4), 397–414. https://doi.org/10.1044/1058-0360(2012/11-0036)"
+  ],
+  "caption": "Baseline stability: when is a single-case baseline long enough to start treatment?\n\nIn single-subject designs, the baseline phase is the benchmark for every later comparison.\nThe tutorial describes two desirable qualities: stability, meaning limited variability, and no clear trend of improvement.\nIf stability is not reached, more measurements should be taken, or extra controls added to reduce variability.\nHow do you decide when a baseline is stable enough?",
+  "hook": "Baseline stability: when is a single-case baseline long enough to start treatment?",
+  "hashtags": [
+   "#SingleCaseDesign",
+   "#Baseline",
+   "#ResearchMethods"
+  ],
+  "source_hint": "Analysis of Effects in SSEDs: Desirable Qualities of Baseline Data",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "fac754f2",
+  "source": "Single-Subject.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "bb9b1d85",
+   "ddbb2499",
+   "48685ada",
+   "e3c982e4",
+   "799e68bd"
+  ]
+ },
+ {
+  "title": "Why can repeated measures on one person fool parametric tests?",
+  "title_highlight": "parametric tests",
+  "category": "Statistics",
+  "slides": [
+   {
+    "heading": "Autocorrelation breaks independence",
+    "body": "This tutorial on single-subject designs notes that repeated measures from one person depend on each other, inflating Type 1 error in conventional tests.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "depend on each other",
+    "source": ""
+   }
+  ],
+  "takeaway": "Avoid t tests on single-case series; use visual analysis or a time-series method that models autocorrelation, with effect criteria set in advance.",
+  "takeaway_highlight": "time-series method",
+  "references": [
+   "Byiers, B. J., Reichle, J., & Symons, F. J. (2012). Single-subject experimental design for evidence-based practice. American Journal of Speech-Language Pathology, 21(4), 397–414."
+  ],
+  "caption": "Autocorrelation in single-case data: why standard significance tests can mislead.\n\nEach data point in a single-subject series comes from the same person, so one point may influence the next.\nThat violates the independence assumption and affects Type 1 error rates.\nThe tutorial adds that traditional nonparametric tests do not necessarily avoid the problem and may have power issues.\nHave you used time-series methods for single-case data?",
+  "hook": "Autocorrelation in single-case data: why standard significance tests can mislead.",
+  "hashtags": [
+   "#Autocorrelation",
+   "#SingleCaseDesign",
+   "#Biostatistics"
+  ],
+  "source_hint": "Evaluating Results in SSED Research: Statistical Analysis and SSED, Effect detection",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "1d9d6055",
+  "source": "Single-Subject.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "bb9b1d85",
+   "ddbb2499",
+   "48685ada",
+   "e3c982e4",
+   "799e68bd"
+  ]
+ },
+ {
+  "title": "Which single-case design replicates an effect without removing the treatment?",
+  "title_highlight": "single-case design",
+  "category": "Study design",
+  "slides": [
+   {
+    "heading": "Withdrawal designs can fail or harm",
+    "body": "This tutorial on single-subject designs notes that learned skills may not reverse, and withdrawing an effective treatment raises ethical concerns.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "learned skills may not reverse",
+    "source": ""
+   }
+  ],
+  "takeaway": "When behavior is nonreversible or withdrawal is unethical, use a multiple-baseline design with staggered starts across three or more conditions.",
+  "takeaway_highlight": "multiple-baseline design",
+  "references": [
+   "Byiers, B. J., Reichle, J., & Symons, F. J. (2012). Single-Subject Experimental Design for Evidence-Based Practice. American Journal of Speech-Language Pathology, 21(4), 397–414. https://doi.org/10.1044/1058-0360(2012/11-0036)"
+  ],
+  "caption": "Multiple-baseline design: replicating a treatment effect without a return to baseline.\n\nThe tutorial explains that ABAB designs assume the behavior returns to pre-intervention levels when treatment stops.\nA multiple-baseline design replicates the effect across behaviors, people, stimuli or settings instead.\nThe conditions must be independent yet comparable, and some may wait in baseline for a long time.\nWhen did you last choose a design because withdrawal was not an option?",
+  "hook": "Multiple-baseline design: replicating a treatment effect without a return to baseline.",
+  "hashtags": [
+   "#MultipleBaseline",
+   "#SingleCaseDesign",
+   "#ResearchEthics"
+  ],
+  "source_hint": "Types of SSEDs: Withdrawal designs and Multiple-Baseline/Multiple-Probe Designs",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "186129e9",
+  "source": "Single-Subject.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "bb9b1d85",
+   "ddbb2499",
+   "48685ada",
+   "e3c982e4",
+   "799e68bd"
+  ]
+ },
+ {
+  "title": "Rapidly alternating treatments: how do you check for interference?",
+  "title_highlight": "alternating treatments",
+  "category": "Study design",
+  "slides": [
+   {
+    "heading": "Conditions can interfere with each other",
+    "body": "This tutorial on single-subject designs notes that when one participant receives every condition, order effects or carryover can blur the results.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "order effects or carryover",
+    "source": ""
+   }
+  ],
+  "takeaway": "End with a final phase delivering only the best-performing treatment, to confirm it stays effective when given alone.",
+  "takeaway_highlight": "final phase",
+  "references": [
+   "Byiers, B. J., Reichle, J., & Symons, F. J. (2012). Single-Subject Experimental Design for Evidence-Based Practice. American Journal of Speech-Language Pathology, 21(4), 397–414. https://doi.org/10.1044/1058-0360(2012/11-0036)"
+  ],
+  "caption": "Multiple-treatment interference: confirming the winning treatment in single-case comparisons.\n\nAlternating treatments designs compare two or more interventions in relatively few sessions.\nThe tutorial warns that the same participant is exposed to every condition, so independent effects cannot be disentangled.\nIt recommends a final phase of the best treatment alone, and notes that outcome behaviors must be readily reversible.\nDo you add a confirmation phase when comparing treatments in one participant?",
+  "hook": "Multiple-treatment interference: confirming the winning treatment in single-case comparisons.",
+  "hashtags": [
+   "#AlternatingTreatments",
+   "#SingleCaseDesign",
+   "#CarryoverEffect"
+  ],
+  "source_hint": "Types of SSEDs: Multiple-Treatment Designs; Advantages and disadvantages of ATDs and AATDs",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "044d4ef3",
+  "source": "Single-Subject.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "bb9b1d85",
+   "ddbb2499",
+   "48685ada",
+   "e3c982e4",
+   "799e68bd"
+  ]
+ },
+ {
+  "title": "Co-production or co-creation: are you using the terms interchangeably?",
+  "title_highlight": "co-creation",
+  "category": "Research methods",
+  "slides": [
+   {
+    "heading": "Terms blurred across disciplines",
+    "body": "This review of healthcare co-creation notes ambiguity in how co-production and co-creation are used. It therefore searched for both terms.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "",
+    "source": ""
+   }
+  ],
+  "takeaway": "Define co-production as participation in service delivery and co-creation as the value generated by that interaction; state both definitions.",
+  "takeaway_highlight": "",
+  "references": [
+   "Fusco, F., Marsilio, M., & Guglielmetti, C. (2023). Co-creation in healthcare: framing the outcomes and their determinants. Journal of Service Management, 34(6), 1–26. https://doi.org/10.1108/josm-06-2021-0212"
+  ],
+  "caption": "Co-production vs co-creation: define both terms before you report.\n\nA structured review of 161 articles on healthcare co-creation found that the two terms are often blurred.\nThe review treats co-production as a component of co-creation.\nCo-creation is the value formed through resource integration between users and providers.\nA short definition in your methods section lets readers compare your study with others.\nHow do you define these terms in your own protocols?",
+  "hook": "Co-production vs co-creation: define both terms before you report.",
+  "hashtags": [
+   "#CoCreation",
+   "#Coproduction",
+   "#ResearchMethods"
+  ],
+  "source_hint": "Sections 2 and 5.2 (theoretical background; theoretical implications)",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "9b779752",
+  "source": "Co-creation in healthcare.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "2b483753",
+   "6c1443b9",
+   "30115d03",
+   "e7926d6c",
+   "51378d9c"
+  ]
+ },
+ {
+  "title": "Can patient participation in care backfire?",
+  "title_highlight": "backfire",
+  "category": "Bias & confounding",
+  "slides": [
+   {
+    "heading": "Co-creation can also destroy value",
+    "body": "This review of 161 articles on healthcare co-creation found a focus on benefits, while anxiety, stigma and staff burnout were also reported.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "anxiety, stigma and staff burnout",
+    "source": ""
+   }
+  ],
+  "takeaway": "Measure harms next to benefits: patient anxiety and exclusion, staff workload and burnout, and variable service quality.",
+  "takeaway_highlight": "Measure harms next to benefits",
+  "references": [
+   "Fusco, F., Marsilio, M., & Guglielmetti, C. (2023). Co-creation in healthcare: Framing the outcomes and their determinants. Journal of Service Management, 34(6), 1–26."
+  ],
+  "caption": "Value co-destruction: are you measuring the harms of patient participation?\n\nA literature review of healthcare co-creation notes that the field tends to stress benefits over pitfalls.\nReported drawbacks include patient anxiety, stigma, feelings of inadequacy and exclusion.\nProviders and staff may face erratic quality, extra costs, pressure and workload.\nEvidence on staff burnout is mixed, which is a reason to measure it.\nWhich unintended outcomes do you track in participatory projects?",
+  "hook": "Value co-destruction: are you measuring the harms of patient participation?",
+  "hashtags": [
+   "#ValueCoDestruction",
+   "#PatientParticipation",
+   "#OutcomeMeasurement"
+  ],
+  "source_hint": "Sections 4.1 and 5.1.1 (RO #3, unveiling value co-destruction)",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "22b18958",
+  "source": "Co-creation in healthcare.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "2b483753",
+   "6c1443b9",
+   "30115d03",
+   "e7926d6c",
+   "51378d9c"
+  ]
+ },
+ {
+  "title": "Who else gains or loses from patient co-creation?",
+  "title_highlight": "gains or loses",
+  "category": "Endpoints & outcomes",
+  "slides": [
+   {
+    "heading": "Outcomes studied in a patient-provider bubble",
+    "body": "This review of 161 articles found particular attention on patients and providers, with little on caregivers, professionals and community.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "little on caregivers, professionals and community",
+    "source": ""
+   }
+  ],
+  "takeaway": "Define outcomes for each beneficiary group, from patients to staff and community, and assess how they interact over time in a systems view.",
+  "takeaway_highlight": "how they interact over time",
+  "references": [
+   "Fusco, F., Marsilio, M., & Guglielmetti, C. (2023). Co-creation in healthcare: framing the outcomes and their determinants. Journal of Service Management, 34(6), 1–26. https://doi.org/10.1108/josm-06-2021-0212"
+  ],
+  "caption": "Co-creation outcomes: look beyond the patient-provider pair to the whole system.\n\nA systematic review of healthcare co-creation sorted outcomes by beneficiary: users, providers, professionals and community.\nOutcomes were mostly examined in isolation and at a single point in time.\nThe authors suggest longitudinal designs and multi-stakeholder evaluation.\nThey also note that value is a system-level construct, not only individual well-being.\nWhich actors does your evaluation currently leave out?",
+  "hook": "Co-creation outcomes: look beyond the patient-provider pair to the whole system.",
+  "hashtags": [
+   "#CoCreation",
+   "#OutcomeSelection",
+   "#SystemsThinking"
+  ],
+  "source_hint": "Section 5.1.1 (RO #1 and RO #2) and Section 4.1",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "1230f1ec",
+  "source": "Co-creation in healthcare.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "2b483753",
+   "6c1443b9",
+   "30115d03",
+   "e7926d6c",
+   "51378d9c"
+  ]
+ },
+ {
+  "title": "Is your co-creation initiative stable enough to evaluate?",
+  "title_highlight": "stable enough to evaluate",
+  "category": "Study design",
+  "slides": [
+   {
+    "heading": "Unstructured co-creation is hard to coordinate",
+    "body": "This review of healthcare co-creation found that poorly coordinated patient involvement without clear responsibilities can produce erratic service quality.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "erratic service quality",
+    "source": ""
+   }
+  ],
+  "takeaway": "Before starting, assign a coordinator, define each party's responsibilities and selection criteria, and plan how outcomes will be measured.",
+  "takeaway_highlight": "define each party's responsibilities",
+  "references": [
+   "Fusco, F., Marsilio, M., & Guglielmetti, C. (2023). Co-creation in healthcare: framing the outcomes and their determinants. Journal of Service Management, 34(6), 1–26. https://doi.org/10.1108/josm-06-2021-0212"
+  ],
+  "caption": "Co-creation governance: formal roles and rules make initiatives easier to evaluate.\n\nA systematic review of healthcare co-creation found that formalized structures tend to facilitate it.\nExamples are a multidisciplinary team, a facilitator and written rules on roles and boundaries.\nSelection criteria and an evaluation plan should be clear before co-creation begins.\nThe authors also warn that too much formalization may discourage participation.\nHow do you set roles in participatory projects?",
+  "hook": "Co-creation governance: formal roles and rules make initiatives easier to evaluate.",
+  "hashtags": [
+   "#CoCreation",
+   "#StudyDesign",
+   "#ProgramEvaluation"
+  ],
+  "source_hint": "Sections 4.2.3.2 and 4.2.3.3 (institutional arrangements; planning and accountability)",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "7a819e47",
+  "source": "Co-creation in healthcare.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "2b483753",
+   "6c1443b9",
+   "30115d03",
+   "e7926d6c",
+   "51378d9c"
+  ]
+ },
+ {
+  "title": "Is your co-creation design excluding people with low health literacy?",
+  "title_highlight": "low health literacy",
+  "category": "Research ethics",
+  "slides": [
+   {
+    "heading": "A review of what shapes participation",
+    "body": "This review of 161 articles on healthcare co-creation examines which factors help or hinder patient participation, including how users are selected.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "",
+    "source": ""
+   }
+  ],
+  "takeaway": "Define selection criteria for co-creation clearly, because unclear criteria based on skills or education may marginalize some patients.",
+  "takeaway_highlight": "",
+  "references": [
+   "Fusco, F., Marsilio, M., & Guglielmetti, C. (2023). Co-creation in healthcare: framing the outcomes and their determinants. Journal of Service Management, 34(6), 1–26. https://doi.org/10.1108/josm-06-2021-0212"
+  ],
+  "caption": "Who gets chosen for co-creation, and who is left out?\n\nA systematic review of healthcare co-creation lists user skills, health literacy, time and money as factors that help or hinder participation.\nThe review also describes training to improve users' health literacy and clarify their roles.\nHow do you make participatory work accessible?",
+  "hook": "Who gets chosen for co-creation, and who is left out?",
+  "hashtags": [
+   "#HealthLiteracy",
+   "#CoCreation",
+   "#InclusiveResearch"
+  ],
+  "source_hint": "Sections 4.1.1, 4.2.2.1 and 4.2.3.2 (user antecedents; selection criteria)",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "a21062cc",
+  "source": "Co-creation in healthcare.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "2b483753",
+   "6c1443b9",
+   "30115d03",
+   "e7926d6c",
+   "51378d9c"
+  ]
+ },
+ {
+  "title": "Can accuracy hide bias from imbalanced classes?",
+  "title_highlight": "imbalanced classes",
+  "category": "Statistics",
+  "slides": [
+   {
+    "heading": "Imbalanced classes in outcome prediction",
+    "body": "This scoping review of 94 machine-learning studies using patient questionnaires found 64 had imbalanced classes; 29 of those never mentioned the problem.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "64 had imbalanced classes",
+    "source": ""
+   }
+  ],
+  "takeaway": "Justify metrics that can expose class imbalance bias, such as balanced accuracy and F1 score, rather than plain accuracy.",
+  "takeaway_highlight": "balanced accuracy and F1 score",
+  "references": [
+   "Wójcik, Z., Dimitrova, V., Warrington, L., Velikova, G., & Absolom, K. (2025). Using artificial intelligence to predict patient outcomes from patient-reported outcome measures: a scoping review. Health and Quality of Life Outcomes, 23(1). https://doi.org/10.1186/s12955-025-02365-z"
+  ],
+  "caption": "Class imbalance: accuracy alone can mislead when one outcome is rare.\n\nA scoping review of prediction models built on patient-reported data looked at how they were developed and evaluated.\nMost of the 94 papers it analysed used datasets with unequal class sizes, and some did not mention the problem.\nThe review argues that metric choice should be justified and able to uncover bias from imbalance.\nCheck your own results: would they change if you looked beyond overall accuracy?\nWhich metrics do you report for imbalanced outcomes?",
+  "hook": "Class imbalance: accuracy alone can mislead when one outcome is rare.",
+  "hashtags": [
+   "#ClassImbalance",
+   "#MachineLearning",
+   "#PROMs"
+  ],
+  "source_hint": "Results (Data pre-processing) and Discussion (Data pre-processing)",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "0b6fdd96",
+  "source": "AI outcome prediction.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "8f18947c",
+   "7f7e6dc3",
+   "667e8d5c",
+   "83f26b5b",
+   "7ad02779"
+  ]
+ },
+ {
+  "title": "When should you balance classes: before or after the split?",
+  "title_highlight": "",
+  "category": "Research methods",
+  "slides": [
+   {
+    "heading": "Real data are never perfectly balanced",
+    "body": "This scoping review of 94 prediction studies using patient questionnaires found class balancing applied inconsistently and without justification.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "inconsistently and without justification",
+    "source": ""
+   }
+  ],
+  "takeaway": "Split the data first, balance only the training set, and test the model on data unaffected by sampling so results reflect real class proportions.",
+  "takeaway_highlight": "balance only the training set",
+  "references": [
+   "Wójcik, Z., Dimitrova, V., Warrington, L., Velikova, G., & Absolom, K. (2025). Using artificial intelligence to predict patient outcomes from patient-reported outcome measures: a scoping review. Health and Quality of Life Outcomes, 23(1). https://doi.org/10.1186/s12955-025-02365-z"
+  ],
+  "caption": "Resampling before the train-test split can distort how you validate a model.\n\nBalancing methods such as resampling are common in prediction modelling.\nThe scoping review notes that balancing before the train and test split can cause problems in validation.\nIts reasoning: real data is never perfectly balanced, so the test set should stay unaffected by sampling methods.\nOrder of steps matters as much as the method itself.\nIn your pipeline, where does the split happen?",
+  "hook": "Resampling before the train-test split can distort how you validate a model.",
+  "hashtags": [
+   "#TrainTestSplit",
+   "#Resampling",
+   "#PredictionModels"
+  ],
+  "source_hint": "Discussion (Data pre-processing)",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "b623aec2",
+  "source": "AI outcome prediction.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "8f18947c",
+   "7f7e6dc3",
+   "667e8d5c",
+   "83f26b5b",
+   "7ad02779"
+  ]
+ },
+ {
+  "title": "Is your handling of missing questionnaire data reported and justified?",
+  "title_highlight": "missing questionnaire data",
+  "category": "Data management",
+  "slides": [
+   {
+    "heading": "Silent missingness and default imputation",
+    "body": "This scoping review of 94 prediction studies using patient questionnaires found 30 never reported missing data and only 53 named an imputation technique.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "only 53 named an imputation technique",
+    "source": ""
+   }
+  ],
+  "takeaway": "Report missing data and justify the imputation method, since complete case analysis and mean, median or mode imputation can frequently cause bias.",
+  "takeaway_highlight": "justify the imputation method",
+  "references": [
+   "Wójcik, Z., Dimitrova, V., Warrington, L., Velikova, G., & Absolom, K. (2025). Using artificial intelligence to predict patient outcomes from patient-reported outcome measures: a scoping review. Health and Quality of Life Outcomes, 23, Article 37."
+  ],
+  "caption": "Missing data in patient-reported outcomes: report it and justify imputation.\n\nPatient-reported outcomes often have gaps, and how you fill them matters.\nIn the scoping review, 30 papers did not say whether data were missing, so readers cannot tell if there were none or if they went undisclosed.\nThe most common techniques were complete case analysis and mean, median or mode imputation.\nThe review points out that these can frequently cause bias and were rarely justified.\nHow do you document missingness in your datasets?",
+  "hook": "Missing data in patient-reported outcomes: report it and justify imputation.",
+  "hashtags": [
+   "#MissingData",
+   "#Imputation",
+   "#PatientReportedOutcomes"
+  ],
+  "source_hint": "Results and Discussion (Data pre-processing)",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "7ca9fcf4",
+  "source": "AI outcome prediction.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "8f18947c",
+   "7f7e6dc3",
+   "667e8d5c",
+   "83f26b5b",
+   "7ad02779"
+  ]
+ },
+ {
+  "title": "Can others reproduce your model if its tuning is not reported?",
+  "title_highlight": "tuning is not reported",
+  "category": "Reporting & publication",
+  "slides": [
+   {
+    "heading": "Tuned but not reported",
+    "body": "This scoping review of 94 prediction studies using patient questionnaires found 47 tuned model settings, yet only 16 of those reported the values used.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "",
+    "source": ""
+   }
+  ],
+  "takeaway": "Report the final hyperparameter values and the optimisation technique, and justify both, so others can reproduce your results.",
+  "takeaway_highlight": "final hyperparameter values",
+  "references": [
+   "Wójcik, Z., Dimitrova, V., Warrington, L., Velikova, G., & Absolom, K. (2025). Using artificial intelligence to predict patient outcomes from patient-reported outcome measures: a scoping review. Health and Quality of Life Outcomes, 23, Article 37."
+  ],
+  "caption": "Hyperparameters: if you do not publish them, nobody can rerun your model.\n\nMachine-learning models depend on settings chosen during tuning.\nIn the scoping review, half of the papers reported tuning, but about two thirds of those did not give the values used.\nThe review states that hyperparameters and their optimisation technique should always be reported and justified.\nIt links this to the reproducibility of results.\nDo your methods sections let a colleague rebuild your model?",
+  "hook": "Hyperparameters: if you do not publish them, nobody can rerun your model.",
+  "hashtags": [
+   "#Reproducibility",
+   "#Hyperparameters",
+   "#MachineLearning"
+  ],
+  "source_hint": "Results (Model development) and Discussion (Model development)",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "bfeab2a8",
+  "source": "AI outcome prediction.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "8f18947c",
+   "7f7e6dc3",
+   "667e8d5c",
+   "83f26b5b",
+   "7ad02779"
+  ]
+ },
+ {
+  "title": "Why flatten repeated patient questionnaires into one snapshot?",
+  "title_highlight": "one snapshot",
+  "category": "Research methods",
+  "slides": [
+   {
+    "heading": "Time-series data analysed as single time points",
+    "body": "This scoping review of questionnaire-based prediction studies found 74 of 94 used one time point; only 3 used models handling temporal dependencies.",
+    "image_prompt": "",
+    "photo_query": "",
+    "highlight": "",
+    "source": ""
+   }
+  ],
+  "takeaway": "Model repeated questionnaires as trajectories, with a recurrent model or change-over-time features, not one value per patient.",
+  "takeaway_highlight": "",
+  "references": [
+   "Wójcik, Z., Dimitrova, V., Warrington, L., Velikova, G., & Absolom, K. (2025). Using artificial intelligence to predict patient outcomes from patient-reported outcome measures: a scoping review. Health and Quality of Life Outcomes, 23(1). https://doi.org/10.1186/s12955-025-02365-z"
+  ],
+  "caption": "Repeated assessments: model the trajectory, not a single time point.\n\nPatients often complete questionnaires several times, yet most prediction models in the scoping review used one time point.\nAmong studies with repeated data, some encoded change in the features, and some kept only one value, such as the first follow-up.\nThe review notes that deep learning models for time series may capture more complex dependencies.\nHow do you handle repeated patient-reported measures in your models?",
+  "hook": "Repeated assessments: model the trajectory, not a single time point.",
+  "hashtags": [
+   "#Longitudinal",
+   "#TimeSeries",
+   "#PredictionModels"
+  ],
+  "source_hint": "Results and Discussion (Model development), Table 3",
+  "lay_abstract": true,
+  "no_images": true,
+  "takeaway_label": "",
+  "lay_left": [],
+  "id": "66dc22e4",
+  "source": "AI outcome prediction.pdf",
+  "writer": "anthropic/claude-sonnet-5.5",
+  "replaces": [
+   "8f18947c",
+   "7f7e6dc3",
+   "667e8d5c",
+   "83f26b5b",
+   "7ad02779"
+  ]
+ }
+]
