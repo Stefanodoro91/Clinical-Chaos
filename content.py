@@ -1420,14 +1420,21 @@ def clinical_posts(part, filename, brand, published=(), max_posts=1):
     return posts, focus, why
 
 
-def generate_posts(part, filename, brand, max_posts=12, published=()):
+def generate_posts(part, filename, brand, max_posts=12, published=(), topics=()):
     """Post di metodologia nel formato breve da QUALSIASI fonte (materiale del proprietario, paper metodologico,
-    linea guida, revisione): se ne estraggono sempre i messaggi metodologici, poi la rifinitura."""
+    linea guida, revisione): se ne estraggono sempre i messaggi metodologici, poi la rifinitura. `topics`: temi da
+    coprire, uno per post (riscrittura della coda: si riparte dai temi già scelti)."""
     story = story_on()
     prompt = (METHOD_STORY_PROMPT if story else METHOD_POST_PROMPT).format(
         brand=brand, max_posts=max_posts, filename=filename, categories=", ".join(CATEGORIES),
         format_rules=STORY_RULES if story else LAY_FORMAT_RULES, other_fields=_STORY_OTHER_FIELDS,
         published="; ".join(published) if published else "none")
+    if topics:
+        prompt += ("\n\nTHEMES TO COVER (these override the free choice of messages above): write one post per theme "
+                   "below, in this order. Each theme gives the angle; build the post ONLY from what the source says "
+                   "about it, and leave out a theme the source does not support. Two posts must never make the same "
+                   "point, and none may repeat an already published post.\n"
+                   + "\n".join(f"{i}. {t}" for i, t in enumerate(topics, 1)))
     material = material_text(part)
     cleaned = []
     for attempt in range(2):
