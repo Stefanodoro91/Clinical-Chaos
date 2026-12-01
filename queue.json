@@ -1,53 +1,5 @@
 [
   {
-    "title": "Parametric vs Nonparametric: The Cost of Power",
-    "title_highlight": "The Cost of Power",
-    "category": "Statistics",
-    "slides": [
-      {
-        "heading": "Asymptotic Relative Efficiency",
-        "body": "Asymptotic Relative Efficiency defines how many more subjects are needed for a nonparametric test to have equivalent power as a parametric test for a fixed Type I error rate.",
-        "image_prompt": "two parallel lines of simple figures of different lengths, with a researcher holding a measuring tape and counting groups of people at a wooden table",
-        "highlight": "",
-        "source": ""
-      },
-      {
-        "heading": "The Price of Using Nonparametric Tests",
-        "body": "The ARE of the Wilcoxon Rank Sum Test versus the t-test when underlying assumptions are satisfied is zero point nine five five. There is minimal power loss when data are normal.",
-        "image_prompt": "a simple weighing scale holding two almost identical pill bottles, showing a minuscule difference between the two pans under a bright desk lamp",
-        "highlight": "",
-        "source": ""
-      },
-      {
-        "heading": "Massive Gains When Normality Fails",
-        "body": "Nonparametric tests are much more powerful than their parametric counterparts when underlying distributions are heavy tailed or have extreme skewness. In some cases ARE became infinite.",
-        "image_prompt": "a crowded room of simple figures separating into two contrasting paths, guided by a large glowing arrow pointing toward a robust shielded container",
-        "highlight": "",
-        "source": ""
-      }
-    ],
-    "takeaway": "Using nonparametric tests when data are normal results in minimal power loss, but brings massive power gains when normality fails.",
-    "takeaway_highlight": "minimal power loss",
-    "references": [
-      "Hodges, J. L., & Lehmann, E. L. (1956). The Efficiency of Some Nonparametric Competitors of the $t$-Test. The Annals of Mathematical Statistics, 27(2), 324–335. https://doi.org/10.1214/aoms/1177728261",
-      "Chernoff, H., & Savage, I. (1958). Asymptotic normality and efficiency of certain nonparametric tests. Ann Math Stat, 29, 927-999."
-    ],
-    "caption": "Choosing between parametric and nonparametric tests often sparks heated debates among researchers. While t-tests are the gold standard for normal distributions, real-world biomedical data rarely cooperate. Knowing the Asymptotic Relative Efficiency helps us weigh the small cost of nonparametrics against their massive protection against skewed data. Have you ever swapped a t-test for a Wilcoxon test mid-analysis?",
-    "hashtags": [
-      "#Biostatistics",
-      "#ClinicalTrials",
-      "#DataAnalysis",
-      "#Statistics",
-      "#ResearchMethods",
-      "#SamplePower",
-      "#Methodology",
-      "#ClinicalResearch"
-    ],
-    "source_hint": "page 2",
-    "id": "af630a09",
-    "source": "Parametric vs non parametric.pdf"
-  },
-  {
     "title": "How to Interpret a Linear Regression Coefficient",
     "title_highlight": "Linear Regression Coefficient",
     "category": "Statistics",

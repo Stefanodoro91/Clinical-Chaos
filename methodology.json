@@ -209,5 +209,35 @@
       "Augenstein, T. E., & Krishnan, C. (2026). Low-cost Devices for Stroke Rehabilitation: A Review of Approaches, Designs, and Evidence. Restorative Neurology and Neuroscience, 44(2), 198–218. https://doi.org/10.1177/09226028261423567"
     ],
     "cover": "published_images/2026-11-28-280f81e7/slide-1.jpg"
+  },
+  "af630a09": {
+    "id": "af630a09",
+    "date": "2026-12-01",
+    "title": "Parametric vs nonparametric: the cost of power",
+    "category": "Statistics",
+    "takeaway": "Using nonparametric tests when data are normal results in minimal power loss, but brings massive power gains when normality fails.",
+    "points": [
+      {
+        "heading": "Asymptotic Relative Efficiency",
+        "body": "Asymptotic Relative Efficiency defines how many more subjects are needed for a nonparametric test to have equivalent power as a parametric test for a fixed Type I error rate.",
+        "source": ""
+      },
+      {
+        "heading": "The price of using nonparametric tests",
+        "body": "The ARE of the Wilcoxon Rank Sum Test versus the t-test when underlying assumptions are satisfied is zero point nine five five. There is minimal power loss when data are normal.",
+        "source": ""
+      },
+      {
+        "heading": "Massive gains when normality fails",
+        "body": "Nonparametric tests are much more powerful than their parametric counterparts when underlying distributions are heavy tailed or have extreme skewness. In some cases ARE became infinite.",
+        "source": ""
+      }
+    ],
+    "references": [
+      "Kitchen, C. M. (2009). Nonparametric vs Parametric Tests of Location in Biomedical Research. American Journal of Ophthalmology, 147(4), 571–572. https://doi.org/10.1016/j.ajo.2008.06.031",
+      "Hodges, J. L., & Lehmann, E. L. (1956). The Efficiency of Some Nonparametric Competitors of the $t$-Test. The Annals of Mathematical Statistics, 27(2), 324–335. https://doi.org/10.1214/aoms/1177728261",
+      "Chernoff, H., & Savage, I. R. (1958). Asymptotic Normality and Efficiency of Certain Nonparametric Test Statistics. The Annals of Mathematical Statistics, 29(4), 972–994. https://doi.org/10.1214/aoms/1177706436"
+    ],
+    "cover": "published_images/2026-12-01-af630a09/slide-1.jpg"
   }
 }

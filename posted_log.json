@@ -1138,5 +1138,16 @@
       "POS-652a293e0ce6",
       "POS-b0c0986fea7e"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "time": "2026-12-01T20:43:55+00:00",
+    "id": "af630a09",
+    "title": "Parametric vs nonparametric: the cost of power",
+    "source": "Parametric vs non parametric.pdf",
+    "media_id": "17912910342598486",
+    "facebook_id": "1277022912171972_122123896131432698",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n3n4d35jhh2g",
+    "threads_id": "18107866625564124"
   }
 ]
