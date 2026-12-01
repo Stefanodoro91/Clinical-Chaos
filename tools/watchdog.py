@@ -22,11 +22,20 @@ ROME = ZoneInfo("Europe/Rome")
 REPO = os.environ.get("GITHUB_REPOSITORY", "Stefanodoro91/Clinical-Chaos")
 API = f"https://api.github.com/repos/{REPO}"
 H = {"Authorization": f"Bearer {os.environ.get('GITHUB_TOKEN', '')}", "Accept": "application/vnd.github+json"}
-# (tipo, giorni 0=lun, ora, minuto): stesso calendario dei workflow, in ora italiana
-CALENDAR = [("story", (0, 1, 2, 3, 4), 9, 31), ("grant", (0, 1, 3, 4), 12, 23), ("reel", (2,), 12, 23),
-            ("reel", (4,), 15, 23),
-            ("positions", (0,), 18, 23), ("research", (1, 2, 3), 18, 47), ("research", (5,), 16, 47),
-            ("reel", (6,), 17, 47)]
+# (tipo, giorni 0=lun, ora, minuto): stesso calendario di daily-post.yml (v4), in ora italiana. 1 carosello + 1 reel
+# per rubrica a settimana; la rubrica del reel la decide il giorno (bot.AGENDA_REELS); il sabato «research» è il
+# carosello Latest Science (nel nome del run pianificato compare «science»).
+CALENDAR = [("story", (0, 1, 2, 3, 4), 9, 31),
+            ("grant", (0,), 12, 23),          # lunedì    Funding carosello
+            ("positions", (0,), 18, 23),      # lunedì    Positions carosello
+            ("research", (1,), 18, 47),       # martedì   Design, Reporting & Appraisal carosello
+            ("reel", (2,), 12, 23),           # mercoledì Funding reel
+            ("reel", (3,), 18, 47),           # giovedì   Design reel
+            ("reel", (4,), 15, 23),           # venerdì   Positions reel
+            ("research", (5,), 16, 47),       # sabato    Latest Science carosello
+            ("reel", (6,), 17, 47)]           # domenica  Latest Science reel
+RUN_NAMES = {"research": ("Post research", "Post science")}
+CLOCK_SILENCE = timedelta(hours=2)    # orologio esterno muto da più di così (in orario di lavoro): avviso
 GRACE = timedelta(minutes=15)       # GitHub parte spesso con qualche minuto di ritardo: lo si aspetta un po'
 LIMIT = timedelta(hours=3)          # oltre, il contenuto si salta (e un run pianificato tardivo salta da solo)
 MAX_TRIES = 2
@@ -63,7 +72,7 @@ def runs_since(workflow, since, kind):
         title = run.get("display_title") or ""
         if "(prova)" in title:
             continue
-        if workflow == "stories.yml" or title.startswith(f"Post {kind}"):
+        if workflow == "stories.yml" or title.startswith(RUN_NAMES.get(kind, (f"Post {kind}",))):
             out.append(run)
     return out
 
@@ -84,10 +93,39 @@ def alert(title, body):
     requests.post(f"{API}/issues", headers=H, timeout=30, json={"title": title, "body": body, "labels": ["watchdog"]})
 
 
+def check_clock(now):
+    """Quando a svegliare il guardiano è il cron di GitHub (riserva), controlla che l'orologio esterno (Cloudflare,
+    avvii «workflow_dispatch» ogni 10 minuti fra le 7 e le 22) sia vivo. Se tace da più di CLOCK_SILENCE, di solito è
+    scaduto il token crc-clock (27/11: 4 uscite perse): avviso via email."""
+    if os.environ.get("GITHUB_EVENT_NAME") != "schedule" or not (9 <= now.hour <= 22):
+        return
+    try:
+        r = requests.get(f"{API}/actions/workflows/watchdog.yml/runs", headers=H, timeout=30,
+                         params={"event": "workflow_dispatch", "per_page": 1})
+        r.raise_for_status()
+        runs = r.json().get("workflow_runs", [])
+    except requests.RequestException as e:
+        print(f"Orologio: controllo non riuscito ({str(e)[:100]})")
+        return
+    last = datetime.fromisoformat(runs[0]["created_at"].replace("Z", "+00:00")) if runs else None
+    if last and now - last.astimezone(ROME) <= CLOCK_SILENCE:
+        print(f"Orologio esterno vivo: ultima sveglia alle {last.astimezone(ROME):%H:%M}.")
+        return
+    quando = f"dalle {last.astimezone(ROME):%d/%m %H:%M}" if last else "da sempre"
+    print(f"::error title=Orologio esterno fermo::nessuna sveglia {quando}")
+    alert("Orologio esterno fermo: rinnova il token crc-clock",
+          f"Il Cloudflare Worker crc-clock non sveglia il guardiano {quando}: i post rischiano di uscire in ritardo o "
+          "di saltare (resta solo il cron di GitHub, che ritarda di ore). Causa più probabile: il token GitHub "
+          "crc-clock è scaduto. Rigeneralo (GitHub → Settings → Developer settings → Fine-grained tokens, solo "
+          "Clinical-Chaos, Actions: Read and write) e incollalo nel Worker come Secret GH_TOKEN (Cloudflare → "
+          "Workers & Pages → crc-clock → Settings → Variables and Secrets). Chiudi questo avviso quando riparte.")
+
+
 def main():
     cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
     now = datetime.now(ROME)
     print(f"Controllo delle {now:%H:%M} (avvio: {os.environ.get('GITHUB_EVENT_NAME', '?')})")
+    check_clock(now)
     for kind, days, hh, mm in CALENDAR:
         if now.weekday() not in days or (kind == "reel" and not cfg.get("reels_auto")):
             continue

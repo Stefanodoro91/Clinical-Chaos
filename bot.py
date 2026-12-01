@@ -696,7 +696,24 @@ REEL_KINDS = {   # tipo di carosello → musica (cartella Drive «Musica/…»),
     "announcement": {"music": "Cerimony|Ceremony|Aziendale|Speciale|Funky",
                      "text": "More on our profile and at the link in bio.",
                      "tags": ["#ResearchCommunity"]},
+    "science": {"music": "Classica",
+                "text": "The key findings in about {seconds} seconds. The full carousel, with the original article, is on "
+                        "our profile.",
+                "tags": ["#LatestScience", "#EvidenceBasedPractice"]},
 }
+# Calendario v4: ogni reel è di una rubrica precisa (giorno italiano → tipo di carosello da cui nasce il reel).
+# Mercoledì Funding, giovedì Design/Reporting/Appraisal, venerdì Positions, domenica Latest Science.
+AGENDA_REELS = {2: "grant", 3: "research", 4: "positions", 6: "science"}
+
+
+def is_science(p):
+    """Carosello «Latest Science» nel registro: marcato dal 1/12; prima di allora era l'unico post di ricerca del
+    sabato (ora italiana)."""
+    if p.get("rubric") == "science":
+        return True
+    if p.get("kind") or not p.get("time"):
+        return False
+    return datetime.fromisoformat(p["time"]).astimezone(ZoneInfo("Europe/Rome")).weekday() == 5
 
 
 def reel_spec(kind, p, cfg=None):
@@ -768,12 +785,18 @@ def reel_run(posted):
         return reel_announcement_run(posted)
     force = {"special": "announcement"}.get(source, source) if source != "latest" else None
     target = (os.environ.get("REEL_OF") or "").strip()           # reel di un post preciso (lancio manuale, validato)
+    if force is None and not target:                             # reel del calendario: la rubrica la decide il giorno
+        force = AGENDA_REELS.get(datetime.now(ZoneInfo("Europe/Rome")).weekday())
+        if force:
+            print(f"Reel del calendario: rubrica {force}")
     live_reels = set(CONFIG.get("social_live_reels") or [])      # social in pausa: reel solo di queste rubriche
     done = {p.get("reel_of") for p in posted if p.get("kind") == "reel"}
     now = datetime.now(timezone.utc).timestamp()
     latest = {}                      # per ogni tipo, il carosello più recente non ancora trasformato in reel
     for p in reversed(posted):
         kind = p.get("kind") or "research"
+        if kind == "research" and is_science(p):
+            kind = "science"         # Latest Science e Design hanno reel distinti
         if kind not in REEL_KINDS or kind in latest or p.get("id") in done or not p.get("time") or force not in (None, kind):
             continue
         if target and p.get("id") != target:
@@ -782,7 +805,7 @@ def reel_run(posted):
             continue                 # reel di metodologia e altre linee scientifiche: restano in pausa
         if kind == "announcement" and force != "announcement":
             continue                 # gli annunci scritti a mano hanno numeri fissi (poi superati): reel solo su richiesta
-        if datetime.fromisoformat(p["time"]).timestamp() < now - (21 if kind == "research" else 10) * 86400:
+        if datetime.fromisoformat(p["time"]).timestamp() < now - (21 if kind in ("research", "science") else 10) * 86400:
             continue                 # bandi, posizioni e speciali: solo se usciti negli ultimi 10 giorni
         safe = "".join(ch if ch.isalnum() or ch in "-_" else "-" for ch in p["id"])
         folder = IMAGES_DIR / f"{p['date']}-{safe}"
@@ -790,7 +813,8 @@ def reel_run(posted):
         if len(slides) >= 3:
             latest[kind] = (p, slides)
     if not latest:
-        print("::notice title=Reel::nessun carosello recente da trasformare in reel")
+        print("::notice title=Reel::nessun carosello recente da trasformare in reel"
+              + (f" per la rubrica {force}" if force else ""))
         return
     # a rotazione: il tipo che non ha un reel da più tempo (a parità, prima la metodologia)
     last_reel = {}
@@ -807,7 +831,8 @@ def reel_run(posted):
               "positions": CONFIG.get("positions_accent", "#8B5CF6")}.get(kind) \
         or (cards.azure_for(p) if CONFIG.get("mono") else CONFIG["colors"]["accent"])
     rcfg = {**CONFIG, "colors": {**CONFIG["colors"], "accent": accent}}       # colore del tipo anche nel reel
-    spec = None if target else reel_spec(kind, p, rcfg)
+    base_kind = "research" if kind == "science" else kind     # stesso tipo di carosello, cambia solo lo stile
+    spec = None if target else reel_spec(base_kind, p, rcfg)
     ready = ROOT / "kickoff_reels" / f"{p['id']}.mp4"
     if target and ready.exists():    # video già approvato in anteprima: si pubblica così com'è
         import shutil, subprocess
@@ -817,7 +842,7 @@ def reel_run(posted):
     elif spec:                       # reel nativo e breve, scritto per il tipo di post (20–30 secondi)
         seconds = reels.build_story_reel(spec, video, rcfg, mood=style["music"])
     else:                            # post speciali: le slide del carosello, il tempo di leggerle (max 40 s)
-        lengths = reels.reading_lengths(len(slides), reel_words(kind, p, len(slides)), cap=40.0)
+        lengths = reels.reading_lengths(len(slides), reel_words(base_kind, p, len(slides)), cap=40.0)
         seconds = reels.build_reel(slides, video, rcfg, accent=accent, mood=style["music"], per_slide=lengths)
     caption = (f"{p['title']}\n\n" + style["text"].format(seconds=round(seconds)) + "\n\n"
                + " ".join(list(dict.fromkeys(style["tags"] + CONFIG.get("fixed_hashtags", [])))[:MAX_HASHTAGS]))
@@ -1108,10 +1133,14 @@ def main():
         if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not CONFIG.get("reels_auto", False):
             print("Reel automatici disattivati (config: reels_auto = false): salto.")
             return
-        same = [p for p in posted if p.get("kind") == "reel" and p.get("time")]
-        if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and same and (
-                datetime.now(timezone.utc) - datetime.fromisoformat(same[-1]["time"])).total_seconds() < 48 * 3600:
-            print("Ultimo reel pubblicato da meno di 48 ore: salto.")
+        # calendario v4: reel mercoledì, giovedì, venerdì e domenica, uno al giorno. La riserva un'ora dopo salta se
+        # il reel di oggi è già uscito (prima c'era un limite di 48 ore, che avrebbe saltato giovedì e venerdì).
+        rome_today = datetime.now(ZoneInfo("Europe/Rome")).date()
+        if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and any(
+                p.get("kind") == "reel" and p.get("time")
+                and datetime.fromisoformat(p["time"]).astimezone(ZoneInfo("Europe/Rome")).date() == rome_today
+                for p in posted):
+            print("Il reel di oggi è già uscito: salto.")
             return
         return reel_run(posted)
     drive = drive_service()
@@ -1338,6 +1367,7 @@ def main():
                    "id": post["id"], "title": post["title"],
                    "source": post["source"], "media_id": media_id, "facebook_id": fb_id,
                    **({"area": post["area"]} if post.get("area") else {}),
+                   **({"rubric": "science"} if post.get("category") == content.CLINICAL_CATEGORY else {}),
                    **({"bluesky_uri": bsky_uri} if bsky_uri else {}), **({"threads_id": threads_id} if threads_id else {}),
                    **({"kind": "positions", "position_ids": post["position_ids"]} if post.get("kind") == "positions" else {}),
                    **({"kind": "announcement"} if post.get("kind") == "announcement" else {}),
