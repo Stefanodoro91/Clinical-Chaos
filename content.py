@@ -766,6 +766,14 @@ MAX_WAIT = 70                        # attesa massima di un modello forte in pau
 
 WRITING = {"nuovi post da Drive", "post bando", "arbitro", "verifica fatti", "takeaway clinico", "revisione slide",
            "rifinitura"}
+# Post scientifici (Latest Science e metodologia: design, reporting, appraisal): il testo lo scrive e lo corregge
+# Sonnet (primo modello di ai_paid.writing), Gemini forte fa da riserva. Le attività qui sotto esistono solo per questi
+# post; l'«arbitro» serve anche ai bandi, quindi passa a Sonnet solo dentro un post scientifico (SCIENCE_POST, acceso
+# da bot.py). Il revisore indipendente («critica») resta di un'altra famiglia.
+SCIENCE_TASKS = {"nuovi post da Drive", "rifinitura", "revisione slide", "takeaway clinico", "arricchimento post",
+                 "verifica fatti"}
+SCIENCE_SHARED = {"arbitro"}
+SCIENCE_POST = False
 
 # Livello A PAGAMENTO su OpenRouter (config «ai_paid»): si usa SOLO in fondo alla catena, quando i modelli gratuiti
 # sono finiti o assenti, e mai oltre il tetto di spesa del giorno («daily_budget_usd», giorno della quota Gemini).
@@ -913,9 +921,11 @@ def _strong_for(base):
 def route_for(task):
     base = task.split(" [", 1)[0]                  # «verifica bandi [A]» del confronto A/B → «verifica bandi»
     chain = ROUTE_OVERRIDES.get(base)
-    if chain is None and base == "nuovi post da Drive":   # Latest Science e metodologia (design/reporting/appraisal):
-        chain = (paid_chain("writing")                    # Sonnet scrive per primo; Gemini forte fa da riserva se
-                 + [f"gemini:{m}" for m in _strong_for(base)]   # Sonnet non ha budget o OpenRouter non risponde
+    if chain is None and (base in SCIENCE_TASKS or (SCIENCE_POST and base in SCIENCE_SHARED)):
+        paid = paid_chain("writing")               # post scientifici: Sonnet per primo; se non ha budget o OpenRouter
+        chain = (paid[:1]                          # non risponde, Gemini forte, poi gli altri a pagamento, poi i leggeri
+                 + [f"gemini:{m}" for m in _strong_for(base)]
+                 + paid[1:]
                  + [f"gemini:{m}" for m in lite_models()])
     elif chain is None and base in WRITING:        # altri post: a pagamento prima del ripiego leggero, è un forte
         chain = ([f"gemini:{m}" for m in _strong_for(base)]
@@ -1176,6 +1186,8 @@ def family(provider, model):
         return "meta"
     if "deepseek" in m:
         return "deepseek"
+    if "claude" in m or m.startswith("anthropic/"):
+        return "anthropic"
     return m.split("/")[0]
 
 
@@ -2090,6 +2102,8 @@ def _family_of_last():
         return family("groq", m[5:])
     if m.startswith("openrouter-"):
         return family("openrouter", m[11:])
+    if m.startswith("paid-"):
+        return family("paid", m[5:])
     return family("gemini", m)
 
 

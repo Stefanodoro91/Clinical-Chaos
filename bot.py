@@ -1125,6 +1125,7 @@ def main():
         rome_now = rome_now.replace(year=d.year, month=d.month, day=d.day)
     rubrics_on = CONFIG.get("rubrics", True)
     kind = post_type if post_type in ("grant", "positions", "announcement") else "research"
+    content.SCIENCE_POST = kind == "research"     # post scientifico: anche l'arbitro lo fa Sonnet (content.route_for)
     # Il run pianificato salta se un post dello stesso tipo è uscito nelle ultime 12 ore (es. dopo un lancio manuale).
     same = [p for p in posted if (p.get("kind") or "research") == kind and p.get("time")]
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and same:
