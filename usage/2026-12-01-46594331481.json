@@ -1,0 +1,15 @@
+{
+ "workflow": "Aggiorna bandi e pagina link in bio",
+ "quota_day": "2026-11-30",
+ "consumo": {
+  "verifica bandi|gemini-3.5-flash-lite": {
+   "richieste": 8,
+   "ingresso": 13222,
+   "uscita": 2825,
+   "ragionamento": 0,
+   "respinte": 0,
+   "versione": "gemini-3.5-flash-lite"
+  }
+ },
+ "esauriti": []
+}
