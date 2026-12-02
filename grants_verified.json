@@ -1028,14 +1028,14 @@
   },
   "WEB-b210a942c4d8": {
     "status": "ok",
-    "checked": "2026-11-30",
+    "checked": "2026-12-02",
     "official_source": "official call page",
     "official_url": "https://foundation4pt.org/foundation-funding-opportunities/grants/",
     "is_open_call": "yes",
     "title": "Foundation for Physical Therapy Research Grants",
     "programme": "Research Grants",
     "programme_family": "Foundation for Physical Therapy Research",
-    "summary": "The Foundation for Physical Therapy Research offers funding opportunities including $40k research grants and $200k research grants focused on physical therapy, health services, and clinical interventions. The grants aim to advance knowledge, evaluate cost-effectiveness, and improve clinical practice. Eligible applicants must be U.S.-licensed physical therapists or physical therapist assistants who are APTA members residing and working in the United States.",
+    "summary": "The Foundation for Physical Therapy Research offers funding grants for physical therapy research, including $40k and $200k grants. The aim is to advance knowledge and evidence for physical therapy practice, patient wellbeing, and healthcare effectiveness. Eligible applicants must be U.S.-licensed physical therapists or physical therapist assistants who are APTA members residing and working in the United States.",
     "coming_soon": false,
     "eligible_countries": "United States only",
     "countries_evidence": "U.S.-licensed PTs or PTAs who are APTA members residing and working in the U.S. are eligible to apply.",
@@ -1051,10 +1051,10 @@
     "deadline_evidence": "",
     "deadline_type": "several",
     "deadline_source": "none",
-    "lead": "U.S.-licensed physical therapists or physical therapist assistants who are APTA members residing and working in the U.S.",
+    "lead": "U.S.-licensed PTs or PTAs who are APTA members residing and working in the U.S.",
     "lead_evidence": "U.S.-licensed PTs or PTAs who are APTA members residing and working in the U.S. are eligible to apply.",
     "deadline_raw": "2027-07-31 | July 31 Submission deadline for all $40k grants",
-    "dl_tries": 1
+    "dl_tries": 2
   },
   "GG-RFA-NS-26-001": {
     "status": "ok",
