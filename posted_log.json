@@ -1162,5 +1162,18 @@
     "seconds": 17.2,
     "facebook_id": "2085647205473220",
     "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n3ooohsnft2i"
+  },
+  {
+    "date": "2026-12-03",
+    "time": "2026-12-03T13:36:43+00:00",
+    "id": "reel-af630a09",
+    "title": "Parametric vs nonparametric: the cost of power",
+    "source": "Parametric vs non parametric.pdf",
+    "kind": "reel",
+    "reel_of": "af630a09",
+    "media_id": "17910046458672193",
+    "seconds": 27.1,
+    "facebook_id": "1163243406690367",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n3rfjmv7p62v"
   }
 ]
