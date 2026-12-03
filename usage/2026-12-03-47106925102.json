@@ -1,0 +1,22 @@
+{
+ "workflow": "Aggiorna bandi e pagina link in bio",
+ "quota_day": "2026-12-03",
+ "consumo": {
+  "conferma bandi|gemini-3.8-flash": {
+   "richieste": 0,
+   "ingresso": 0,
+   "uscita": 0,
+   "ragionamento": 0,
+   "respinte": 3
+  },
+  "conferma bandi|gemini-3.6-flash": {
+   "richieste": 1,
+   "ingresso": 2436,
+   "uscita": 346,
+   "ragionamento": 1186,
+   "respinte": 0,
+   "versione": "gemini-3.6-flash"
+  }
+ },
+ "esauriti": []
+}

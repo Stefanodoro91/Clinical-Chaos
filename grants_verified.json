@@ -8458,21 +8458,21 @@
   },
   "EU-HORIZON-MSCA-2027-DN-01-01": {
     "status": "ok",
-    "checked": "2026-10-26",
+    "checked": "2026-12-03",
     "official_source": "EU Funding & Tenders Portal, topic HORIZON-MSCA-2027-DN-01-01",
     "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-DN-01-01",
     "is_open_call": "yes",
     "title": "MSCA Doctoral Networks 2027",
     "programme": "Horizon Europe",
     "programme_family": "Horizon Europe",
-    "summary": "The MSCA Doctoral Networks call funds partnerships of universities, research institutions, businesses, and other actors to implement doctoral programmes. The aim is to train doctoral candidates through academic and non-academic sector exposure, developing research and transferable skills. Eligible applicants include international consortia of participating organisations from EU Member States, associated countries, and third countries.",
+    "summary": "MSCA Doctoral Networks support international partnerships of universities, research institutions, businesses, and other socio-economic actors to implement doctoral programmes. The call funds original research training, joint supervision, and inter-sectoral secondments to enhance doctoral candidates' transferable skills and career prospects. Organisations from EU Member States, Horizon Europe Associated Countries, and third countries are eligible to participate.",
     "coming_soon": false,
     "eligible_countries": "EU Member States and associated countries",
     "countries_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "italy": "yes",
     "italy_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "version": 3,
-    "model": "gemini-3.5-flash-lite",
+    "model": "gemini-3.6-flash",
     "due_dates": [
       "2027-11-23"
     ],
@@ -8483,9 +8483,15 @@
     "deadline_evidence": "EU Funding & Tenders Portal: single-stage, deadline 2027-11-23",
     "deadline_type": "single",
     "deadline_source": "eu_portal",
-    "lead": "Consortium of universities, research institutions, businesses including SMEs, and other socio-economic actors applying as participating organisations.",
-    "lead_evidence": "MSCA Doctoral Networks will implement doctoral programmes, by partnerships of universities, research institutions and research infrastructures, businesses including SMEs, and other socio-economic actors from different countries across Europe and beyond.",
-    "deadline_raw": "2027-11-23 | Deadline dates: 2027-11-23."
+    "lead": "",
+    "lead_evidence": "",
+    "deadline_raw": "2027-11-23 | Deadline dates: 2027-11-23.",
+    "confirmed": {
+      "model": "gemini-3.6-flash",
+      "date": "2026-12-03",
+      "changed": [],
+      "screening_model": "gemini-3.5-flash-lite"
+    }
   },
   "WEB-97eded987e3a": {
     "status": "ok",
