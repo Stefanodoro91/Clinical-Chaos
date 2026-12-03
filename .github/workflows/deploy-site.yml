@@ -1,0 +1,15 @@
+name: Ripubblica il sito
+
+# Lancio manuale: chiede a Cloudflare Pages di ripubblicare il sito com'è nel repository (docs/).
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Deploy hook di Cloudflare
+        env:
+          CF_DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+        run: curl -sS -o /dev/null -w "Cloudflare: HTTP %{http_code}\n" --fail -X POST "$CF_DEPLOY_HOOK"
