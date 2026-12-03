@@ -12,4 +12,5 @@ jobs:
       - name: Deploy hook di Cloudflare
         env:
           CF_DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
-        run: curl -sS -o /dev/null -w "Cloudflare: HTTP %{http_code}\n" --fail -X POST "$CF_DEPLOY_HOOK"
+        run: |
+          curl -sS -o /dev/null -w "Cloudflare HTTP %{http_code}\n" --fail -X POST "$CF_DEPLOY_HOOK"
