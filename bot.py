@@ -32,6 +32,7 @@ import rubrics
 ROOT = Path(__file__).resolve().parent
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 grants.SITE_MONO = bool(CONFIG.get("mono"))
+grants.SITE_SCIENCE = SCIENCE_ON = bool(CONFIG.get("science_sections", True))   # False: rubriche scientifiche bloccate
 grants.SITE_COLORS = grants.site_colors(CONFIG)     # solo sito (cascata laterale)
 QUEUE_FILE = ROOT / "queue.json"
 POSTED_FILE = ROOT / "posted_log.json"
@@ -797,6 +798,8 @@ def reel_run(posted):
         kind = p.get("kind") or "research"
         if kind == "research" and is_science(p):
             kind = "science"         # Latest Science e Design hanno reel distinti
+        if not SCIENCE_ON and kind in ("research", "science") and not target:
+            continue                 # rubriche scientifiche bloccate: nessun reel dai loro caroselli
         if kind not in REEL_KINDS or kind in latest or p.get("id") in done or not p.get("time") or force not in (None, kind):
             continue
         if target and p.get("id") != target:
@@ -1154,6 +1157,9 @@ def main():
         rome_now = rome_now.replace(year=d.year, month=d.month, day=d.day)
     rubrics_on = CONFIG.get("rubrics", True)
     kind = post_type if post_type in ("grant", "positions", "announcement") else "research"
+    if kind == "research" and not SCIENCE_ON:
+        print("Rubriche scientifiche bloccate (config science_sections = false): niente post.")
+        return
     content.SCIENCE_POST = kind == "research"     # post scientifico: anche l'arbitro lo fa Sonnet (content.route_for)
     # Il run pianificato salta se un post dello stesso tipo è uscito nelle ultime 12 ore (es. dopo un lancio manuale).
     same = [p for p in posted if (p.get("kind") or "research") == kind and p.get("time")]
@@ -1576,7 +1582,8 @@ def write_sitemap():
     old = sm.read_text(encoding="utf-8") if sm.exists() else ""
     prev = dict(_re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", old))
     changed = _changed_docs()
-    files = (["docs/index.html"] + [f"docs/{p}.html" for p in ("calls", "positions", "methodology", "science", "trials", "feedback", "rss")]
+    files = (["docs/index.html"] + [f"docs/{p}.html" for p in ("calls", "positions", "methodology", "science", "trials", "feedback", "rss")
+                                     if SCIENCE_ON or p not in grants.SCIENCE_PAGES]
              + sorted(f.relative_to(ROOT).as_posix() for f in JOBS_DIR.glob("*.html"))
              + sorted(f.relative_to(ROOT).as_posix() for f in CALLS_DIR.glob("*.html")))
     urls = []
@@ -1645,9 +1652,16 @@ def write_home():
     n_positions = jobs.count('class="job kf"') or jobs.count("Advertisement &rarr;")
     import methodology
     methods = methodology.load()
-    (ROOT / "docs" / "methodology.html").write_text(grants.add_decor(methodology.build_page(methods, CONFIG)), encoding="utf-8")
     import science
-    (ROOT / "docs" / "science.html").write_text(grants.add_decor(science.build_page(methods, CONFIG)), encoding="utf-8")
+    if SCIENCE_ON:
+        (ROOT / "docs" / "methodology.html").write_text(grants.add_decor(methodology.build_page(methods, CONFIG)), encoding="utf-8")
+        (ROOT / "docs" / "science.html").write_text(grants.add_decor(science.build_page(methods, CONFIG)), encoding="utf-8")
+        (ROOT / "docs" / "_redirects").unlink(missing_ok=True)
+    else:                                  # rubriche scientifiche bloccate: le due pagine spariscono e portano in home
+        for page in grants.SCIENCE_PAGES:
+            (ROOT / "docs" / f"{page}.html").unlink(missing_ok=True)
+        (ROOT / "docs" / "_redirects").write_text("".join(f"/{p} / 302\n/{p}.html / 302\n" for p in grants.SCIENCE_PAGES),
+                                                  encoding="utf-8")
     import feedback
     (ROOT / "docs" / "feedback.html").write_text(grants.add_decor(feedback.build_page(CONFIG)), encoding="utf-8")
     import trials

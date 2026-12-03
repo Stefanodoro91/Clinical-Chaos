@@ -2548,6 +2548,16 @@ DECOR = """
 
 
 SITE_MONO = False      # impostato da bot.py (config «mono»): sito in nero con azzurrino per metodologia
+SITE_SCIENCE = True    # impostato da bot.py (config «science_sections»): False = niente rubriche scientifiche
+SCIENCE_PAGES = ("methodology", "science")    # pagine di Design, Reporting & Appraisal e Latest Science
+
+
+def drop_science_links(html):
+    """Rubriche scientifiche bloccate: toglie da ogni pagina i collegamenti alle loro due pagine."""
+    import re as _re
+    html = html.replace("every call, position and methodology carousel is on this site",
+                        "every call and position is on this site")
+    return _re.sub(r'<a\b[^>]*href="(?:\.\./)?(?:methodology|science)\.html"[^>]*>.*?</a>\s*', "", html, flags=_re.S)
 
 
 def site_palette(cfg):
@@ -2606,7 +2616,7 @@ def section_pills(cfg, metrics=None, current=None, home=False):
     In home, tra le rubriche, anche «Find your trial» (pagina per i pazienti); il pulsante «Co-create» sta a parte."""
     from html import escape as esc
     out = []
-    items = list(SECTIONS)
+    items = [s for s in SECTIONS if SITE_SCIENCE or s[0] not in ("methods", "science")]
     if home:                                   # in home Find your trial sta tra le posizioni e la metodologia
         items.insert(2, ("trials", TRIALS_LINK[0], TRIALS_LINK[1]))
     for kind, href, label in items:
@@ -2637,6 +2647,8 @@ def page_lockup(cfg, kind):
 def site_colors(cfg):
     """Colori della cascata laterale in home: le rubriche del sito (con «site_v4» anche Latest Science)."""
     keys = ("grant", "positions", "methods", "science") if cfg.get("site_v4") else ("grant", "positions", "methods")
+    if not SITE_SCIENCE:
+        keys = ("grant", "positions")
     return {k: site_accent(cfg, k) for k in keys}
 
 
@@ -2733,6 +2745,8 @@ def tidy_switchbar(html):
 def add_decor(html):
     """Aggiunge prima di </body> la decorazione animata ai lati (cascata di quadratini) e, se la pagina ha
     pulsanti «Share», il menu di condivisione."""
+    if not SITE_SCIENCE:
+        html = drop_science_links(html)
     html = tidy_switchbar(html)
     if SITE_MONO:
         html = html.replace("#15304A", "#161616").replace("#2A4058", "#2E2E2E")

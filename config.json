@@ -63,9 +63,7 @@
     "grant",
     "positions",
     "reel",
-    "stories",
-    "research",
-    "science"
+    "stories"
   ],
   "preview_files": {
     "research": "1VucwbxCWM6-Tr9fVbPKCHYWaN286MMGg",
@@ -78,8 +76,13 @@
   "ai_paid": {
     "enabled": true,
     "daily_budget_usd": 1.0,
-    "writing": ["anthropic/claude-sonnet-5.5", "deepseek/deepseek-v4-pro"],
-    "review": ["deepseek/deepseek-v4.1-flash"],
+    "writing": [
+      "anthropic/claude-sonnet-5.5",
+      "deepseek/deepseek-v4-pro"
+    ],
+    "review": [
+      "deepseek/deepseek-v4.1-flash"
+    ],
     "volume": []
   },
   "site_logo_4c": true,
@@ -93,9 +96,7 @@
   "frameworks": true,
   "social_live_reels": [
     "grant",
-    "positions",
-    "research",
-    "science"
+    "positions"
   ],
   "linkedin_kinds": [
     "grant",
@@ -105,5 +106,6 @@
     "grant": "1ZxvJ4mJE0lASy2B9sHko0g8wueX9PRBR",
     "positions": "1eYj2vue_c4j2_E7ZMYzA2zWJ23n4fpW7"
   },
-  "simulate_paused_kinds": false
+  "simulate_paused_kinds": false,
+  "science_sections": false
 }
