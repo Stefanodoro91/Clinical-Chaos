@@ -11110,21 +11110,21 @@
   },
   "EU-HORIZON-MISS-2027-02-CANCER-02": {
     "status": "ok",
-    "checked": "2026-11-03",
+    "checked": "2026-12-05",
     "official_source": "EU Funding & Tenders Portal, topic HORIZON-MISS-2027-02-CANCER-02",
     "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-02-CANCER-02",
     "is_open_call": "yes",
     "title": "Clinical research by Comprehensive Cancer Infrastructures for the benefit of patients with common cancers",
-    "programme": "Horizon Europe",
+    "programme": "Horizon Europe - Mission: Cancer",
     "programme_family": "Horizon Europe",
-    "summary": "This call aims to deliver evidence-based, tailored clinical research programmes by comprehensive cancer infrastructures for patients with lung, bowel, breast or prostate cancer. Funded projects will pilot and upscale innovative diagnostic or treatment programmes, foster networking, and address healthcare inequalities across EU Member States and Associated Countries. Eligible applicants include multidisciplinary consortia of researchers, healthcare providers, SMEs, and other stakeholders.",
+    "summary": "This call supports clinical research by comprehensive cancer infrastructures to improve diagnosis and treatment for lung, bowel, breast, or prostate cancer. Projects should focus on innovative diagnostics, radiotherapy, surgery, chemotherapy, or therapeutic vaccines. Applicants must involve infrastructures from at least four EU Member States or Associated Countries, including one with less developed facilities. Eligible participants include researchers, physicians, patient representatives, SMEs, and healthcare providers aiming to reduce cancer inequalities across Europe.",
     "coming_soon": false,
     "eligible_countries": "EU Member States and associated countries",
     "countries_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "italy": "yes",
     "italy_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "version": 3,
-    "model": "gemini-3.5-flash-lite",
+    "model": "gemini-3-flash-preview",
     "due_dates": [
       "2027-09-16"
     ],
@@ -11135,9 +11135,15 @@
     "deadline_evidence": "EU Funding & Tenders Portal: single-stage, deadline 2027-09-16",
     "deadline_type": "single",
     "deadline_source": "eu_portal",
-    "lead": "",
-    "lead_evidence": "",
-    "deadline_raw": "2027-09-16 | Deadline model: single-stage. Deadline dates: 2027-09-16."
+    "lead": "Public or private cancer centres, hospitals, university medical centres, research departments, institutes, companies, or public health facilities.",
+    "lead_evidence": "Hence, comprehensive cancer infrastructures could consist of any combination, number or type of -public or private- cancer centre, hospital, university medical centre, research department or institute, company, public health facility, etc.",
+    "deadline_raw": "2027-09-16 | Deadline dates: 2027-09-16.",
+    "confirmed": {
+      "model": "gemini-3-flash-preview",
+      "date": "2026-12-05",
+      "changed": [],
+      "screening_model": "gemini-3.5-flash-lite"
+    }
   },
   "EU-HORIZON-MISS-2027-02-CANCER-06": {
     "status": "ok",
