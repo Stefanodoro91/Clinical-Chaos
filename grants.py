@@ -1709,11 +1709,8 @@ HOME = """<!doctype html>
   <div class="social">
 {social}
   </div>
-  <p class="noig">No Instagram account? You don't need one: every call, position and methodology carousel is on this site.
-  Bookmark it or add it to your home screen, and share any card with the Share button.</p>
-  <p class="noig"><a href="feedback.html">Feedback, a call to suggest or an error to report? Write to us</a></p>
 </main>
-<footer>Educational content for researchers and health professionals; not medical advice. Always check eligibility and deadlines in the official call or advertisement. Updated {updated}.</footer>
+<footer>Always check eligibility and deadlines in the official call or advertisement. Updated {updated}.</footer>
 {cocreate}
 </body>
 </html>
@@ -2552,6 +2549,13 @@ SITE_SCIENCE = True    # impostato da bot.py (config «science_sections»): Fals
 SCIENCE_PAGES = ("methodology", "science")    # pagine di Design, Reporting & Appraisal e Latest Science
 
 
+def drop_newsletter(html):
+    """Toglie il riquadro della newsletter (beehiiv) e il suo stile dalle pagine che lo avevano."""
+    import re as _re
+    html = _re.sub(r'\n?<section class="newsletter-cta">.*?</section>\n?', "\n", html, flags=_re.S)
+    return _re.sub(r'\n  \.newsletter-cta \{.*?\.newsletter-sub \{[^}]*\}\n', "\n", html, flags=_re.S)
+
+
 def drop_science_links(html):
     """Rubriche scientifiche bloccate: toglie da ogni pagina i collegamenti alle loro due pagine."""
     import re as _re
@@ -2763,42 +2767,5 @@ def add_decor(html):
         html = page_cubes(html)
     if 'class="filters"' in html and "form.filters\")" not in html:
         html = html.replace("</body>", FILTER_SCRIPT + "</body>", 1)
-    if "newsletter-cta" not in html:
-        NEWSLETTER_CSS = """
-  .newsletter-cta {
-    background: #111;
-    border-top: 1px solid #2E2E2E;
-    border-bottom: 1px solid #2E2E2E;
-    padding: 48px 20px;
-    text-align: center;
-    margin: 40px 0 0;
-  }
-  .newsletter-inner { max-width: 540px; margin: 0 auto; }
-  .newsletter-label {
-    font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
-    color: #3DD9C1; font-weight: 600; margin: 0 0 12px;
-  }
-  .newsletter-title {
-    font-size: clamp(22px, 4vw, 30px); font-weight: 700;
-    color: #fff; margin: 0 0 10px; line-height: 1.25;
-  }
-  .newsletter-sub {
-    font-size: 15px; color: #D3DEE8; margin: 0 0 24px; line-height: 1.6;
-  }
-"""
-        NEWSLETTER_HTML = """
-<section class="newsletter-cta">
-  <div class="newsletter-inner">
-    <p class="newsletter-label">Newsletter</p>
-    <h2 class="newsletter-title">Stay ahead in clinical research</h2>
-    <p class="newsletter-sub">Weekly digest of open funding calls and academic positions, verified on official sources. Free, no spam.</p>
-    <iframe src="https://embeds.beehiiv.com/1762e9e8-1e5c-4344-bfd0-cc4eb7defc22?slim=true" data-test-id="beehiiv-embed" height="52" frameborder="0" scrolling="no" style="width:100%;max-width:480px;border-radius:8px;overflow:hidden;"></iframe>
-  </div>
-</section>
-"""
-        html = html.replace("</style>", NEWSLETTER_CSS + "  </style>", 1)
-        if "<footer" in html:
-            html = html.replace("<footer", NEWSLETTER_HTML + "\n<footer", 1)
-        else:
-            html = html.replace("</body>", NEWSLETTER_HTML + "\n</body>", 1)
+    html = drop_newsletter(html)       # newsletter tolta dal sito (5/12): via anche dalle pagine già scritte
     return html
