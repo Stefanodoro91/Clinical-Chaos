@@ -1,0 +1,39 @@
+{
+ "workflow": "Aggiorna bandi e pagina link in bio",
+ "quota_day": "2026-12-05",
+ "consumo": {
+  "conferma bandi|gemini-3.8-flash": {
+   "richieste": 2,
+   "ingresso": 4480,
+   "uscita": 555,
+   "ragionamento": 2613,
+   "respinte": 0,
+   "versione": "gemini-3.8-flash"
+  },
+  "conferma bandi|gemini-3.6-flash": {
+   "richieste": 2,
+   "ingresso": 4569,
+   "uscita": 674,
+   "ragionamento": 2304,
+   "respinte": 1,
+   "versione": "gemini-3.6-flash"
+  },
+  "conferma bandi|gemini-3-flash-preview": {
+   "richieste": 1,
+   "ingresso": 1864,
+   "uscita": 391,
+   "ragionamento": 1422,
+   "respinte": 0,
+   "versione": "gemini-3-flash-preview"
+  },
+  "conferma bandi|gemini-3.5-flash": {
+   "richieste": 1,
+   "ingresso": 2046,
+   "uscita": 321,
+   "ragionamento": 1179,
+   "respinte": 1,
+   "versione": "gemini-3.6-flash"
+  }
+ },
+ "esauriti": []
+}

@@ -3763,20 +3763,21 @@
   },
   "EU-HORIZON-HLTH-2027-03-TOOL-02": {
     "status": "ok",
-    "checked": "2026-10-24",
+    "checked": "2026-12-05",
     "official_source": "EU Funding & Tenders Portal, topic HORIZON-HLTH-2027-03-TOOL-02",
     "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-03-TOOL-02",
     "is_open_call": "yes",
     "title": "Advancing bio-printing of living cells for regenerative medicine",
-    "programme": "Horizon Europe – HORIZON Research and Innovation Actions",
+    "programme": "Horizon Europe – Cluster 1: Health",
     "programme_family": "Horizon Europe",
-    "summary": "This funding call supports multidisciplinary teams from academia and industry to develop and optimize advanced 3D bio-printing of living human cells for regenerative medicine. Projects must advance equipment, scale up to GMP-compliant processes, and perform regulatory work to enable first-in-human clinical studies for repairing complex tissues or vital organs using either in-vitro or in-situ approaches.",
+    "summary": "This call funds multidisciplinary research to advance 3D bio-printing of living cells for regenerative medicine and tissue transplantation. Funded projects must develop or improve high cell-density bio-printing equipment, scale up technologies to GMP-compliant manufacturing processes, complete regulatory requirements, and assess clinical value in first-in-human studies. Multidisciplinary teams of engineers, biomedical scientists, cell biologists, and medical doctors from academia and industry may apply, with SME participation encouraged.",
     "coming_soon": false,
     "eligible_countries": "EU Member States and associated countries",
     "countries_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "italy": "yes",
     "italy_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "version": 3,
+    "model": "gemini-3.8-flash",
     "due_dates": [
       "2027-09-16"
     ],
@@ -3787,9 +3788,15 @@
     "deadline_evidence": "EU Funding & Tenders Portal: single-stage, deadline 2027-09-16",
     "deadline_type": "single",
     "deadline_source": "eu_portal",
-    "lead": "Researchers and multidisciplinary teams including engineers, biomedical scientists, cell biologists, and medical doctors from academia and industry.",
-    "lead_evidence": "To address these challenges, researchers should work in multidisciplinary teams with engineers, biomedical scientists, cell biologists and medical doctors.",
-    "deadline_raw": "2027-09-16 | Deadline dates: 2027-09-16."
+    "lead": "",
+    "lead_evidence": "",
+    "deadline_raw": "2027-09-16 | Deadline dates: 2027-09-16.",
+    "confirmed": {
+      "model": "gemini-3.8-flash",
+      "date": "2026-12-05",
+      "changed": [],
+      "screening_model": ""
+    }
   },
   "GG-PAR-25-104": {
     "status": "ok",
@@ -8001,21 +8008,21 @@
   },
   "EU-HORIZON-MISS-2027-02-CANCER-03": {
     "status": "ok",
-    "checked": "2026-10-26",
+    "checked": "2026-12-05",
     "official_source": "EU Funding & Tenders Portal, topic HORIZON-MISS-2027-02-CANCER-03",
     "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-02-CANCER-03",
     "is_open_call": "yes",
-    "title": "Phase 1 including first-in-human clinical trials to test biomarker-guided medicines or multi-modal treatment interventions for patients…",
-    "programme": "Horizon Europe – HORIZON Research and Innovation Actions",
+    "title": "Phase 1 clinical trials to test biomarker-guided medicines for rare or very rare cancers",
+    "programme": "Horizon Europe – EU Cancer Mission",
     "programme_family": "Horizon Europe",
-    "summary": "This funding call supports final preclinical validation and phase 1 clinical trials, including first-in-human studies, to evaluate biomarker-guided medicines or multi-modal treatments for rare and very rare cancers. Projects must involve patients and caregivers in defining endpoints and adhere to open science principles. Eligible applicants include researchers, physicians, innovators, startups, SMEs, and foundations forming international consortia involving entities from EU Member States and Associated Countries.",
+    "summary": "This call under Horizon Europe's EU Cancer Mission supports phase 1 clinical trials, including first-in-human and multi-centre trials, for biomarker-guided medicines or multi-modal treatments targeting rare or very rare cancers. Proposals should complete preclinical validation, assess early safety and efficacy, engage patients and caregivers in defining endpoints, and adhere to open science principles. Multi-sectoral consortia including researchers, physicians, startups, SMEs, charities, and health authorities are eligible to apply.",
     "coming_soon": false,
     "eligible_countries": "EU Member States and associated countries",
     "countries_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "italy": "yes",
     "italy_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "version": 3,
-    "model": "gemini-3.5-flash-lite",
+    "model": "gemini-3.6-flash",
     "due_dates": [
       "2027-09-16"
     ],
@@ -8026,9 +8033,15 @@
     "deadline_evidence": "EU Funding & Tenders Portal: single-stage, deadline 2027-09-16",
     "deadline_type": "single",
     "deadline_source": "eu_portal",
-    "lead": "Researchers, physicians, innovators, startup, spin-off and spin-out companies, SMEs, charities or foundations and other professionals from different disciplines",
-    "lead_evidence": "Researchers, physicians, innovators [1] , startup, spin-off and spin-out companies, SMEs, charities or foundations and other professionals from different disciplines and sectors have access to innovative technology, medical devices or promising biomarker-guided medicines for further validation or co",
-    "deadline_raw": "2027-09-16 | Deadline model: single-stage. Deadline dates: 2027-09-16."
+    "lead": "",
+    "lead_evidence": "",
+    "deadline_raw": "2027-09-16 | Deadline dates: 2027-09-16.",
+    "confirmed": {
+      "model": "gemini-3.6-flash",
+      "date": "2026-12-05",
+      "changed": [],
+      "screening_model": "gemini-3.5-flash-lite"
+    }
   },
   "GG-PAR-25-181": {
     "status": "ok",
@@ -11806,21 +11819,21 @@
   },
   "EU-HORIZON-MSCA-2027-COFUND-01-01": {
     "status": "ok",
-    "checked": "2026-11-17",
+    "checked": "2026-12-05",
     "official_source": "EU Funding & Tenders Portal, topic HORIZON-MSCA-2027-COFUND-01-01",
     "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-01-01",
     "is_open_call": "yes",
-    "title": "MSCA COFUND 2027",
-    "programme": "Horizon Europe – HORIZON TMA MSCA Cofund Doctoral programme",
+    "title": "MSCA COFUND 2027 - Doctoral programmes",
+    "programme": "Horizon Europe",
     "programme_family": "Horizon Europe",
-    "summary": "This call funds new or existing doctoral programmes with an impact on human resources in R&I at regional, national or international level, co-funded by MSCA COFUND. The aim is to provide doctoral candidates with diverse research and transferable skills, improving employability and career prospects. Legal entities established in EU Member States or Associated Countries can apply to set up these programmes, which must offer research training leading to a doctoral degree.",
+    "summary": "This call co-funds new or existing doctoral programmes to strengthen human resources in research and innovation at regional, national, or international levels. It supports research training, compulsory international mobility, cross-sectoral collaboration, and transferable skills development for doctoral candidates across all disciplines. Organisations establishing or managing doctoral programmes in EU Member States or Horizon Europe Associated Countries are eligible to submit proposals.",
     "coming_soon": false,
     "eligible_countries": "EU Member States and associated countries",
     "countries_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "italy": "yes",
     "italy_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "version": 3,
-    "model": "gemini-3.5-flash-lite",
+    "model": "gemini-3.6-flash",
     "due_dates": [
       "2027-04-06"
     ],
@@ -11831,9 +11844,15 @@
     "deadline_evidence": "EU Funding & Tenders Portal: single-stage, deadline 2027-04-06",
     "deadline_type": "single",
     "deadline_source": "eu_portal",
-    "lead": "Applicants submit proposals for new or existing doctoral programmes.",
-    "lead_evidence": "Applicants submit proposals for new or existing doctoral programmes with an impact on the enhancement of human resources in R&I at regional, national or international level.",
-    "deadline_raw": "2027-04-06 | Deadline dates: 2027-04-06."
+    "lead": "",
+    "lead_evidence": "",
+    "deadline_raw": "2027-04-06 | Deadline dates: 2027-04-06.",
+    "confirmed": {
+      "model": "gemini-3.6-flash",
+      "date": "2026-12-05",
+      "changed": [],
+      "screening_model": "gemini-3.5-flash-lite"
+    }
   },
   "WEB-65d69fbae372": {
     "status": "ok",
@@ -12317,21 +12336,21 @@
   },
   "EU-EU4H-2027-SANTE-01-PJ-10": {
     "status": "ok",
-    "checked": "2026-11-30",
+    "checked": "2026-12-05",
     "official_source": "EU Funding & Tenders Portal, topic EU4H-2027-SANTE-01-PJ-10",
     "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-10",
     "is_open_call": "yes",
-    "title": "Design the ecosystem for multimodal AI-driven prevention and early detection of neurodegenerative diseases",
+    "title": "Designing the ecosystem for multimodal AI driven prevention and early detection of neurodegenerative diseases",
     "programme": "EU4Health",
     "programme_family": "EU4Health",
-    "summary": "This call aims to design a prototype scientific, clinical, and ethical ecosystem that enables multimodal AI-driven early prediction and detection of neurodegenerative diseases. Funded activities include mapping valid data inputs, developing a multimodal AI prototype platform, fostering an expert network, designing clinical follow-up plans, and testing pathways via pilot studies. Eligible applicants include legal entities established in EU Member States and associated countries.",
+    "summary": "This call aims to design a prototype scientific, clinical, and ethical ecosystem enabling multimodal AI-driven early prediction and detection of neurodegenerative diseases. Funded activities include mapping relevant data types, developing and clinically piloting a modular research-oriented multimodal AI platform, designing structured clinical follow-up care pathways, and formulating evidence-based guidelines. Consortia of AI developers, clinicians, neuroscientists, ethicists, patient advocates, and data specialists are invited to collaborate.",
     "coming_soon": false,
     "eligible_countries": "EU Member States and associated countries",
     "countries_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "italy": "yes",
     "italy_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "version": 3,
-    "model": "gemini-3.5-flash-lite",
+    "model": "gemini-3.8-flash",
     "due_dates": [
       "2027-02-24"
     ],
@@ -12344,25 +12363,31 @@
     "deadline_source": "eu_portal",
     "lead": "",
     "lead_evidence": "",
-    "deadline_raw": "2027-02-24 | Deadline dates: 2027-02-24."
+    "deadline_raw": "2027-02-24 | Deadline dates: 2027-02-24.",
+    "confirmed": {
+      "model": "gemini-3.8-flash",
+      "date": "2026-12-05",
+      "changed": [],
+      "screening_model": "gemini-3.5-flash-lite"
+    }
   },
   "EU-EU4H-2027-SANTE-01-PJ-08": {
     "status": "ok",
-    "checked": "2026-11-30",
+    "checked": "2026-12-05",
     "official_source": "EU Funding & Tenders Portal, topic EU4H-2027-SANTE-01-PJ-08",
     "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-08",
     "is_open_call": "yes",
     "title": "Artificial Intelligence for smart European Health Data Space compliance support",
     "programme": "EU4Health",
     "programme_family": "EU4Health",
-    "summary": "This call aims to boost the design, development, and deployment of AI solutions to support stakeholders in complying with the European Health Data Space (EHDS) Regulation for primary and secondary data use. Funded activities include collaborative testing environments, validated AI solutions, reusable components, and ambient clinical intelligence in healthcare workflows. Eligible applicants include legal entities established in EU Member States and associated countries.",
+    "summary": "This call supports the design, piloting, and validation of artificial intelligence tools to facilitate stakeholder compliance with the European Health Data Space (EHDS) Regulation for primary and secondary health data use. Funded activities include collaborative testing environments, reusable AI components, and Ambient Clinical Intelligence tools to reduce administrative burdens and enhance data quality. Applications are open to consortia including EHR vendors, AI developers, healthcare providers, standardisation bodies, and health data access bodies.",
     "coming_soon": false,
     "eligible_countries": "EU Member States and associated countries",
     "countries_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "italy": "yes",
     "italy_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "version": 3,
-    "model": "gemini-3.5-flash-lite",
+    "model": "gemini-3.6-flash",
     "due_dates": [
       "2027-02-24"
     ],
@@ -12375,7 +12400,13 @@
     "deadline_source": "eu_portal",
     "lead": "",
     "lead_evidence": "",
-    "deadline_raw": "2027-02-24 | Deadline dates: 2027-02-24."
+    "deadline_raw": "2027-02-24 | Deadline dates: 2027-02-24.",
+    "confirmed": {
+      "model": "gemini-3.6-flash",
+      "date": "2026-12-05",
+      "changed": [],
+      "screening_model": "gemini-3.5-flash-lite"
+    }
   },
   "EU-EU4H-2027-SANTE-01-PJ-05": {
     "status": "ok",
@@ -12410,21 +12441,21 @@
   },
   "EU-EU4H-2027-SANTE-01-PJ-04": {
     "status": "ok",
-    "checked": "2026-11-30",
+    "checked": "2026-12-05",
     "official_source": "EU Funding & Tenders Portal, topic EU4H-2027-SANTE-01-PJ-04",
     "official_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-04",
     "is_open_call": "yes",
-    "title": "Scale up the implementation of the inter-specialty cancer training programme",
-    "programme": "EU4Health – EU4H Project Grants",
+    "title": "Call for proposals to support the continued implementation and sustainability of the inter-specialty cancer training",
+    "programme": "EU4Health",
     "programme_family": "EU4Health",
-    "summary": "This call scales up the implementation of the inter-specialty cancer training programme across EU cancer centres and ensures long-term impact through sustainability activities. It funds the recruitment of 50 additional cancer centres across EU Member States and associated countries, deploying in-person and digital training for multi-professional healthcare teams. Eligible applicants include legal entities established in eligible EU4Health countries.",
+    "summary": "This call aims to scale up the inter-specialty cancer training programme across EU cancer centres. It funds the recruitment of 50 additional centres and the implementation of multidisciplinary training for healthcare professionals, including oncologists, surgeons, and nurses. The project utilizes a multilingual digital platform and a train-the-trainer model to ensure long-term impact. Eligible participants are cancer centres from EU Member States and associated countries, particularly those in resource-limited or remote regions.",
     "coming_soon": false,
     "eligible_countries": "EU Member States and associated countries",
     "countries_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "italy": "yes",
     "italy_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
     "version": 3,
-    "model": "gemini-3.5-flash-lite",
+    "model": "gemini-3-flash-preview",
     "due_dates": [
       "2027-02-24"
     ],
@@ -12437,7 +12468,13 @@
     "deadline_source": "eu_portal",
     "lead": "",
     "lead_evidence": "",
-    "deadline_raw": "2027-02-24 | Deadline dates: 2027-02-24."
+    "deadline_raw": "2027-02-24 | Deadline dates: 2027-02-24.",
+    "confirmed": {
+      "model": "gemini-3-flash-preview",
+      "date": "2026-12-05",
+      "changed": [],
+      "screening_model": "gemini-3.5-flash-lite"
+    }
   },
   "GG-RFA-AI-28-002": {
     "status": "ok",
