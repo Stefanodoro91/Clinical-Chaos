@@ -1,0 +1,55 @@
+{
+ "workflow": "Aggiorna posizioni accademiche",
+ "quota_day": "2026-12-05",
+ "consumo": {
+  "verifica posizioni|gemini-3.5-flash-lite": {
+   "richieste": 39,
+   "ingresso": 107274,
+   "uscita": 817603,
+   "ragionamento": 0,
+   "respinte": 9,
+   "versione": "gemini-3.5-flash-lite"
+  },
+  "verifica posizioni|gemini-3.1-flash-lite": {
+   "richieste": 13,
+   "ingresso": 37072,
+   "uscita": 2709,
+   "ragionamento": 0,
+   "respinte": 0,
+   "versione": "gemini-3.1-flash-lite"
+  },
+  "conferma posizioni|gemini-3.8-flash": {
+   "richieste": 2,
+   "ingresso": 4998,
+   "uscita": 629,
+   "ragionamento": 1136,
+   "respinte": 0,
+   "versione": "gemini-3.8-flash"
+  },
+  "conferma posizioni|gemini-3.6-flash": {
+   "richieste": 2,
+   "ingresso": 5568,
+   "uscita": 3256,
+   "ragionamento": 2404,
+   "respinte": 1,
+   "versione": "gemini-3.6-flash"
+  },
+  "conferma posizioni|gemini-3-flash-preview": {
+   "richieste": 2,
+   "ingresso": 5478,
+   "uscita": 558,
+   "ragionamento": 125829,
+   "respinte": 1,
+   "versione": "gemini-3-flash-preview"
+  },
+  "conferma posizioni|gemini-3.5-flash": {
+   "richieste": 2,
+   "ingresso": 5218,
+   "uscita": 553,
+   "ragionamento": 1792,
+   "respinte": 1,
+   "versione": "gemini-3.6-flash"
+  }
+ },
+ "esauriti": []
+}
