@@ -6678,14 +6678,14 @@
   },
   "GG-RFA-CA-27-003": {
     "status": "ok",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "official_source": "Grants.gov opportunity 362647",
     "official_url": "https://www.grants.gov/search-results-detail/362647",
     "is_open_call": "no",
     "title": "Radiation Oncology-Biology Integration Network (ROBIN) Centers (U54 Clinical Trial Required)",
     "programme": "NIH – US National Institutes of Health",
     "programme_family": "NIH – US National Institutes of Health",
-    "summary": "The National Cancer Institute supports the Radiation Oncology-Biology Integration Network (ROBIN) through multidisciplinary U54 centers. The initiative focuses on understanding biological changes in tumors and normal tissues during radiation therapy via longitudinal studies, analyzing biospecimens and multimodal data before, during, and after standard-of-care treatment. It aims to reveal mechanisms of response and resistance, discover new therapy-induced targets, and improve outcomes for cancer patients. Both new and renewing investigators may apply.",
+    "summary": "This funding opportunity supports the Radiation Oncology-Biology Integration Network to conduct hypothesis-based translational research on biological responses in cancer patients undergoing radiation therapy. ROBIN centers collect and analyze biospecimens and multimodal data before, during, and after standard-of-care radiation therapy to reveal mechanisms of response, resistance, and toxicity, identify new targets, and improve cancer care outcomes. Applications are accepted from both new and renewing investigators worldwide.",
     "coming_soon": true,
     "eligible_countries": "Coming soon: published with the full call",
     "countries_evidence": "",
@@ -6706,18 +6706,18 @@
     "deadline_raw": "2027-01-25 | Grants.gov estimated application deadline (forecast): Jan 25, 2027 12:00:00 AM EST.",
     "forecast": true,
     "est_deadline": "2027-01-25",
-    "dl_tries": 6
+    "dl_tries": 7
   },
   "GG-RFA-MD-27-001": {
     "status": "ok",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "official_source": "Grants.gov opportunity 363217",
     "official_url": "https://www.grants.gov/search-results-detail/363217",
     "is_open_call": "no",
-    "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes",
+    "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19)",
     "programme": "NIH – US National Institutes of Health",
     "programme_family": "NIH – US National Institutes of Health",
-    "summary": "This funding opportunity supports research addressing the prevention, diagnosis, and treatment of cancers among American Indians and Alaska Natives, particularly in rural communities. It aims to reduce cancer incidence and mortality and improve outcomes for patients and their families. Eligible applicant types include non-profit organizations, institutions of higher education, and public or state-controlled institutions.",
+    "summary": "This funding opportunity is a forecast to support research addressing the prevention, diagnosis, and treatment of cancers among American Indians and Alaska Natives living in rural communities. The initiative targets overall cancer incidence and mortality to improve clinical outcomes for patients and their families. Eligible applicant types include public and private institutions of higher education and various nonprofits.",
     "coming_soon": true,
     "eligible_countries": "Coming soon: published with the full call",
     "countries_evidence": "",
@@ -6738,18 +6738,18 @@
     "deadline_raw": " | ",
     "forecast": true,
     "est_deadline": "2027-01-25",
-    "dl_tries": 6
+    "dl_tries": 7
   },
   "GG-RFA-NS-28-006": {
     "status": "ok",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "official_source": "Grants.gov opportunity 363840",
     "official_url": "https://www.grants.gov/search-results-detail/363840",
     "is_open_call": "no",
     "title": "BRAIN Initiative: Clinical Studies to Advance Next-Generation Devices",
-    "programme": "NIH – US National Institutes of Health",
+    "programme": "Brain Research through Advancing Innovative Neurotechnologies (BRAIN) Initiative",
     "programme_family": "NIH – US National Institutes of Health",
-    "summary": "This forecast funding opportunity from the National Institutes of Health supports first-in-human or early-stage clinical studies for recording and stimulating devices targeting central nervous system disorders. The initiative encourages partnerships between clinical investigators and device manufacturers to leverage existing data and overcome barriers in clinical research. Eligible applicants include domestic and foreign institutions, non-profits, small businesses, and governmental organizations. Please note that applications are not currently being solicited as this is only a forecast notice.",
+    "summary": "This funding opportunity supports first-in-human or early-stage clinical studies for recording and stimulating devices to treat central nervous system disorders. The program facilitates partnerships between clinical investigators and device manufacturers to generate safety and utility data for significant or non-significant risk devices. Eligible applicants include domestic and foreign public and private institutions, governmental agencies, and non-profit or for-profit organizations.",
     "coming_soon": true,
     "eligible_countries": "Coming soon: published with the full call",
     "countries_evidence": "",
@@ -6765,12 +6765,12 @@
     "deadline_evidence": "",
     "deadline_type": "single",
     "deadline_source": "none",
-    "lead": "Researchers and investigators associated with eligible organizations.",
+    "lead": "Investigators wishing to pursue first-in-human or early-stage clinical studies for recording and/or stimulating devices.",
     "lead_evidence": "The Brain Research through Advancing Innovative Neurotechnologies® (BRAIN) Initiative along with other NIH Institutes and Centers (ICs) intends to publish a Notice of Funding Opportunity (NOFO) to encourage investigators to pursue first-in-human or early-stage clinical studies for recording and/or s",
     "deadline_raw": "2027-01-28 | Grants.gov estimated application deadline (forecast): Jan 28, 2027 12:00:00 AM EST.",
     "forecast": true,
     "est_deadline": "2027-01-28",
-    "dl_tries": 6
+    "dl_tries": 7
   },
   "GG-PAR-26-091": {
     "status": "ok",
@@ -7364,14 +7364,14 @@
   },
   "GG-RFA-AI-28-005": {
     "status": "ok",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "official_source": "Grants.gov opportunity 362946",
     "official_url": "https://www.grants.gov/search-results-detail/362946",
     "is_open_call": "yes",
     "title": "Immune Tolerance Network (UM1 Clinical Trial Required)",
     "programme": "NIH – US National Institutes of Health",
     "programme_family": "NIH – US National Institutes of Health",
-    "summary": "This funding opportunity supports the continuation of the Immune Tolerance Network to develop tolerogenic therapies for immune-mediated disorders. Priority areas include allergic diseases and asthma, autoimmune diseases, and immune-mediated consequences of transplantation. Core functions involve designing, conducting, and sharing clinical trials alongside integrated mechanistic studies. Eligible applicants include various domestic and foreign organizations, such as government agencies, educational institutions, nonprofits, and for-profit entities.",
+    "summary": "This funding opportunity supports the continuation of the Immune Tolerance Network to develop tolerogenic therapies for immune-mediated disorders. Focus areas include allergic diseases and asthma, autoimmune diseases, and immune-mediated consequences of transplantation. Activities involve designing, conducting, and sharing clinical trials alongside integrated mechanistic studies. Eligible applicants include domestic and foreign public and private organizations, nonprofits, and higher education institutions.",
     "coming_soon": true,
     "eligible_countries": "Coming soon: published with the full call",
     "countries_evidence": "",
@@ -7387,10 +7387,10 @@
     "deadline_evidence": "",
     "deadline_type": "single",
     "deadline_source": "none",
-    "lead": "",
-    "lead_evidence": "",
+    "lead": "Public and private institutions of higher education, nonprofits, for-profit organizations, governments, and foreign institutions.",
+    "lead_evidence": "Eligible applicant types: Public and State controlled institutions of higher education; Native American tribal organizations (other than Federally recognized tribal governments); Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education; State governments; Indepe",
     "deadline_raw": "2027-01-29 | Grants.gov closing date for applications: Jan 29, 2027 12:00:00 AM EST.",
-    "dl_tries": 6
+    "dl_tries": 7
   },
   "GG-CDC-RFA-DP-27-0023": {
     "status": "ok",
@@ -7427,14 +7427,14 @@
   },
   "GG-RFA-MD-27-004": {
     "status": "ok",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "official_source": "Grants.gov opportunity 363713",
     "official_url": "https://www.grants.gov/search-results-detail/363713",
     "is_open_call": "no",
     "title": "Innovative Research to Improve Native Hawaiian and Pacific Islander (NHPI) Health Outcomes (R34 - Clinical Trial Optional)",
     "programme": "NIH – US National Institutes of Health",
     "programme_family": "NIH – US National Institutes of Health",
-    "summary": "The National Institute on Minority Health and Health Disparities intends to publish a funding opportunity for planning grants supporting preparatory, feasibility, and pilot activities that advance intervention development or solutions-oriented etiologic studies to improve health outcomes among Native Hawaiian and Pacific Islander populations. Projects must be co-developed with community partners. Eligible applicants include domestic and foreign organizations, tribal governments, educational institutions, and nonprofits.",
+    "summary": "This funding opportunity supports planning grants for preparatory, feasibility, and pilot activities that advance intervention development or solutions-oriented etiologic studies to improve health and reduce health disparities among Native Hawaiian and Pacific Islander populations. Projects must be co-developed with community partners. Eligible applicants include domestic and foreign organizations, such as tribal governments, government agencies, non-profits, for-profit entities, and higher education institutions.",
     "coming_soon": true,
     "eligible_countries": "Coming soon: published with the full call",
     "countries_evidence": "",
@@ -7455,7 +7455,7 @@
     "deadline_raw": "2027-02-16 | Grants.gov estimated application deadline (forecast): Feb 16, 2027 12:00:00 AM EST.",
     "forecast": true,
     "est_deadline": "2027-02-16",
-    "dl_tries": 6
+    "dl_tries": 7
   },
   "GG-CDC-RFA-PS-27-0009": {
     "status": "ok",
@@ -12484,14 +12484,14 @@
   },
   "GG-RFA-AI-28-002": {
     "status": "ok",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "official_source": "Grants.gov opportunity 361820",
     "official_url": "https://www.grants.gov/search-results-detail/361820",
     "is_open_call": "yes",
     "title": "HIV/AIDS Clinical Trials Network Laboratory Centers (UM1 Clinical Trial Required)",
     "programme": "NIH – US National Institutes of Health",
     "programme_family": "NIH – US National Institutes of Health",
-    "summary": "This funding opportunity supports HIV/AIDS Clinical Trials Network Laboratory Centers to provide laboratory leadership, structure, and activities contributing to the HIV/AIDS clinical trials research agendas and executing laboratory components in compliance with regulatory standards. Eligible applicants include various US government, tribal, non-profit, and for-profit entities as specified in the agency guidelines.",
+    "summary": "This funding opportunity supports HIV/AIDS Clinical Trials Network Laboratory Centers to provide a framework for laboratory leadership and activities contributing to research agendas and executing trial components. Eligible applicants include various domestic entities such as tribal governments, government agencies, US territories, and educational or non-profit organizations. The grant funds the infrastructure and laboratory operations necessary for complex clinical trials.",
     "coming_soon": true,
     "eligible_countries": "Coming soon: published with the full call",
     "countries_evidence": "",
@@ -12509,8 +12509,8 @@
     "deadline_source": "none",
     "lead": "",
     "lead_evidence": "",
-    "deadline_raw": "2027-03-09 | Grants.gov closing date for applications: Mar 09, 2027 12:00:00 AM EST.",
-    "dl_tries": 1
+    "deadline_raw": "2027-03-09 | Grants.gov closing date for applications: 2027-03-09-00-00-00.",
+    "dl_tries": 2
   },
   "EU-ESC-HUMAID-2027-QUAL-LABEL": {
     "status": "ok",
