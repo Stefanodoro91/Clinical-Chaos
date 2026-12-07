@@ -1188,5 +1188,25 @@
     "seconds": 27.1,
     "facebook_id": "1149494088050151",
     "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n3tzqyxwsy2t"
+  },
+  {
+    "date": "2026-12-07",
+    "time": "2026-12-07T12:16:01+00:00",
+    "id": "grant-EU-EU4H-2027-SANTE-01-PJ-10",
+    "title": "Artificial Intelligence (AI) for neurodegenerative risk? Single grant",
+    "source": "GrantFinder",
+    "media_id": "18419302456095740",
+    "facebook_id": "1277022912171972_122125446723432698",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n43cqu4nhx2v",
+    "threads_id": "18118502000121613",
+    "kind": "grant",
+    "grant_id": "EU-EU4H-2027-SANTE-01-PJ-10",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-10",
+    "deadline": "2027-02-24",
+    "funder": "EU4Health",
+    "summary": "This call aims to design a prototype scientific, clinical, and ethical ecosystem enabling multimodal AI-driven early prediction and detection of neurodegenerative diseases. Funded activities include mapping relevant data types, developing and clinically piloting a modular research-oriented multimodal AI platform, designing structured clinical follow-up care pathways, and formulating evidence-based guidelines. Consortia of AI developers, clinicians, neuroscientists, ethicists, patient advocates, and data specialists are invited to collaborate.",
+    "italy_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
+    "official_source": "EU Funding & Tenders Portal, topic EU4H-2027-SANTE-01-PJ-10",
+    "grant_title": "Designing the ecosystem for multimodal AI driven prevention and early detection of neurodegenerative diseases"
   }
 ]
