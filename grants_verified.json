@@ -12919,14 +12919,14 @@
   },
   "WEB-02f9a1751f83": {
     "status": "ok",
-    "checked": "2026-12-07",
+    "checked": "2026-12-08",
     "official_source": "official call page",
     "official_url": "https://www.als.org/HoffmanCTA2027",
     "is_open_call": "no",
-    "title": "Hoffman Clinical Trial Award",
+    "title": "HoffmanCTA2027",
     "programme": "ALS Association",
     "programme_family": "ALS Association",
-    "summary": "This document appears to be a generated PDF structure rather than an official active call text describing specific aims, funding details, or eligibility criteria. Therefore, the status of the call cannot be verified and no summary can be reliably provided based solely on the extracted text data.",
+    "summary": "Il programma Hoffman ALS Clinical Trial Awards, promosso dall'ALS Association, supporta trial clinici interventistici di fase precoce o intermedia per de-rischiare approcci terapeutici nuovi o riposizionati per la sclerosi laterale amiotrofica. Sono prioritarie le proposte mirate a C9orf72 o TDP-43 e i programmi che integrano biomarcatori di target engagement. Il bando è aperto a ricercatori del mondo accademico e industriale in possesso di solidi dati preclinici.",
     "coming_soon": false,
     "eligible_countries": "Not stated in the official text: check the call",
     "countries_evidence": "",
@@ -12945,7 +12945,7 @@
     "lead": "",
     "lead_evidence": "",
     "deadline_raw": " | ",
-    "dl_tries": 1
+    "dl_tries": 2
   },
   "WEB-f351447377d3": {
     "status": "failed",
