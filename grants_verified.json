@@ -1633,34 +1633,43 @@
   },
   "GG-RFA-OH-26-001": {
     "status": "ok",
-    "checked": "2026-10-23",
+    "checked": "2026-12-09",
     "official_source": "Grants.gov opportunity 356163",
     "official_url": "https://www.grants.gov/search-results-detail/356163",
     "is_open_call": "yes",
     "title": "Cooperative Research Agreements Related to the World Trade Center Health Program (U01)",
-    "programme": "Centers for Disease Control and Prevention - ERA",
+    "programme": "World Trade Center Health Program",
     "programme_family": "Centers for Disease Control and Prevention - ERA",
-    "summary": "The National Institute for Occupational Safety and Health (NIOSH) seeks research project applications to optimize member care, diagnose and treat health conditions related to the September 11, 2001 terrorist attacks, and expand scientific knowledge on physical and mental health impacts. Eligible applicants include domestic public and private non-profit organizations, higher education institutions, local and state governments, and small businesses.",
+    "summary": "This funding call supports research projects to provide scientific evidence for optimizing member care and identifying emerging health conditions related to the September 11, 2001 terrorist attacks. Projects may address diagnosis, treatment, epidemiology, prevention, omics, or health services research for 9/11 exposed populations. Eligible applicants are US-based entities, including higher education institutions, government bodies, non-profit organizations, tribal entities, and businesses. Foreign institutions are not eligible.",
     "coming_soon": false,
     "eligible_countries": "United States only (foreign organisations not eligible)",
     "countries_evidence": "Non-domestic (non-U.S.) Entities (Foreign Institutions) are not eligible to apply.",
     "italy": "no",
     "italy_evidence": "Non-domestic (non-U.S.) Entities (Foreign Institutions) are not eligible to apply.",
     "version": 3,
+    "model": "gemini-3.6-flash",
     "due_dates": [
-      "2026-12-08",
+      "2027-01-05",
       "2027-10-26"
     ],
     "resubmission_dates": [],
     "expires": "",
-    "loi_deadline": "2026-11-06",
+    "loi_deadline": "2027-09-24",
     "loi_required": "no",
-    "deadline_evidence": "Applications are due by 11:59 p.m. Eastern Time on June 23, 2026; December 8, 2026; and October 26, 2027.",
+    "deadline_evidence": "Applications are due by 11:59 p.m. Eastern Time on June 23, 2026; January 5, 2027; and October 26, 2027.",
     "deadline_type": "several",
     "deadline_source": "official_text",
-    "lead": "Anyone who has the skills, knowledge, and resources needed to carry out the proposed research as a project director or principal investigator (PD/PI).",
+    "lead": "Anyone with the required skills, knowledge, and resources may serve as PI through their eligible organization; awards are not made directly to individuals.",
     "lead_evidence": "We invite anyone who has the skills, knowledge, and resources needed to carry out the proposed research as a project director or principal investigator (PD/PI) to work with their organization or institution to apply.",
-    "deadline_raw": "2026-12-08 | Applications are due by 11:59 p.m. Eastern Time on June 23, 2026; December 8, 2026; and October 26, 2027."
+    "deadline_raw": "2027-01-05 | Applications are due by 11:59 p.m. Eastern Time on June 23, 2026; January 5, 2027; and October 26, 2027.",
+    "confirmed": {
+      "model": "gemini-3.6-flash",
+      "date": "2026-12-09",
+      "changed": [
+        "due_dates"
+      ],
+      "screening_model": ""
+    }
   },
   "GG-RFA-OH-27-031": {
     "status": "ok",
@@ -10414,14 +10423,14 @@
   },
   "GG-PAR-28-022": {
     "status": "ok",
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "official_source": "Grants.gov opportunity 360541",
     "official_url": "https://www.grants.gov/search-results-detail/360541",
     "is_open_call": "yes",
-    "title": "Specialized Programs of Research Excellence (SPOREs) in Human Cancers for Years 2027, 2028, and 2029 (P50 Clinical Trial Required)",
+    "title": "Specialized Programs of Research Excellence (SPOREs) in Human Cancers",
     "programme": "NIH – US National Institutes of Health",
     "programme_family": "NIH – US National Institutes of Health",
-    "summary": "The National Cancer Institute invites applications for P50 Research Center Grants to support state-of-the-art investigator-initiated translational research. The program aims to improve prevention, early detection, diagnosis, and treatment of organ-specific cancers or related groups of cancers. Research must be based on human biology and reach a translational human endpoint within the project period. Eligible applicants include domestic public and private educational institutions, governments, and organizations based in the United States.",
+    "summary": "The National Cancer Institute invites applications for P50 Research Center Grants to support Specialized Programs of Research Excellence in human cancers. The program funds state-of-the-art investigator-initiated translational research to improve prevention, early detection, diagnosis, and treatment of organ-specific cancers. Projects must be based on human biology and reach a translational human endpoint within the project period. Only U.S.-based organizations are eligible to apply.",
     "coming_soon": true,
     "eligible_countries": "Coming soon: published with the full call",
     "countries_evidence": "",
@@ -10440,7 +10449,7 @@
     "lead": "",
     "lead_evidence": "",
     "deadline_raw": "2029-09-25 | Grants.gov closing date for applications: Sep 25, 2029 12:00:00 AM EDT.",
-    "dl_tries": 6
+    "dl_tries": 7
   },
   "GG-PAR-28-014": {
     "status": "ok",
