@@ -1227,5 +1227,18 @@
       "POS-1ffefae5d347",
       "POS-8dd5dbb946ef"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "time": "2026-12-09T11:43:28+00:00",
+    "id": "reel-grant-EU-EU4H-2027-SANTE-01-PJ-10",
+    "title": "Artificial Intelligence (AI) for neurodegenerative risk? Single grant",
+    "source": "GrantFinder",
+    "kind": "reel",
+    "reel_of": "grant-EU-EU4H-2027-SANTE-01-PJ-10",
+    "media_id": "18096023783208158",
+    "seconds": 18.3,
+    "facebook_id": "1137705332481487",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n4abygzmsc2i"
   }
 ]
