@@ -2041,7 +2041,7 @@ COCREATE = """<dialog class="cc" id="cc" aria-labelledby="cc-title">
       f.subject.value = (t === "Partnership" ? "Partnership" : "Co-create") + " (Clinical Research Chaos)";
       title.textContent = t === "Partnership" ? "Get in touch about partnerships" : "Co-create the clinical research ecosystem";
       st.className = "status"; st.textContent = "";
-      if (d.showModal) d.showModal(); else location.href = "feedback.html";
+      if (d.showModal) d.showModal(); else location.href = "feedback";
     }});
   }});
   d.addEventListener("click", function (e) {{ if (e.target === d) d.close(); }});
@@ -2549,6 +2549,19 @@ SITE_SCIENCE = True    # impostato da bot.py (config «science_sections»): Fals
 SCIENCE_PAGES = ("methodology", "science")    # pagine di Design, Reporting & Appraisal e Latest Science
 
 
+def clean_links(html):
+    """Collegamenti interni senza «.html» (e «index.html» → cartella): Cloudflare Pages serve gli indirizzi puliti e
+    rimanda con un 308 quelli in .html, che Google segnalava a centinaia come «Pagina con reindirizzamento»."""
+    import re as _re
+
+    def fix(m):
+        path, rest = m.group(1), m.group(2) or ""
+        if path == "index" or path.endswith("/index"):
+            path = path[:-5] or "./"
+        return f'href="{path}{rest}"'
+    return _re.sub(r'href="(?![a-zA-Z][a-zA-Z0-9+.-]*:|//|#)([^"?#]*?)\.html((?:[?#][^"]*)?)"', fix, html)
+
+
 def drop_newsletter(html):
     """Toglie il riquadro della newsletter (beehiiv) e il suo stile dalle pagine che lo avevano."""
     import re as _re
@@ -2767,5 +2780,6 @@ def add_decor(html):
         html = page_cubes(html)
     if 'class="filters"' in html and "form.filters\")" not in html:
         html = html.replace("</body>", FILTER_SCRIPT + "</body>", 1)
+    html = clean_links(html)
     html = drop_newsletter(html)       # newsletter tolta dal sito (5/12): via anche dalle pagine già scritte
     return html
