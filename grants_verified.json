@@ -675,14 +675,14 @@
   },
   "GG-RFA-DA-28-011": {
     "status": "ok",
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "official_source": "Grants.gov opportunity 360048",
     "official_url": "https://www.grants.gov/search-results-detail/360048",
     "is_open_call": "yes",
     "title": "HEAL Initiative: Integrative Management of Chronic Pain and OUD for Whole Recovery (IMPOWR): Research Centers",
-    "programme": "HEAL Initiative",
+    "programme": "NIH HEAL Initiative",
     "programme_family": "NIH – US National Institutes of Health",
-    "summary": "This National Institutes of Health funding call renews the Integrative Management of Chronic Pain and OUD for Whole Recovery research network. It funds multiple individual research projects coordinated by a central center to test new and improved approaches for individuals suffering from both chronic pain and opioid use disorder, improving health system care delivery. Eligible applicants include domestic and foreign institutions, tribal governments, and non-profits.",
+    "summary": "The National Institutes of Health funds the Integrative Management of Chronic Pain and OUD for Whole Recovery (IMPOWR) research network under the HEAL Initiative to test innovative and improved approaches for individuals affected by both chronic pain and opioid use disorder. The goal is to optimize clinical care and health service quality. Eligible applicants include various organization types, including non-U.S. foreign institutions.",
     "coming_soon": true,
     "eligible_countries": "Coming soon: published with the full call",
     "countries_evidence": "",
@@ -701,7 +701,7 @@
     "lead": "",
     "lead_evidence": "",
     "deadline_raw": "2027-01-26 | Grants.gov closing date for applications: Jan 26, 2027 12:00:00 AM EST.",
-    "dl_tries": 6
+    "dl_tries": 7
   },
   "GG-PAR-25-124": {
     "status": "ok",
