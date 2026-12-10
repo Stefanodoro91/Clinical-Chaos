@@ -752,7 +752,7 @@ PAGE = """<!doctype html>
 <!-- End Google Analytics 4 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PhD, postdoc &amp; faculty positions in clinical research &amp; rehabilitation · {brand}</title>
+<title>{title_lead} · {brand}</title>
 <meta name="description" content="{description}">
 {og}
 <link rel="alternate" type="application/rss+xml" title="Academic positions" href="feed-positions.xml">
@@ -934,6 +934,7 @@ def build_page(archive, posted, cfg, today=None):
     return PAGE.format(brand=escape(cfg["brand_name"]), handle=escape(cfg["handle"]), ig=cfg["handle"].lstrip("@"),
                        bg=c["background"], muted=c["muted"], soft=c["muted_text"], teal=c["accent"],
                        accent=grants.site_accent(cfg, "positions"), nav="".join(nav), lockup=grants.page_lockup(cfg, "positions"),
+                       title_lead=escape(f"{len(entries)} PhD, postdoc & faculty positions in clinical research – {today:%B %Y}"),
                        sections="\n".join(sections), updated=_fmt(today), filters=filters_form(len(entries)), description=escape(desc, quote=True),
                        og=grants.og_tags(cfg, f"Academic positions in clinical research, engineering and rehabilitation · {cfg['brand_name']}",
                                          desc, "positions")).replace("</style>", grants.KF_CSS + "</style>", 1)
@@ -1010,11 +1011,30 @@ def job_slug(k, v):
     return f"{words[:60].rstrip('-')}-{k.split('-')[-1][:8]}"
 
 
+# Paese in codice ISO 3166-1 alpha-2, il formato che Google for Jobs legge con certezza
+ISO_COUNTRY = {
+    "united kingdom": "GB", "uk": "GB", "hong kong": "HK", "united states": "US", "usa": "US", "sweden": "SE",
+    "china": "CN", "australia": "AU", "united arab emirates": "AE", "italy": "IT", "finland": "FI", "morocco": "MA",
+    "vietnam": "VN", "denmark": "DK", "switzerland": "CH", "austria": "AT", "germany": "DE", "greece": "GR",
+    "ireland": "IE", "czech republic": "CZ", "czechia": "CZ", "canada": "CA", "belgium": "BE", "japan": "JP",
+    "cyprus": "CY", "singapore": "SG", "india": "IN", "luxembourg": "LU", "trinidad and tobago": "TT", "taiwan": "TW",
+    "botswana": "BW", "new zealand": "NZ", "france": "FR", "spain": "ES", "portugal": "PT", "netherlands": "NL",
+    "norway": "NO", "poland": "PL", "israel": "IL", "south korea": "KR", "korea": "KR", "brazil": "BR",
+    "south africa": "ZA", "saudi arabia": "SA", "qatar": "QA", "macau": "MO", "macao": "MO", "estonia": "EE",
+    "iceland": "IS", "hungary": "HU", "slovenia": "SI", "croatia": "HR", "malta": "MT", "chile": "CL",
+    "mexico": "MX", "argentina": "AR", "colombia": "CO", "peru": "PE", "kenya": "KE", "nigeria": "NG", "egypt": "EG",
+    "turkey": "TR", "malaysia": "MY", "thailand": "TH", "indonesia": "ID", "philippines": "PH", "pakistan": "PK",
+}
+
+
 def job_jsonld(k, v, d):
     """Dati strutturati JobPosting (schema.org) letti da Google per Google Jobs; None se mancano i campi obbligatori."""
     if not (v.get("title") and v.get("institution") and v.get("country") and v.get("summary")):
         return None
-    address = {"@type": "PostalAddress", "addressCountry": v["country"]}
+    country = ISO_COUNTRY.get(v["country"].strip().lower(), v["country"])
+    if country.lower() in ("worldwide", "multiple countries", "various", "remote"):
+        return None                        # Google vuole un paese preciso: meglio nessun dato che un dato rifiutato
+    address = {"@type": "PostalAddress", "addressCountry": country}
     if v.get("city"):
         address["addressLocality"] = v["city"]
     for key, field in (("region", "addressRegion"), ("postal_code", "postalCode"), ("street_address", "streetAddress")):

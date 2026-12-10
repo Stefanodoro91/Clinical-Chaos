@@ -1127,7 +1127,7 @@ PAGE = """<!doctype html>
 <!-- End Google Analytics 4 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Open funding calls for clinical research &amp; rehabilitation · {brand}</title>
+<title>{title_lead} · {brand}</title>
 <meta name="description" content="{description}">
 {og}
 <link rel="alternate" type="application/rss+xml" title="Open funding calls" href="feed-calls.xml">
@@ -1505,6 +1505,36 @@ CALL_PAGE = """<!doctype html>
 """
 
 
+def call_search_text(g, v, d, title, programme, summary, funder):
+    """Titolo e descrizione per Google che rispondono già alla ricerca: nome del bando con l'anno, scadenza e importo
+    («EPNS Fellowships 2027: deadline 15 Jan 2027, up to EUR 30,000»). Chi cerca il bando vede subito le risposte e ha
+    un motivo per cliccare noi invece del sito ufficiale. Niente valori inventati: solo quelli verificati."""
+    import re as _re
+    per_project = _money(g.get("budget_progetto"), g.get("valuta"))
+    total = _money(g.get("budget_totale"), g.get("valuta"))
+    name = title.strip()
+    if d and not _re.search(r"\b20\d\d\b", name):
+        name = f"{name} {d.year}"
+    facts = []
+    if d:
+        facts.append(f"deadline {_fmt_date(d)}")
+    if per_project:
+        facts.append(f"up to {per_project}")
+    elif total:
+        facts.append(f"{total} in total")
+    if len(name) > 58:                                    # Google taglia intorno ai 60 caratteri: prima i fatti
+        name = name[:56].rsplit(" ", 1)[0].rstrip(",;:–-") + "…"
+    seo_title = f"{name}: {', '.join(facts)}" if facts else f"{name} – funding call"
+    lead = " · ".join(x[0].upper() + x[1:] for x in facts)
+    if v.get("italy") == "yes":
+        lead = f"{lead} · Open to Italy" if lead else "Open to Italy"
+    body = summary or f"Funding call from {funder}."
+    desc = f"{lead}. {body}" if lead else f"{programme}: {body}" if programme and summary else body
+    if len(desc) > 158:
+        desc = desc[:157].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    return seo_title, desc
+
+
 def call_pages(grants_list, verified, cfg, today=None):
     """{percorso del file: html} con una pagina per ogni bando verificato in pagina (es. «call/….html»)."""
     from html import escape
@@ -1522,15 +1552,12 @@ def call_pages(grants_list, verified, cfg, today=None):
         summary = v.get("summary") or ""
         funder = funder_line(g) or programme
         dl = f", deadline {_fmt_date(d)}" if d else ""
-        it = " Open to Italian institutions." if v.get("italy") == "yes" else ""
-        base = f"{programme}: {summary}" if summary else f"Funding call from {funder}{dl}."
-        desc = base if len(base) <= 150 - len(it) else base[:150 - len(it)].rsplit(" ", 1)[0] + "…"
-        desc += it
+        seo_title, desc = call_search_text(g, v, d, title, programme, summary, funder)
         ev = v.get("countries_evidence") or v.get("italy_evidence")
         ps = partner_search(g)
         more = more_dates(v, d, today)
         out[path + ".html"] = CALL_PAGE.format(
-            title_tag=escape(f"{title} – funding call{dl} · {cfg['brand_name']}"), description=escape(desc, quote=True),
+            title_tag=escape(f"{seo_title} · {cfg['brand_name']}"), description=escape(desc, quote=True),
             og=og_tags(cfg, f"Funding call: {title}", desc, path), jsonld=call_jsonld(g, v, cfg, path, title, summary),
             bg=c["background"], muted=c["muted"], soft=c["muted_text"], teal=c["accent"], accent=site_accent(cfg, "grant"),
             anchor=card_anchor(g["id"]), title=escape(title), funder=escape(funder),
@@ -1615,7 +1642,8 @@ def build_page(grants_list, verified, posted, cfg, today=None):
             f"engineering and health research, {len(italy)} open to Italian institutions. Checked on the official call text, updated daily.")
     return PAGE.format(brand=escape(cfg["brand_name"]), handle=escape(cfg["handle"]), ig=cfg["handle"].lstrip("@"),
                        bg=c["background"], muted=c["muted"], soft=c["muted_text"], teal=c["accent"],
-                       accent=site_accent(cfg, "grant"), nav="".join(nav), description=escape(desc, quote=True),
+                       accent=site_accent(cfg, "grant"), nav="".join(nav),
+                       title_lead=escape(f"{len(entries)} open funding calls for clinical research – {today:%B %Y}"), description=escape(desc, quote=True),
                        lockup=page_lockup(cfg, "grant"),
                        italy=italy_html, other=other_html, updated=_fmt_date(today), filters=filters_form(entries),
                        og=og_tags(cfg, f"Open research funding calls · {cfg['brand_name']}", desc, "calls")

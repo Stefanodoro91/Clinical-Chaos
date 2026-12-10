@@ -1007,7 +1007,7 @@ def simulate_post(post, kind, slides, caption):
     pdf = PREVIEW_DIR / "carousel.pdf"
     drive_preview.carousel_pdf(slides, caption, pdf)
     drive_preview.upload(pdf, {"grant": "grant", "positions": "positions"}.get(kind, "research"), "application/pdf", CONFIG)
-    kind_link = {"grant": f"calls#{grants.card_anchor(post.get('grant_id', ''))}", "positions": "positions",
+    kind_link = {"grant": grant_page(post.get('grant_id', '')), "positions": "positions",
                  "research": polish.page_anchor(post)}.get(kind or "research", "")
     li_link = grants.site_url(CONFIG, kind_link)
     LINKEDIN_DIR.mkdir(exist_ok=True)
@@ -1272,7 +1272,7 @@ def main():
                                                           ensure_ascii=False, default=str), encoding="utf-8")
         # anteprima dei formati per social: Facebook (immagine singola + testo lungo), Bluesky e Threads (testo breve)
         import social
-        plink = grants.site_url(CONFIG, {"grant": f"calls#{grants.card_anchor(post.get('grant_id', ''))}", "positions": "positions",
+        plink = grants.site_url(CONFIG, {"grant": grant_page(post.get('grant_id', '')), "positions": "positions",
                                          "research": polish.page_anchor(post)}.get(post.get("kind") or "research", ""))
         if kind == "research":
             (PREVIEW_DIR / "facebook.jpg").write_bytes(cards.facebook_single(post, CONFIG))
@@ -1329,7 +1329,7 @@ def main():
     print(f"Pubblicato su Instagram! id={media_id}")
 
     import social
-    kind_link = {"grant": f"calls#{grants.card_anchor(post.get('grant_id', ''))}", "positions": "positions",
+    kind_link = {"grant": grant_page(post.get('grant_id', '')), "positions": "positions",
                  "research": polish.page_anchor(post)}.get(post.get("kind") or "research", "")
     link = grants.site_url(CONFIG, kind_link)
     LINKEDIN_DIR.mkdir(exist_ok=True)
@@ -1532,6 +1532,17 @@ def write_job_pages(archive):
 
 
 CALLS_DIR = ROOT / "docs" / "call"
+
+
+def grant_page(grant_id):
+    """Link dei post di un bando: la pagina propria del bando (quella che Google indicizza e che si condivide) se è
+    sul sito, altrimenti la sua scheda nella lista dei bandi."""
+    v = load(ROOT / "grants_verified.json", {}).get(grant_id) if grant_id else None
+    if v and v.get("title"):
+        path = grants.call_path({"id": grant_id, "titolo": ""}, v)
+        if (ROOT / "docs" / f"{path}.html").exists():
+            return path
+    return "calls#" + grants.card_anchor(grant_id)
 
 
 def write_call_pages(grants_list, verified):
@@ -1922,7 +1933,7 @@ def backfill_social():
                 continue
             title = p.get("grant_title") or p.get("title", "")
             pseudo = {"title": title, "caption": f"{title}\n\nNext deadline: {grants._fmt_date(d)}.\n\n{p.get('summary', '')}"}
-            link = grants.site_url(CONFIG, "calls#" + grants.card_anchor(p.get("grant_id", "")))
+            link = grants.site_url(CONFIG, grant_page(p.get("grant_id", "")))
         else:
             m = methods.get(p["id"])
             if not m or m.get("duplicate_of"):
@@ -1996,7 +2007,7 @@ def repost_social():
             post = {"kind": "grant", "id": p["id"], "grant_id": p.get("grant_id", ""), "title": p["title"], "funder": p.get("funder", ""),
                     "deadline": grants._fmt_date(d) if d else "", "slides": [], "takeaway": ""}
             caption = f"{p['title']}\n\nNext deadline: {grants._fmt_date(d) if d else ''}.\n\n{p.get('summary', '')}"
-            link = grants.site_url(CONFIG, "calls#" + grants.card_anchor(p.get("grant_id", "")))
+            link = grants.site_url(CONFIG, grant_page(p.get("grant_id", "")))
             kind = "grant"
         else:
             m = methods.get(p["id"])
