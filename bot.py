@@ -705,6 +705,43 @@ REEL_KINDS = {   # tipo di carosello → musica (cartella Drive «Musica/…»),
 # Calendario v4: ogni reel è di una rubrica precisa (giorno italiano → tipo di carosello da cui nasce il reel).
 # Mercoledì Funding, giovedì Design/Reporting/Appraisal, venerdì Positions, domenica Latest Science.
 AGENDA_REELS = {2: "grant", 3: "research", 4: "positions", 6: "science"}
+# Rubriche scientifiche bloccate (science_sections = false): 4 reel a settimana, ogni reel di Funding e di Positions
+# diviso in due parti. Mercoledì Funding 1/2, giovedì Funding 2/2, venerdì Positions 1/2, domenica Positions 2/2.
+AGENDA_REELS_SPLIT = {2: ("grant", 1), 3: ("grant", 2), 4: ("positions", 1), 6: ("positions", 2)}
+
+
+def reel_parts_done(posted):
+    """Parti di reel già uscite per ogni carosello: {id: {1, 2}}. Un reel intero (senza «part») vale per tutte e due."""
+    done = {}
+    for r in posted:
+        if r.get("kind") == "reel" and r.get("reel_of"):
+            done.setdefault(r["reel_of"], set()).update({r["part"]} if r.get("part") else {1, 2})
+    return done
+
+
+def split_reel(spec, slides, part):
+    """Metà del reel: copertina (con «Part 1/2» o «2/2»), metà dei punti, chiusura. Con il copione (spec) si dividono
+    le schermate; senza, le slide del carosello (la copertina resta in testa a tutte e due le parti)."""
+    if spec:
+        sl = spec["slides"]
+        cover = [dict(s, body=(f"{s.get('body', '')} · Part {part}/2").strip(" ·")) for s in sl if s.get("type") == "cover"]
+        points = [s for s in sl if s.get("type") == "point"]
+        closing = [s for s in sl if s.get("type") == "closing"]
+        what = [s for s in points if s.get("title") == "What it funds"]
+        if what and len(points) > 1:     # bando: prima cosa finanzia (l'aggancio), poi scadenza e chi può partecipare
+            rest = [s for s in points if s not in what]
+            chosen = what if part == 1 else rest
+            chosen = [dict(s, number=f"{i:02d}") for i, s in enumerate(chosen, 1)]
+        else:
+            half = (len(points) + 1) // 2
+            chosen = points[:half] if part == 1 else points[half:]
+        if part == 1 and closing:
+            closing = [dict(closing[0], title="Part 2 in the next reel", body=closing[0].get("body", "Link in bio"))]
+        return {**spec, "slides": cover[:1] + chosen + closing}, slides
+    inner = slides[1:]
+    half = (len(inner) + 1) // 2
+    return None, slides[:1] + (inner[:half] if part == 1 else inner[half:])
+
 
 
 def is_science(p):
@@ -786,12 +823,23 @@ def reel_run(posted):
         return reel_announcement_run(posted)
     force = {"special": "announcement"}.get(source, source) if source != "latest" else None
     target = (os.environ.get("REEL_OF") or "").strip()           # reel di un post preciso (lancio manuale, validato)
+    part = None                                                  # 1 o 2: reel diviso in due (AGENDA_REELS_SPLIT)
     if force is None and not target:                             # reel del calendario: la rubrica la decide il giorno
-        force = AGENDA_REELS.get(datetime.now(ZoneInfo("Europe/Rome")).weekday())
+        weekday = datetime.now(ZoneInfo("Europe/Rome")).weekday()
+        if SCIENCE_ON:
+            force = AGENDA_REELS.get(weekday)
+        else:
+            force, part = AGENDA_REELS_SPLIT.get(weekday, (None, None))
         if force:
-            print(f"Reel del calendario: rubrica {force}")
+            print(f"Reel del calendario: rubrica {force}" + (f", parte {part}/2" if part else ""))
     live_reels = set(CONFIG.get("social_live_reels") or [])      # social in pausa: reel solo di queste rubriche
-    done = {p.get("reel_of") for p in posted if p.get("kind") == "reel"}
+    parts_done = reel_parts_done(posted)
+    if part == 1:                    # parte 1: un carosello senza ancora nessun reel
+        done = set(parts_done)
+    elif part == 2:                  # parte 2: solo il carosello di cui è uscita la parte 1
+        done = {k for k, v in parts_done.items() if 2 in v or 1 not in v}
+    else:
+        done = set(parts_done)
     now = datetime.now(timezone.utc).timestamp()
     latest = {}                      # per ogni tipo, il carosello più recente non ancora trasformato in reel
     for p in reversed(posted):
@@ -802,6 +850,8 @@ def reel_run(posted):
             continue                 # rubriche scientifiche bloccate: nessun reel dai loro caroselli
         if kind not in REEL_KINDS or kind in latest or p.get("id") in done or not p.get("time") or force not in (None, kind):
             continue
+        if part == 2 and p.get("id") not in parts_done:
+            continue                 # parte 2 senza la parte 1: non ha senso da sola
         if target and p.get("id") != target:
             continue
         if CONFIG.get("social_paused") and not DRY_RUN and not target and kind not in live_reels:
@@ -836,6 +886,11 @@ def reel_run(posted):
     rcfg = {**CONFIG, "colors": {**CONFIG["colors"], "accent": accent}}       # colore del tipo anche nel reel
     base_kind = "research" if kind == "science" else kind     # stesso tipo di carosello, cambia solo lo stile
     spec = None if target else reel_spec(base_kind, p, rcfg)
+    if part:
+        if spec and base_kind == "positions":
+            import positions as _positions, reels as _reels
+            spec = _reels.positions_spec(p, _positions.load_archive(), rcfg, max_jobs=6) or spec   # tutte, divise in due
+        spec, slides = split_reel(spec, slides, part)
     ready = ROOT / "kickoff_reels" / f"{p['id']}.mp4"
     if target and ready.exists():    # video già approvato in anteprima: si pubblica così com'è
         import shutil, subprocess
@@ -847,7 +902,8 @@ def reel_run(posted):
     else:                            # post speciali: le slide del carosello, il tempo di leggerle (max 40 s)
         lengths = reels.reading_lengths(len(slides), reel_words(base_kind, p, len(slides)), cap=40.0)
         seconds = reels.build_reel(slides, video, rcfg, accent=accent, mood=style["music"], per_slide=lengths)
-    caption = (f"{p['title']}\n\n" + style["text"].format(seconds=round(seconds)) + "\n\n"
+    title = f"{p['title']} ({part}/2)" if part else p["title"]
+    caption = (f"{title}\n\n" + style["text"].format(seconds=round(seconds)) + "\n\n"
                + " ".join(list(dict.fromkeys(style["tags"] + CONFIG.get("fixed_hashtags", [])))[:MAX_HASHTAGS]))
     print(f"Reel da: {p['title']} ({kind}, musica {style['music']}, {len(slides)} slide, {seconds} s)\n--- Didascalia ---\n{caption}")
     if DRY_RUN:
@@ -878,12 +934,13 @@ def reel_run(posted):
     print(f"::notice title=Reel pubblicato::{p['title']} | id {media_id}")
     entry = {"date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
              "time": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-             "id": f"reel-{p['id']}"[:60], "title": p["title"], "source": p.get("source", ""),
-             "kind": "reel", "reel_of": p["id"], "media_id": media_id, "seconds": seconds}
+             "id": (f"reel-{p['id']}"[:56] + (f"-p{part}" if part else "")), "title": title,
+             "source": p.get("source", ""), "kind": "reel", "reel_of": p["id"], "media_id": media_id,
+             "seconds": seconds, **({"part": part} if part else {})}
     posted.append(entry)
     save(POSTED_FILE, posted)
     link = CONFIG.get("links_page_url") or grants.site_url(CONFIG, "")
-    crosspost_reel(video, caption, p["title"], link, entry, entry["id"])
+    crosspost_reel(video, caption, title, link, entry, entry["id"])
     save(POSTED_FILE, posted)
     commit_and_push([POSTED_FILE.name], "Reel pubblicato")
 

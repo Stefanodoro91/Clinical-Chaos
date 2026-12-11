@@ -129,8 +129,9 @@ def main():
     for kind, days, hh, mm in CALENDAR:
         if now.weekday() not in days or (kind == "reel" and not cfg.get("reels_auto")):
             continue
-        if not cfg.get("science_sections", True) and (kind == "research" or (kind == "reel" and now.weekday() in (3, 6))):
-            continue                       # rubriche scientifiche bloccate: martedì, giovedì, sabato e domenica vuoti
+        if not cfg.get("science_sections", True) and kind == "research":
+            continue                       # rubriche scientifiche bloccate: niente caroselli martedì e sabato (i reel
+                                           # di giovedì e domenica sono le parti 2/2 di Funding e Positions)
         due = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
         if not (due + GRACE <= now <= due + LIMIT):
             continue
