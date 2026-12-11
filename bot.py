@@ -891,8 +891,10 @@ def reel_run(posted):
             import positions as _positions, reels as _reels
             spec = _reels.positions_spec(p, _positions.load_archive(), rcfg, max_jobs=6) or spec   # tutte, divise in due
         spec, slides = split_reel(spec, slides, part)
-    if spec:                         # niente pillola col nome della rubrica in copertina: lo dicono già logo e colore
-        spec = {**spec, "slides": [dict(s, kicker="") if s.get("type") == "cover" else s for s in spec["slides"]]}
+    if spec:                         # la pillola non ripete il titolo (Positions: il titolo è già il nome della rubrica);
+        same = lambda s: (s.get("kicker") or "").strip().lower() == (s.get("title") or "").strip().lower()   # Funding: resta
+        spec = {**spec, "slides": [dict(s, kicker="") if s.get("type") == "cover" and same(s) else s
+                                   for s in spec["slides"]]}
         if part == 2:                # 2 reel su 4 su fondo bianco: le parti 2/2 di Funding e Positions
             spec = {**spec, "slides": [dict(s, bg="#FFFFFF") for s in spec["slides"]]}
     ready = ROOT / "kickoff_reels" / f"{p['id']}.mp4"

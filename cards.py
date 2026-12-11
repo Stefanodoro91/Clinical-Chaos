@@ -945,9 +945,9 @@ def poster_positions_cover(post, cfg, total):
     lh = poster_logo(img, d, cfg, dark)
     y = 80 + lh + 50
     n = len(post.get("jobs", []))
-    if BRAND_V4:                                  # v4: la pill è il nome della rubrica; la settimana passa nella riga sotto
-        main_pill(d, post, "ACADEMIC POSITIONS FOR CLINICAL RESEARCHERS", MARGIN, y, *pill_colors(c, dark))
-        sub = f"Week of {post.get('week', '')} · {n} open position{'s' if n != 1 else ''}"
+    if BRAND_V4:                                  # v4: il nome della rubrica è già il titolo: niente pill che lo ripete,
+        sub = f"Week of {post.get('week', '')} · {n} open position{'s' if n != 1 else ''}"   # la settimana sale
+        y -= 86
     else:
         pw = poster_pill(d, f"WEEK OF {post.get('week', '')}".upper(), MARGIN, y, *pill_colors(c, dark))
         extra_pills(d, post, MARGIN + pw + 16, y, c["background"] if dark else "#FFFFFF", ink)
