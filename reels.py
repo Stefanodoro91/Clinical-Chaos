@@ -208,6 +208,8 @@ def story_frame(slide, cfg, index, total, accent, cubes=True):
     rgb = tuple(int(bg.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
     light = (0.299 * rgb[0] + 0.587 * rgb[1] + 0.114 * rgb[2]) / 255 > 0.55       # fondo chiaro: testo scuro
     fg = ("#0A0A0A" if mono else DARK_TEXT) if light else "#FFFFFF"
+    if light and slide.get("bg"):          # reel su fondo bianco: testi secondari scuri, non il grigio chiaro del nero
+        c = {**c, "muted_text": "#4A4A4A", "background": bg}
     img = Image.new("RGB", (W, H), bg)
     d = ImageDraw.Draw(img)
     M = 96
@@ -361,9 +363,9 @@ def story_frame(slide, cfg, index, total, accent, cubes=True):
                 img.paste(cov, (x0, yy))
     elif kind == "closing":
         if cards.EDITORIAL:                          # logo v3 nel colore del tipo, centrato
-            sym = cards.logo_v3("logo-symbol-light", 300)
+            sym = cards.logo_v3("logo-symbol" if light else "logo-symbol-light", 300)
             img.paste(sym, ((W - sym.width) // 2, 380), sym)
-            word = cards.logo_v3("logo-wordmark-light", 210)
+            word = cards.logo_v3("logo-wordmark" if light else "logo-wordmark-light", 210)
             img.paste(word, ((W - word.width) // 2, 740), word)
         else:
             sym = Image.open(ROOT / "assets" / "logo-symbol-light.png").convert("RGBA").resize((300, 302), Image.LANCZOS)
@@ -373,7 +375,7 @@ def story_frame(slide, cfg, index, total, accent, cubes=True):
             word = word.resize((ww, int(word.height * ww / word.width)), Image.LANCZOS)
             img.paste(word, ((W - ww) // 2, 740), word)
         y = 740 + word.height + 120
-        for text, f, col in ((slide.get("title", ""), cards.font(cards.H_("ExtraBold"), 66), "#FFFFFF"),
+        for text, f, col in ((slide.get("title", ""), cards.font(cards.H_("ExtraBold"), 66), fg),
                              (slide.get("body", ""), cards.font("SemiBold", 46), accent),
                              (cfg.get("handle", ""), cards.font("Regular", 40), c["muted_text"])):
             for line in _wrap(d, text, f, W - 2 * M):
@@ -819,7 +821,8 @@ def positions_spec(p, archive, cfg, today=None, max_jobs=4):
         slides.append({"type": "point", "number": f"{i:02d}", "title": _clip_words(v.get("title", ""), 9),
                        "body": " · ".join(b for b in bits if b)})
     more = len(jobs) - max_jobs
-    slides.append({"type": "closing", "title": (f"+{more} more, " if more > 0 else "") + "all with deadlines and links",
+    slides.append({"type": "closing", "title": f"+{more} more, all with deadlines and links" if more > 0
+                   else "All with deadlines and links",
                    "body": "Link in bio"})
     return {"accent": accent, "mood": "Funky", "slides": slides}
 
