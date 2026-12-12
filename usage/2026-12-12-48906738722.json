@@ -1,0 +1,31 @@
+{
+ "workflow": "Aggiorna posizioni accademiche",
+ "quota_day": "2026-12-11",
+ "consumo": {
+  "verifica posizioni|gemini-3.5-flash-lite": {
+   "richieste": 39,
+   "ingresso": 122227,
+   "uscita": 985133,
+   "ragionamento": 0,
+   "respinte": 8,
+   "versione": "gemini-3.5-flash-lite"
+  },
+  "verifica posizioni|gemini-3.1-flash-lite": {
+   "richieste": 13,
+   "ingresso": 35888,
+   "uscita": 2647,
+   "ragionamento": 0,
+   "respinte": 0,
+   "versione": "gemini-3.1-flash-lite"
+  },
+  "conferma posizioni|gemini-3.8-flash": {
+   "richieste": 1,
+   "ingresso": 2611,
+   "uscita": 321,
+   "ragionamento": 661,
+   "respinte": 0,
+   "versione": "gemini-3.8-flash"
+  }
+ },
+ "esauriti": []
+}
