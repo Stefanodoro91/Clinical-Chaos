@@ -1254,5 +1254,19 @@
     "part": 1,
     "facebook_id": "1746816106867554",
     "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n4fmysbo3p27"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "2026-12-13T17:13:31+00:00",
+    "id": "reel-positions-2026-12-07-p2",
+    "title": "Academic positions for clinical researchers (2/2)",
+    "source": "Academic positions",
+    "kind": "reel",
+    "reel_of": "positions-2026-12-07",
+    "media_id": "18400434859207971",
+    "seconds": 17.0,
+    "part": 2,
+    "facebook_id": "1873758847202941",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n4kwcaed6z2q"
   }
 ]
