@@ -1268,5 +1268,25 @@
     "part": 2,
     "facebook_id": "1873758847202941",
     "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n4kwcaed6z2q"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "2026-12-14T12:04:27+00:00",
+    "id": "grant-GG-PA-25-172",
+    "title": "Modular R01s: Cancer Control and Population Sciences",
+    "source": "GrantFinder",
+    "media_id": "18066680087564810",
+    "facebook_id": "1277022912171972_122127389115432698",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n4mvebgiqa2e",
+    "threads_id": "18021950240745341",
+    "kind": "grant",
+    "grant_id": "GG-PA-25-172",
+    "url": "https://www.grants.gov/search-results-detail/357030",
+    "deadline": "2027-02-05",
+    "funder": "National Cancer Institute (NCI)",
+    "summary": "This funding opportunity supports research in cancer control and population sciences, aiming to advance scientific knowledge in areas such as epidemiology, cancer survivorship, healthcare delivery, and implementation science. It encourages projects with shorter time spans and reduced budgets, particularly from early-stage investigators. Eligible applicants include higher education institutions, nonprofits, for-profit organizations, and foreign entities. Funding is provided through modular R01 grants for up to five years, with direct costs limited to $250,000 annually.",
+    "italy_evidence": "Non-domestic (non-U.S.) Entities (Foreign Organizations) are eligible to apply.",
+    "official_source": "NIH Guide PA-25-172",
+    "grant_title": "Modular R01s in Cancer Control and Population Sciences (R01 Clinical Trial Optional)"
   }
 ]
