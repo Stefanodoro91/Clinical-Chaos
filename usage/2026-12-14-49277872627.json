@@ -1,0 +1,60 @@
+{
+ "workflow": "Post giornaliero ricerca clinica",
+ "quota_day": "2026-12-14",
+ "consumo": {
+  "post bando|gemini-3.8-flash": {
+   "richieste": 1,
+   "ingresso": 1520,
+   "uscita": 367,
+   "ragionamento": 2505,
+   "respinte": 0,
+   "versione": "gemini-3.8-flash"
+  },
+  "critica|openrouter-nemotron-3-ultra-550b-a55b:free": {
+   "richieste": 1,
+   "ingresso": 1985,
+   "uscita": 6150,
+   "ragionamento": 0,
+   "respinte": 0,
+   "costo_usd": 0.0
+  },
+  "arbitro|gemini-3.6-flash": {
+   "richieste": 0,
+   "ingresso": 0,
+   "uscita": 0,
+   "ragionamento": 0,
+   "respinte": 3
+  },
+  "arbitro|gemini-3-flash-preview": {
+   "richieste": 1,
+   "ingresso": 1545,
+   "uscita": 304,
+   "ragionamento": 18356,
+   "respinte": 0,
+   "versione": "gemini-3-flash-preview"
+  },
+  "critica|groq-qwen3.8-27b": {
+   "richieste": 0,
+   "ingresso": 0,
+   "uscita": 0,
+   "ragionamento": 0,
+   "respinte": 1
+  },
+  "critica|groq-gpt-oss-120b": {
+   "richieste": 1,
+   "ingresso": 1964,
+   "uscita": 2930,
+   "ragionamento": 0,
+   "respinte": 0
+  },
+  "scelta immagini|gemini-3.5-flash-lite": {
+   "richieste": 2,
+   "ingresso": 8353,
+   "uscita": 372,
+   "ragionamento": 0,
+   "respinte": 0,
+   "versione": "gemini-3.5-flash-lite"
+  }
+ },
+ "esauriti": []
+}
