@@ -1,7 +1,7 @@
 {
   "jobs.ac.uk – rehabilitation": {
-    "letti": 21,
-    "pertinenti": 21,
+    "letti": 20,
+    "pertinenti": 20,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -21,8 +21,8 @@
     "errori_di_fila": 0
   },
   "jobs.ac.uk – stroke": {
-    "letti": 7,
-    "pertinenti": 7,
+    "letti": 8,
+    "pertinenti": 8,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -35,8 +35,8 @@
     "errori_di_fila": 0
   },
   "Times Higher Education – rehabilitation": {
-    "letti": 8,
-    "pertinenti": 8,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -56,43 +56,43 @@
     "errori_di_fila": 0
   },
   "Times Higher Education – clinical research": {
-    "letti": 15,
-    "pertinenti": 15,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – biomedical engineering": {
-    "letti": 19,
-    "pertinenti": 19,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – physiotherapy": {
-    "letti": 5,
-    "pertinenti": 5,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – clinical trials": {
-    "letti": 13,
-    "pertinenti": 13,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – epidemiology": {
-    "letti": 18,
-    "pertinenti": 18,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "jobs.ac.uk – clinical trials": {
-    "letti": 16,
-    "pertinenti": 16,
+    "letti": 18,
+    "pertinenti": 18,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -119,15 +119,15 @@
     "errori_di_fila": 0
   },
   "Nature Careers – bioengineering": {
-    "letti": 14,
-    "pertinenti": 14,
+    "letti": 13,
+    "pertinenti": 13,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "JREC-IN Portal (Giappone)": {
-    "letti": 17,
-    "pertinenti": 1,
+    "letti": 24,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -168,8 +168,8 @@
     "errori_di_fila": 0
   },
   "inPA – ricerca clinica": {
-    "letti": 5,
-    "pertinenti": 4,
+    "letti": 7,
+    "pertinenti": 5,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -182,8 +182,8 @@
     "errori_di_fila": 0
   },
   "inPA – studi clinici": {
-    "letti": 3,
-    "pertinenti": 2,
+    "letti": 4,
+    "pertinenti": 3,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -210,8 +210,8 @@
     "errori_di_fila": 0
   },
   "inPA – ingegneria clinica": {
-    "letti": 1,
-    "pertinenti": 0,
+    "letti": 2,
+    "pertinenti": 1,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -224,7 +224,7 @@
     "errori_di_fila": 0
   },
   "inPA – ricercatore a tempo determinato": {
-    "letti": 37,
+    "letti": 38,
     "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
@@ -238,7 +238,7 @@
     "errori_di_fila": 0
   },
   "inPA – dottorato di ricerca": {
-    "letti": 6,
+    "letti": 7,
     "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
@@ -259,21 +259,21 @@
     "errori_di_fila": 0
   },
   "Karolinska Institutet – Vacancies": {
-    "letti": 35,
+    "letti": 37,
     "pertinenti": 13,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Lund University – Vacancies": {
-    "letti": 70,
+    "letti": 76,
     "pertinenti": 7,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Uppsala University – Vacancies": {
-    "letti": 61,
+    "letti": 62,
     "pertinenti": 2,
     "errore": "",
     "data": "2026-12-16",
@@ -287,7 +287,7 @@
     "errori_di_fila": 0
   },
   "ETH Zurich – Jobs": {
-    "letti": 69,
+    "letti": 72,
     "pertinenti": 3,
     "errore": "",
     "data": "2026-12-16",
@@ -315,8 +315,8 @@
     "errori_di_fila": 0
   },
   "Nature Careers – rheumatology": {
-    "letti": 4,
-    "pertinenti": 4,
+    "letti": 5,
+    "pertinenti": 5,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -329,22 +329,22 @@
     "errori_di_fila": 0
   },
   "Times Higher Education – radiology": {
-    "letti": 5,
-    "pertinenti": 5,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – paediatrics": {
-    "letti": 8,
-    "pertinenti": 8,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – neuropsychology": {
-    "letti": 1,
-    "pertinenti": 1,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -385,7 +385,7 @@
     "errori_di_fila": 0
   },
   "Aarhus University – Vacancies (browser)": {
-    "letti": 36,
+    "letti": 38,
     "pertinenti": 5,
     "errore": "",
     "data": "2026-12-16",
@@ -441,8 +441,8 @@
     "errori_di_fila": 0
   },
   "jobs.ac.uk – oncology": {
-    "letti": 16,
-    "pertinenti": 16,
+    "letti": 15,
+    "pertinenti": 15,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -455,8 +455,8 @@
     "errori_di_fila": 0
   },
   "jobs.ac.uk – ageing": {
-    "letti": 17,
-    "pertinenti": 17,
+    "letti": 18,
+    "pertinenti": 18,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -490,8 +490,8 @@
     "errori_di_fila": 0
   },
   "jobs.ac.uk – health data science": {
-    "letti": 18,
-    "pertinenti": 18,
+    "letti": 19,
+    "pertinenti": 19,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -504,57 +504,57 @@
     "errori_di_fila": 0
   },
   "Times Higher Education – oncology": {
-    "letti": 17,
-    "pertinenti": 17,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – haematology": {
-    "letti": 2,
-    "pertinenti": 2,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – ageing": {
-    "letti": 16,
-    "pertinenti": 16,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – geriatrics": {
-    "letti": 1,
-    "pertinenti": 1,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – rheumatology": {
-    "letti": 1,
-    "pertinenti": 1,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – clinical psychology": {
-    "letti": 15,
-    "pertinenti": 15,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – digital health": {
-    "letti": 17,
-    "pertinenti": 17,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "Times Higher Education – health data science": {
-    "letti": 16,
-    "pertinenti": 16,
+    "letti": 0,
+    "pertinenti": 0,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -616,29 +616,29 @@
     "errori_di_fila": 0
   },
   "HigherEdJobs – rehabilitation": {
-    "letti": 4,
-    "pertinenti": 4,
+    "letti": 5,
+    "pertinenti": 5,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "HigherEdJobs – clinical research": {
-    "letti": 15,
-    "pertinenti": 15,
+    "letti": 16,
+    "pertinenti": 16,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "jobRxiv – clinical (RSS)": {
     "letti": 100,
-    "pertinenti": 13,
+    "pertinenti": 11,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
   },
   "jobRxiv – rehabilitation (RSS)": {
     "letti": 100,
-    "pertinenti": 34,
+    "pertinenti": 33,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
@@ -679,8 +679,8 @@
     "errori_di_fila": 0
   },
   "FAPESP – Oportunidades (bolsas)": {
-    "letti": 18,
-    "pertinenti": 18,
+    "letti": 23,
+    "pertinenti": 23,
     "errore": "",
     "data": "2026-12-16",
     "errori_di_fila": 0
