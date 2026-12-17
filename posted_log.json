@@ -1321,5 +1321,19 @@
     "part": 1,
     "facebook_id": "1147577664714282",
     "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n4rvc7a3p72x"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "2026-12-17T18:13:33+00:00",
+    "id": "reel-grant-GG-PA-25-172-p2",
+    "title": "Modular R01s: Cancer Control and Population Sciences (2/2)",
+    "source": "GrantFinder",
+    "kind": "reel",
+    "reel_of": "grant-GG-PA-25-172",
+    "media_id": "18198662113402549",
+    "seconds": 11.7,
+    "part": 2,
+    "facebook_id": "1220344200434864",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n4v3k3f4452y"
   }
 ]
