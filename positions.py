@@ -695,6 +695,9 @@ AREA_LABEL = {"rehabilitation": "Rehabilitation research", "clinical": "Clinical
               "engineering": "Biomedical engineering"}
 
 
+UNDATED_DAYS = 45   # posizione senza scadenza: in pagina per 45 giorni da quando l'abbiamo vista (anche validThrough)
+
+
 def active(archive, today=None):
     """Posizioni da mostrare: verificate, aperte, pertinenti, tipo scelto; scadenza futura,
     oppure non indicata e annuncio visto da meno di 45 giorni."""
@@ -712,7 +715,7 @@ def active(archive, today=None):
             continue
         d = _date(v.get("deadline"))
         seen = _date(v.get("first_seen")) or today
-        if (d and d >= today) or (not d and (today - seen).days <= 45):
+        if (d and d >= today) or (not d and (today - seen).days <= UNDATED_DAYS):
             out.append((k, v, d))
     # la stessa posizione può arrivare da più siti: si tiene una sola voce (stesso ente e titolo quasi uguale)
     unique = []
@@ -1055,6 +1058,8 @@ def job_jsonld(k, v, d):
     }
     if d:
         data["validThrough"] = f"{d.isoformat()}T23:59:59"
+    elif _date(data["datePosted"]):      # senza scadenza: l'annuncio resta sul sito UNDATED_DAYS giorni, poi sparisce
+        data["validThrough"] = f"{(_date(data['datePosted']) + timedelta(days=UNDATED_DAYS)).isoformat()}T23:59:59"
     sal = v.get("salary")
     if sal:                                 # solo se lo stipendio è scritto nell'annuncio
         value = {"@type": "QuantitativeValue", "unitText": sal["unit"]}
