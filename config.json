@@ -107,5 +107,6 @@
     "positions": "1eYj2vue_c4j2_E7ZMYzA2zWJ23n4fpW7"
   },
   "simulate_paused_kinds": false,
-  "science_sections": false
+  "science_sections": false,
+  "light_all": true
 }

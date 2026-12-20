@@ -895,7 +895,7 @@ def reel_run(posted):
         same = lambda s: (s.get("kicker") or "").strip().lower() == (s.get("title") or "").strip().lower()   # Funding: resta
         spec = {**spec, "slides": [dict(s, kicker="") if s.get("type") == "cover" and same(s) else s
                                    for s in spec["slides"]]}
-        if part == 2:                # 2 reel su 4 su fondo bianco: le parti 2/2 di Funding e Positions
+        if part == 2 or CONFIG.get("light_all"):   # fondo bianco: le parti 2/2, oppure tutti (dal 20/12, «light_all»)
             spec = {**spec, "slides": [dict(s, bg="#FFFFFF") for s in spec["slides"]]}
     ready = ROOT / "kickoff_reels" / f"{p['id']}.mp4"
     if target and ready.exists():    # video già approvato in anteprima: si pubblica così com'è

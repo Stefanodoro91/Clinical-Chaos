@@ -48,6 +48,11 @@ class _Painter:
         self.soft = cfg["colors"]["muted_text"]
         self.accent = accent
         self.neutral = "#F2F2F2" if cfg.get("_mono") else accent    # barre e pulsanti: grigi nel bianco e nero
+        self.light = bool(cfg.get("light_all"))                       # dal 20/12 nero su bianco (config «light_all»)
+        self.fg = "#0A0A0A" if self.light else "#FFFFFF"
+        self.logo = "" if self.light else "-light"                    # logo per fondo chiaro o scuro
+        if self.light:
+            self.neutral = "#0A0A0A"                                   # pulsante nero con testo bianco
 
     def mix(self, col, a):
         c = _hx(col)
@@ -87,8 +92,8 @@ def countdown_frame(t, data, pt):
     d.text((M, y), str(n), font=big, fill=pt.mix(pt.accent, a))
     unit = "day" if data["days"] == 1 else "days"
     ux = M + d.textlength(str(data["days"]), font=big) + 40
-    d.text((ux, y + 55), unit, font=font("ExtraBold", 100), fill=pt.mix("#FFFFFF", a))
-    d.text((ux, y + 165), "left", font=font("ExtraBold", 100), fill=pt.mix("#FFFFFF", a))
+    d.text((ux, y + 55), unit, font=font("ExtraBold", 100), fill=pt.mix(pt.fg, a))
+    d.text((ux, y + 165), "left", font=font("ExtraBold", 100), fill=pt.mix(pt.fg, a))
     y += 330
     a = _ease(t, 2.2)
     pf, pl, ps = fit(d, data["programme"].upper(), "Bold", 34, 26, W - 2 * M, 90, 1.2)
@@ -99,16 +104,16 @@ def countdown_frame(t, data, pt):
     tf, tl, ts = fit(d, data["title"], "ExtraBold", 74, 46, W - 2 * M, 270, 1.12)
     yy = y + 24 + (1 - a) * 40
     for ln in tl:
-        d.text((M, yy), ln, font=tf, fill=pt.mix("#FFFFFF", a))
+        d.text((M, yy), ln, font=tf, fill=pt.mix(pt.fg, a))
         yy += ts * 1.12
     y = int(y + 24 + len(tl) * ts * 1.12 + 34)
     for i, (k, v) in enumerate(((data.get("deadline_label", "Deadline"), data["deadline"]), ("Open to", data["open_to"]))):
         a = _ease(t, 4.0 + i * 0.7)
         d.text((M, y + (1 - a) * 30), k.upper(), font=font("Bold", 36), fill=pt.mix(pt.soft, a))
-        vf, vl, vs = fit(d, v, "ExtraBold", 62, 40, W - 2 * M, 150, 1.1)
+        vf, vl, vs = fit(d, v, "ExtraBold", 62, 40, W - 2 * M, 80, 1.1)   # una riga: il pulsante non copre «Open to»
         yv = y + 46 + (1 - a) * 30
         for ln in vl:
-            d.text((M, yv), ln, font=vf, fill=pt.mix("#FFFFFF", a))
+            d.text((M, yv), ln, font=vf, fill=pt.mix(pt.fg, a))
             yv += vs * 1.1
         y = int(yv + 30)
     a = _ease(t, 6.2)
@@ -125,13 +130,13 @@ def weekly_frame(t, data, pt):
     d.rectangle((0, 0, W * min(1, t / SECONDS), 14), fill=pt.neutral)
     a = _ease(t, 0.1)
     if a > 0.3:
-        cards.paste_logo(img, "logo-symbol-light", M, 320, height=110)
-        cards.paste_logo(img, "logo-wordmark-light", M + 130, 330, height=84)
+        cards.paste_logo(img, "logo-symbol" + pt.logo, M, 320, height=110)
+        cards.paste_logo(img, "logo-wordmark" + pt.logo, M + 130, 330, height=84)
     y = 500
     hf, hl, hs = fit(d, data["hook"], cards.H_("ExtraBold"), 112, 70, W - 2 * M, 280, 1.05)
     a = _ease(t, 0.4)
     for ln in hl:
-        d.text((M, y + (1 - a) * 30), ln, font=hf, fill=pt.mix("#FFFFFF", a))
+        d.text((M, y + (1 - a) * 30), ln, font=hf, fill=pt.mix(pt.fg, a))
         y += hs * 1.05
     y = int(y + 50)
     numf = font(cards.H_("ExtraBold"), 128)
@@ -143,7 +148,7 @@ def weekly_frame(t, data, pt):
         lf, ll, ls = fit(d, label, "Bold", 50, 34, W - M - lx, 120, 1.1)
         yl = y + 36 + (1 - a) * 30
         for ln in ll:
-            d.text((lx, yl), ln, font=lf, fill=pt.mix("#FFFFFF", a))
+            d.text((lx, yl), ln, font=lf, fill=pt.mix(pt.fg, a))
             yl += ls * 1.1
         y += 180
     a = _ease(t, 4.6)
@@ -225,6 +230,8 @@ def render(kind, data, out_path, cfg, seed=0):
     cards.EDITORIAL = bool(cfg.get("design_v3"))
     cards.LOGO_ACCENT = accent                     # logo v3 nel colore del tipo (giallo bandi, violetto posizioni…)
     pcfg = {**cfg, "colors": {**cfg["colors"], "background": "#0A0A0A", "muted_text": "#CFCFCF"}, "_mono": True} if cfg.get("mono") else cfg
+    if cfg.get("light_all"):
+        pcfg = {**pcfg, "colors": {**pcfg["colors"], "background": "#FFFFFF", "muted_text": "#4A4A4A"}}
     pt = _Painter(pcfg, accent)
     draw = countdown_frame if kind == "countdown" else weekly_frame
     if cfg.get("design_v3"):                       # cubetti nelle parti vuote (calcolati sul fotogramma finale, in dissolvenza)

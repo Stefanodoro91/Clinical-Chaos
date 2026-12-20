@@ -1659,6 +1659,8 @@ def style_cfg(post, cfg):
                    "_science": line == "science" and not BRAND_V4}   # v4: Latest Science su fondo scuro, accento bianco
         else:
             cfg = {**cfg, "cover_theme": "dark", "_science": False}
+    if cfg.get("light_all"):              # dal 20/12 tutti i post nero su bianco (config «light_all»): copertina chiara
+        cfg = {**cfg, "cover_theme": "light", "_science": True}   # e slide interne con la palette «scienza»
     set_mono(cfg)                         # da qui l'accento del tipo resta in HL (evidenziazioni, cubetti)
     cfg = mono_cfg(cfg)
     return cfg
