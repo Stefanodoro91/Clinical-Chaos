@@ -1363,5 +1363,25 @@
     "part": 2,
     "facebook_id": "4247999305499134",
     "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n54jkorcmh2i"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "2026-12-21T12:00:43+00:00",
+    "id": "grant-EU-HORIZON-HLTH-2027-02-TOOL-01-two-stage",
+    "title": "Chronic disease researchers: validate predictive biomarkers using AI",
+    "source": "GrantFinder",
+    "media_id": "18319352671303040",
+    "facebook_id": "1277022912171972_122129217819432698",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n56ifyc55b2x",
+    "threads_id": "18179769562457927",
+    "kind": "grant",
+    "grant_id": "EU-HORIZON-HLTH-2027-02-TOOL-01-two-stage",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-02-TOOL-01-two-stage",
+    "deadline": "2027-02-17",
+    "funder": "Horizon Europe",
+    "summary": "This Horizon Europe topic supports multidisciplinary collaborative projects focused on developing and clinically validating multimodal predictive biomarkers for chronic non-communicable diseases (excluding cancer). Projects should adapt established AI methodologies to integrate candidate biomarkers, clinical longitudinal data, and real-world data to guide personalized treatment and disease progression tracking. Applicants must establish validation platforms and user-friendly decision-support tools. Participation of SMEs is encouraged.",
+    "italy_evidence": "EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.",
+    "official_source": "EU Funding & Tenders Portal, topic HORIZON-HLTH-2027-02-TOOL-01-two-stage",
+    "grant_title": "Development of predictive biomarkers of disease progression and treatment response by using AI methodologies"
   }
 ]
