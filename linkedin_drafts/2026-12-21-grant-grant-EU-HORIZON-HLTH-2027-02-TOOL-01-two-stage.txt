@@ -1,0 +1,21 @@
+Chronic disease researchers: validate predictive biomarkers using AI
+
+Developing predictive biomarkers for chronic non-communicable diseases with AI? This collaborative call is for you. 🔬
+
+This topic supports clinical development of multimodal predictive biomarkers for disease progression and treatment response in chronic non-communicable diseases (excluding cancer). Collaborations must adapt established AI methodologies to integrate candidate biomarkers with longitudinal and real-world clinical data. Are you preparing an application for this call, or do you know of similar biomarker initiatives?
+
+Programme: Horizon Europe
+Eligible countries: EU Member States and associated countries (official call: “EU programme rules: legal entities established in EU Member States (including Italy) and associated countries are eligible.”)
+Who can lead: Prospective clinical studies are expected to be led by entities in the EU/EFTA and/or Associated Countries.
+Stage 1 deadline: 17 Feb 2027 (two-stage call)
+Official call: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-02-TOOL-01-two-stage
+Looking for consortium partners? EU partner search: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/how-to-participate/partner-search (topic ID: HORIZON-HLTH-2027-02-TOOL-01-two-stage)
+All open calls, grouped by programme: https://clinicalresearchchaos.com/call/development-of-predictive-biomarkers-of-disease-progression-6bc36e.
+
+Details are compiled automatically from the official call: always check eligibility, amounts and dates before applying.
+
+Key points:
+1. What it funds: Clinical development of predictive biomarkers for chronic non-communicable diseases (excluding cancer) using established AI, longitudinal studies, and RWD.
+2. Who it is for: Multidisciplinary teams of clinical researchers, clinicians, and developers. Participation of small and medium-sized enterprises (SMEs) is encouraged.
+
+#ResearchFunding #ClinicalResearch #PredictiveBiomarkers #ChronicDisease #HealthAI
