@@ -13335,10 +13335,10 @@
     "official_source": "official call page",
     "official_url": "https://www.ihi.europa.eu/sites/default/files/uploads/Documents/Calls/IHI_Call14_CallText.pdf",
     "is_open_call": "yes",
-    "title": "IHI Call 14 Single-Stage Call Text",
+    "title": "IHI Call 14 Single-Stage Call",
     "programme": "IHI – Innovative Health Initiative (call aperte)",
     "programme_family": "IHI – Innovative Health Initiative (call aperte)",
-    "summary": "This single-stage call by the Innovative Health Initiative under Horizon Europe aims to fund research projects across four distinct topics addressing preclinical validation, predictive clinical approaches, patient-centered integrated care systems, and support for clinical centers and ATMP manufacturing in Europe. Eligible participants include multi-sector consortia composed of academia, industry, and other healthcare stakeholders, requiring an industrial co-financing contribution of at least 45 percent of eligible costs.",
+    "summary": "The Innovative Health Initiative call funds collaborative research consortia addressing preclinical validation, predictive clinical approaches, patient-centric integrated care systems, and support for clinical centers and ATMP manufacturing in Europe. Eligible applicants include universities, research organizations, industry, and SMEs forming multinational consortia. Applicants can apply for EU funding through a single-stage submission process requiring mandatory industrial co-financing.",
     "coming_soon": false,
     "eligible_countries": "Not stated in the official text: check the call",
     "countries_evidence": "",
@@ -13356,8 +13356,8 @@
     "deadline_source": "none",
     "lead": "",
     "lead_evidence": "",
-    "deadline_raw": "2027-04-20 | The deadline for submission of proposals is 20 April 2027.",
-    "dl_tries": 1
+    "deadline_raw": "2027-05-18 | The deadline for submission is 18 May 2027 at 17:00 Brussels time.",
+    "dl_tries": 2
   },
   "WEB-cccd2c9ebde6": {
     "status": "ok",
@@ -13368,7 +13368,7 @@
     "title": "IHI Call 15 Call Text",
     "programme": "IHI – Innovative Health Initiative (call aperte)",
     "programme_family": "IHI – Innovative Health Initiative (call aperte)",
-    "summary": "The Innovative Health Initiative launched its 15th call for proposals utilizing a two-stage submission process. It targets multidisciplinary consortia from academia, industry, and healthcare sectors to address two topics: ensuring equitable patient access to compassionate use and optimizing health decision-making using surrogate evidence. The call funds collaborative research and development with specific financial contributions and required in-kind industry partnerships.",
+    "summary": "The Innovative Health Initiative launched its 15th call for proposals utilizing a two-stage submission process for multidisciplinary consortia. It features two topics focusing on patient access through compassionate use and healthcare decision-making using surrogate evidence. The call funds collaborative health research involving academic, industrial, clinical, and regulatory stakeholders, requiring specific in-kind contributions from industry partners.",
     "coming_soon": false,
     "eligible_countries": "Not stated in the official text: check the call",
     "countries_evidence": "",
@@ -13386,8 +13386,8 @@
     "deadline_source": "none",
     "lead": "",
     "lead_evidence": "",
-    "deadline_raw": "2025-05-15 | ",
-    "dl_tries": 1
+    "deadline_raw": " | ",
+    "dl_tries": 2
   },
   "GG-HRSA-27-032": {
     "status": "ok",
