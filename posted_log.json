@@ -1402,5 +1402,19 @@
       "POS-3e19fbf47873",
       "POS-7bc20f0d18cc"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "time": "2026-12-23T11:43:40+00:00",
+    "id": "reel-grant-EU-HORIZON-HLTH-2027-02-TOOL-01-two-stage-p1",
+    "title": "Chronic disease researchers: validate predictive biomarkers using AI (1/2)",
+    "source": "GrantFinder",
+    "kind": "reel",
+    "reel_of": "grant-EU-HORIZON-HLTH-2027-02-TOOL-01-two-stage",
+    "media_id": "18113196191326516",
+    "seconds": 11.5,
+    "part": 1,
+    "facebook_id": "1684017156344485",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n5dijkquja2a"
   }
 ]
