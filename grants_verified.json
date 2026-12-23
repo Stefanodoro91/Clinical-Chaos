@@ -10419,14 +10419,14 @@
   },
   "GG-PAR-28-022": {
     "status": "ok",
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "official_source": "Grants.gov opportunity 360541",
     "official_url": "https://www.grants.gov/search-results-detail/360541",
     "is_open_call": "yes",
-    "title": "Specialized Programs of Research Excellence (SPOREs) in Human Cancers for Years 2027, 2028, and 2029 (P50 Clinical Trial Required)",
+    "title": "Specialized Programs of Research Excellence (SPOREs) in Human Cancers",
     "programme": "NIH – US National Institutes of Health",
     "programme_family": "NIH – US National Institutes of Health",
-    "summary": "The National Cancer Institute invites applications for P50 Research Center Grants for Specialized Programs of Research Excellence in human cancers. The program funds state-of-the-art investigator-initiated translational research to improve prevention, early detection, diagnosis, and treatment of organ-specific cancers. Projects must use cellular, molecular, or genetic approaches and reach a translational human endpoint within the grant period. Eligible applicants include US-based educational, government, and non-profit or for-profit organizations.",
+    "summary": "The National Cancer Institute invites applications for P50 Research Center Grants for Specialized Programs of Research Excellence in human cancers. The funding supports state-of-the-art investigator-initiated translational research to improve prevention, early detection, diagnosis, and treatment of organ-specific cancers. Projects must be based on human biology and reach a translational human endpoint within the grant period. Only domestic U.S. organizations are eligible to apply.",
     "coming_soon": true,
     "eligible_countries": "Coming soon: published with the full call",
     "countries_evidence": "",
@@ -10445,7 +10445,7 @@
     "lead": "",
     "lead_evidence": "",
     "deadline_raw": "2029-09-25 | Grants.gov closing date for applications: Sep 25, 2029 12:00:00 AM EDT.",
-    "dl_tries": 8
+    "dl_tries": 9
   },
   "GG-PAR-28-014": {
     "status": "ok",
