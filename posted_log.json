@@ -1416,5 +1416,19 @@
     "part": 1,
     "facebook_id": "1684017156344485",
     "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n5dijkquja2a"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "2026-12-24T18:13:30+00:00",
+    "id": "reel-grant-EU-HORIZON-HLTH-2027-02-TOOL-01-two-stage-p2",
+    "title": "Chronic disease researchers: validate predictive biomarkers using AI (2/2)",
+    "source": "GrantFinder",
+    "kind": "reel",
+    "reel_of": "grant-EU-HORIZON-HLTH-2027-02-TOOL-01-two-stage",
+    "media_id": "17901625059416474",
+    "seconds": 12.8,
+    "part": 2,
+    "facebook_id": "1137417035798314",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n5gorb2igy2l"
   }
 ]
