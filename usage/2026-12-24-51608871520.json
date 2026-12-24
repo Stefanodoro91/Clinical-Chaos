@@ -1,0 +1,46 @@
+{
+ "workflow": "Aggiorna posizioni accademiche",
+ "quota_day": "2026-12-24",
+ "consumo": {
+  "verifica posizioni|gemini-3.5-flash-lite": {
+   "richieste": 40,
+   "ingresso": 133709,
+   "uscita": 825253,
+   "ragionamento": 0,
+   "respinte": 4,
+   "versione": "gemini-3.5-flash-lite"
+  },
+  "verifica posizioni|gemini-3.1-flash-lite": {
+   "richieste": 11,
+   "ingresso": 31123,
+   "uscita": 2292,
+   "ragionamento": 0,
+   "respinte": 4,
+   "versione": "gemini-3.1-flash-lite"
+  },
+  "verifica posizioni|groq-gpt-oss-120b": {
+   "richieste": 1,
+   "ingresso": 3121,
+   "uscita": 838,
+   "ragionamento": 0,
+   "respinte": 0
+  },
+  "conferma posizioni|gemini-3.8-flash": {
+   "richieste": 1,
+   "ingresso": 4379,
+   "uscita": 363,
+   "ragionamento": 828,
+   "respinte": 2,
+   "versione": "gemini-3.8-flash"
+  },
+  "conferma posizioni|gemini-3.6-flash": {
+   "richieste": 1,
+   "ingresso": 2907,
+   "uscita": 232,
+   "ragionamento": 1114,
+   "respinte": 0,
+   "versione": "gemini-3.6-flash"
+  }
+ },
+ "esauriti": []
+}
