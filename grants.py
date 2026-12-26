@@ -178,10 +178,21 @@ def _date(s):
 
 
 def fetch(cfg):
+    """Bandi da GrantFinder (raw.githubusercontent.com). GitHub ogni tanto risponde 503 «Backend.max_conn reached»
+    per pochi secondi (26/12: aggiornamento fallito): si riprova 4 volte, con attese crescenti, prima di arrendersi."""
     url = cfg.get("grantfinder_url") or DEFAULT_URL
-    r = requests.get(url, timeout=60)
-    r.raise_for_status()
-    return list(r.json().get("bandi", {}).values())
+    for attempt in range(5):
+        try:
+            r = requests.get(url, timeout=60)
+            if r.status_code in (429, 500, 502, 503, 504) and attempt < 4:
+                raise requests.HTTPError(f"HTTP {r.status_code}")
+            r.raise_for_status()
+            return list(r.json().get("bandi", {}).values())
+        except (requests.ConnectionError, requests.Timeout, requests.HTTPError) as e:
+            if attempt == 4:
+                raise
+            print(f"GrantFinder non risponde ({e}): riprovo fra {15 * (attempt + 1)} s")
+            time.sleep(15 * (attempt + 1))
 
 
 def _norm_title(t):
