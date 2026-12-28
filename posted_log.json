@@ -1458,5 +1458,24 @@
     "part": 2,
     "facebook_id": "1392466522950832",
     "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n5o4suk7uy22"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "2026-12-28T11:57:13+00:00",
+    "id": "grant-GG-PAR-25-358",
+    "title": "Planning a clinical eye/vision study? This grant funds protocol design",
+    "source": "GrantFinder",
+    "media_id": "17924509383545418",
+    "facebook_id": "1277022912171972_122131143117432698",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n5q3jwil5a2h",
+    "kind": "grant",
+    "grant_id": "GG-PAR-25-358",
+    "url": "https://www.grants.gov/search-results-detail/358118",
+    "deadline": "2027-02-16",
+    "funder": "National Institutes of Health - National Eye Institute",
+    "summary": "This funding opportunity supports planning efforts for collaborative, large-scale clinical vision research projects and epidemiologic studies addressing eye and vision conditions. Grants fund activities such as developing a Manual of Procedures, finalizing study protocols, establishing collaborative arrangements, and conducting preliminary feasibility studies (up to $150,000 per year in direct costs for up to two years). Higher education institutions, non-profits, for-profit entities, government agencies, and foreign organizations are eligible to apply.",
+    "italy_evidence": "Non-domestic (non-U.S.) Entities (Foreign Organizations) are eligible to apply.",
+    "official_source": "NIH Guide PAR-25-358",
+    "grant_title": "NEI Clinical Research Study Planning Grant Program (R34 Clinical Trial Not Allowed)"
   }
 ]
