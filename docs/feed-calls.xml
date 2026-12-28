@@ -7,6 +7,13 @@
   <language>en</language>
   <atom:link href="https://clinicalresearchchaos.com/feed-calls.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>ISAC for public policies</title>
+    <link>https://clinicalresearchchaos.com/call/isac-for-public-policies-0241e5</link>
+    <guid isPermaLink="false">EU-HORIZON-JU-SNS-2027-STREAM-D-05</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+    <description>This call funds experimental validation of 6G Integrated Sensing and Communication (ISAC) technologies supporting public safety and healthcare policies. Projects should focus on two main use cases: low-altitude UAV detection and tracking, and in-hospital or remote patient health monitoring using multimodal sensor fusion and edge AI. Applicants may include network operators, technology developers, healthcare and security authorities, and research entities, with participation from Republic of Korea encouraged. Programme: Horizon Europe. Eligible countries: EU Member States and associated countries. Deadline: 15 Apr 2027. Official call: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-05</description>
+  </item>
+  <item>
     <title>Implementation Science to Advance HIV Prevention, Treatment, and Care</title>
     <link>https://clinicalresearchchaos.com/call/implementation-science-to-advance-hiv-prevention-treatment-a-138828</link>
     <guid isPermaLink="false">GG-RFA-AI-27-018</guid>
@@ -138,13 +145,6 @@
     <guid isPermaLink="false">GG-PAR-28-087</guid>
     <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
     <description>This funding opportunity supports clinical trials conducted within established NIH-funded Clinical Trial Research Networks. It invites early- and middle-phase exploratory trials, Phase 3 confirmatory trials, and comparative effectiveness studies. Successful applicants work alongside the network's coordinating centers and clinical sites for trial implementation, data management, and patient recruitment. Eligible applicants include a wide range of domestic and international organizations, including higher education institutions, nonprofits, businesses, and foreign entities. Programme: NIH – US National Institutes of Health. Eligible countries: Coming soon: published with the full call. Deadline: see the official call. Official call: https://www.grants.gov/search-results-detail/361522</description>
-  </item>
-  <item>
-    <title>ISAC for public policies</title>
-    <link>https://clinicalresearchchaos.com/call/isac-for-public-policies-0241e5</link>
-    <guid isPermaLink="false">EU-HORIZON-JU-SNS-2027-STREAM-D-05</guid>
-    <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
-    <description>This funding call supports research and innovation in Integrated Sensing and Communication (ISAC) technologies targeting public policies, specifically focusing on UAV detection and tracking, and in-hospital or remote healthcare monitoring systems. The goal is to experimentally validate 6G-based sensing platforms, improve European technological sovereignty, and address regulatory and technical challenges. Eligible applicants include consortia of legal entities from EU Member States and associated countries. Programme: Horizon Europe. Eligible countries: EU Member States and associated countries. Deadline: 15 Apr 2027. Official call: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-05</description>
   </item>
   <item>
     <title>IHI Call 14 Single-Stage Call</title>

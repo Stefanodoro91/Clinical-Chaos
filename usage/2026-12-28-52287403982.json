@@ -61,6 +61,21 @@
    "ragionamento": 0,
    "respinte": 0,
    "versione": "gemini-3.5-flash-lite"
+  },
+  "conferma bandi|gemini-3.8-flash": {
+   "richieste": 0,
+   "ingresso": 0,
+   "uscita": 0,
+   "ragionamento": 0,
+   "respinte": 3
+  },
+  "conferma bandi|gemini-3.5-flash": {
+   "richieste": 1,
+   "ingresso": 3502,
+   "uscita": 262,
+   "ragionamento": 2201,
+   "respinte": 0,
+   "versione": "gemini-3.6-flash"
   }
  },
  "esauriti": []
