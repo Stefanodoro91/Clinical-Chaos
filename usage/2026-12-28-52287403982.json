@@ -1,0 +1,67 @@
+{
+ "workflow": "Post giornaliero ricerca clinica",
+ "quota_day": "2026-12-28",
+ "consumo": {
+  "post bando|gemini-3.8-flash": {
+   "richieste": 0,
+   "ingresso": 0,
+   "uscita": 0,
+   "ragionamento": 0,
+   "respinte": 2
+  },
+  "post bando|gemini-3.6-flash": {
+   "richieste": 1,
+   "ingresso": 11663,
+   "uscita": 397,
+   "ragionamento": 2979,
+   "respinte": 2,
+   "versione": "gemini-3.6-flash"
+  },
+  "critica|groq-qwen3.8-27b": {
+   "richieste": 1,
+   "ingresso": 4173,
+   "uscita": 61,
+   "ragionamento": 0,
+   "respinte": 1
+  },
+  "critica|groq-gpt-oss-120b": {
+   "richieste": 0,
+   "ingresso": 0,
+   "uscita": 0,
+   "ragionamento": 0,
+   "respinte": 1
+  },
+  "critica|paid-deepseek-v4.1-flash": {
+   "richieste": 1,
+   "ingresso": 4128,
+   "uscita": 9460,
+   "ragionamento": 0,
+   "respinte": 0,
+   "costo_usd": 0.006101
+  },
+  "arbitro|gemini-3.8-flash": {
+   "richieste": 0,
+   "ingresso": 0,
+   "uscita": 0,
+   "ragionamento": 0,
+   "respinte": 3
+  },
+  "arbitro|gemini-3-flash-preview": {
+   "richieste": 1,
+   "ingresso": 8585,
+   "uscita": 148,
+   "ragionamento": 62915,
+   "respinte": 0,
+   "versione": "gemini-3-flash-preview"
+  },
+  "scelta immagini|gemini-3.5-flash-lite": {
+   "richieste": 2,
+   "ingresso": 8339,
+   "uscita": 354,
+   "ragionamento": 0,
+   "respinte": 0,
+   "versione": "gemini-3.5-flash-lite"
+  }
+ },
+ "esauriti": []
+}
