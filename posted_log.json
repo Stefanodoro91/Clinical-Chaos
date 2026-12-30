@@ -1496,5 +1496,19 @@
       "POS-80e5c0a2e177",
       "POS-715bc26a44f9"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "time": "2026-12-30T11:43:58+00:00",
+    "id": "reel-grant-GG-PAR-25-358-p1",
+    "title": "Planning a clinical eye/vision study? This grant funds protocol design (1/2)",
+    "source": "GrantFinder",
+    "kind": "reel",
+    "reel_of": "grant-GG-PAR-25-358",
+    "media_id": "18144826153635692",
+    "seconds": 11.5,
+    "part": 1,
+    "facebook_id": "1933774247978012",
+    "bluesky_uri": "at://did:plc:m2rnjbivsmbgzhaq24bmthqx/app.bsky.feed.post/3n5v3s725pl2a"
   }
 ]
