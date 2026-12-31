@@ -168,5 +168,14 @@
     "grant_id": "EU-HORIZON-BRIDGING-2027-02-05",
     "family": "Horizon Europe",
     "facebook_id": "1569945834965568"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "2026-12-31T08:53:13+00:00",
+    "kind": "countdown",
+    "music": "alexgrohl-motivation-epic-rock-111444.mp3",
+    "grant_id": "GG-PAR-25-383",
+    "family": "NIH – US National Institutes of Health",
+    "facebook_id": "1753621683054324"
   }
 ]
