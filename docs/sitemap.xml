@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://clinicalresearchchaos.com/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/calls</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://clinicalresearchchaos.com/positions</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://clinicalresearchchaos.com/positions</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/trials</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/feedback</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/rss</loc><lastmod>2026-12-05</lastmod></url>
@@ -19,6 +19,7 @@
   <url><loc>https://clinicalresearchchaos.com/jobs/assistant-professor-or-lecturer-in-person-centred-clinical-s-c37ffac4</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/assistant-professor-tenure-track-bioengineering-and-radiolog-776437cb</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/assistant-professor-tenure-track-vchri-cordula-paetzold-chai-80e5c0a2</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://clinicalresearchchaos.com/jobs/assistant-professors-associate-professors-professors-chair-p-d3152a16</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/associate-clinical-professor-in-emergency-medicine-b6010599</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/associate-lecturer-in-physiotherapy-6e6c0f44</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/associate-or-assistant-professor-in-psychiatric-nursing-72e63858</loc><lastmod>2026-12-10</lastmod></url>
@@ -27,8 +28,6 @@
   <url><loc>https://clinicalresearchchaos.com/jobs/associate-professorship-of-health-informatics-clinical-ac49b5d7</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/associate-senior-lecturer-in-medical-radiation-physics-1e0ec04d</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/cancer-research-nurse-37f0289c</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://clinicalresearchchaos.com/jobs/chair-professor-professor-associate-professor-assistant-prof-aed4b459</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://clinicalresearchchaos.com/jobs/chair-professor-professor-associate-professor-assistant-prof-e87964e2</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/chief-of-nuclear-medicine-department-of-radiology-45af9520</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/clinical-assistant-professor-577c4b2c</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/clinical-associate-professor-of-practice-clinical-assistant-854c9ca8</loc><lastmod>2026-12-10</lastmod></url>
@@ -55,12 +54,13 @@
   <url><loc>https://clinicalresearchchaos.com/jobs/clinical-research-fellow-in-musculoskeletal-disease-104c7cf3</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/clinical-research-fellow-in-respiratory-viral-immunity-f5aacd3b</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/clinical-research-scientist-psychology-biobehavioral-science-90c7eab3</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://clinicalresearchchaos.com/jobs/clinical-sciences-research-scientist-scholar-i-ii-iii-or-sen-e82fbe42</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/clinical-senior-lecturer-5ce7c451</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/clinical-senior-research-fellow-consultant-hepatic-histopath-8987cc23</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/clinical-trial-coordinator-f81abe33</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/clinical-trial-practitioner-clinical-research-nurse-1322a290</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/clinical-trials-project-manager-81c98b1e</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://clinicalresearchchaos.com/jobs/clinical-trials-research-assistant-3b97cf80</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://clinicalresearchchaos.com/jobs/clinical-trials-research-associate-or-assistant-pediatrics-o-0b39601b</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/core-faculty-doctoral-program-in-clinical-psychology-4896c484</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/dias-professor-in-clinical-translational-psychiatry-and-cent-ab85b181</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/doctoral-phd-student-position-in-dementia-and-cancer-researc-6a5aceca</loc><lastmod>2026-12-24</lastmod></url>
@@ -120,20 +120,17 @@
   <url><loc>https://clinicalresearchchaos.com/jobs/phd-studentship-healthcare-transition-for-young-people-with-f8e36d4d</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/phd-studentship-multimodal-agentic-ai-for-trustworthy-health-aac0a2a1</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/portfolio-clinical-trial-manager-protect-t1d-9b578252</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://clinicalresearchchaos.com/jobs/post-cct-research-fellow-in-stereotactic-radiosurgery-d69b261f</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/post-doc-position-in-ai-and-machine-learning-for-oncology-an-4046e0ad</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-associate-in-epidemiology-and-public-health-ae71c17f</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-associate-in-population-genomics-7a04778a</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-fellow-in-artificial-intelligence-or-hardware-98d7feb6</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-fellow-in-biomedical-instrumentation-14798468</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-fellow-in-computational-neuroscience-and-neuro-8a575283</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-fellow-in-epidemiology-and-biostatistics-815d9408</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-fellow-in-epidemiology-and-biostatistics-ae62e002</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-fellow-in-haematology-and-medical-oncology-715de7ef</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-fellow-in-obstetrics-and-gynaecology-41da9dc2</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-fellow-in-paediatrics-and-adolescent-medicine-92e5b344</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-fellow-in-the-division-of-geriatric-medicine-a73b6f49</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-fellow-in-the-school-of-biomedical-sciences-92fbb522</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-fellow-in-the-school-of-nursing-cdddf500</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-fellow-pdf-in-the-division-of-epidemiology-and-1b56ffa2</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/post-doctoral-research-fellow-rashidian-lab-74834a7a</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/postdoc-in-bioengineering-complex-disease-models-of-epitheli-d673b925</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/postdoctoral-fellow-functional-epidemiology-lab-c78e60ad</loc><lastmod>2026-12-19</lastmod></url>
@@ -163,7 +160,6 @@
   <url><loc>https://clinicalresearchchaos.com/jobs/professor-and-chair-department-of-obstetrics-gynecology-repr-ee11fdfa</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/professor-assoc-professor-asst-professor-in-materials-innova-788a5550</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/professor-clinical-7e273b5b</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://clinicalresearchchaos.com/jobs/professor-of-pharmacoepidemiology-and-public-health-0536305c</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/professor-of-psychiatry-and-psychotherapy-of-addictive-disor-4c0f3cc3</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/professor-of-translational-paediatrics-and-specialist-physic-05d4b8db</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/reader-senior-lecturer-lecturer-in-cognitive-neuroscience-7c26158a</loc><lastmod>2026-12-24</lastmod></url>
@@ -199,7 +195,6 @@
   <url><loc>https://clinicalresearchchaos.com/jobs/research-fellow-medicine-and-health-62db4a45</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/research-fellow-musculoskeletal-pain-clinical-research-95a83934</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/research-fellowship-in-breast-cancer-clinical-trials-dc2fe2f7</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://clinicalresearchchaos.com/jobs/research-fellowship-in-pediatric-neurology-and-muscular-dise-b59acb27</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/research-grant-in-clinical-psychology-and-psychotherapy-7de34499</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/research-nurse-2e76d759</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/research-nurse-lead-d09358e9</loc><lastmod>2026-12-19</lastmod></url>
@@ -219,7 +214,9 @@
   <url><loc>https://clinicalresearchchaos.com/jobs/senior-research-associate-in-biostatistics-68b2fbb5</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/senior-research-fellow-in-medical-oncology-020af757</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/senior-trial-manager-226b12e5</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://clinicalresearchchaos.com/jobs/special-assistant-professor-encouragement-in-clinical-psycho-be3e731c</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/specialist-research-nurse-cf9afc49</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://clinicalresearchchaos.com/jobs/specially-appointed-assistant-professor-in-orthopaedic-and-s-aa521ec6</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/study-coordinator-clinical-research-coordinator-e4f3c38e</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/tenure-track-clinical-assistant-professor-a0cce10b</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clinicalresearchchaos.com/jobs/tenure-track-clinical-associate-professor-assistant-professo-54381722</loc><lastmod>2026-12-10</lastmod></url>
